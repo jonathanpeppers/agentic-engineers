@@ -1,6 +1,156 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/40801",
+      "number": 40801,
+      "title": "[Android] Fix device-test teardown racing native peer finalization",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T16:39:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40802",
+      "number": 40802,
+      "title": "[Windows] Resume NavigationPage outside native completion callbacks",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T16:39:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40805",
+      "number": 40805,
+      "title": "[Windows] Avoid loading Win2D for empty window overlays",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T16:38:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40806",
+      "number": 40806,
+      "title": "[ci] Keep iOS device tests on standard-phone simulator profiles",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T16:36:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27510",
+      "number": 27510,
+      "title": "[release/11.0.1xx] [ObjCRuntime] Add missing UserDelegateType attributes to block trampolines.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-11-29T15:32:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27509",
+      "number": 27509,
+      "title": "[release/11.0.1xx] [bgen] Keep generated Objective-C receivers alive. Fixes #27456",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-11-29T14:42:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40771",
+      "number": 40771,
+      "title": "[Windows] Guard HybridWebView init against a closed CoreWebView2",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T09:20:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40787",
+      "number": 40787,
+      "title": "MAUI Autopilot: keep only real error lines in the error excerpt",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T09:19:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40774",
+      "number": 40774,
+      "title": "[ci] Don't fail Windows Controls device-test jobs whose categories all pass",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-11-29T09:19:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2019",
+      "number": 2019,
+      "title": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T09:15:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2022",
+      "number": 2022,
+      "title": "Fix documentation errors in Android.App (R143, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T09:03:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2032",
+      "number": 2032,
+      "title": "Fix database documentation errors (R151, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T07:50:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2034",
+      "number": 2034,
+      "title": "Fix Android animation documentation errors (R155, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T07:12:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2031",
+      "number": 2031,
+      "title": "Fix Android.Net documentation errors (R152, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T06:55:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2033",
+      "number": 2033,
+      "title": "Fix documentation errors in Android.Health.Connect (R154, pass 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-11-29T06:42:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android-api-docs/pull/1956",
       "number": 1956,
       "title": "Auto Publish – main to live - 2026-11-28 05:00 UTC",
@@ -140251,7 +140401,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-11-29T05:19:33.053Z",
+  "lastUpdated": "2026-11-29T16:41:58.524Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
