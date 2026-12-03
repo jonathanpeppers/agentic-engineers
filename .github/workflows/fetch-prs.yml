@@ -275,13 +275,7 @@ jobs:
         if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.month_year == ''))
         env:
           GH_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
-        run: |
-          report=$(mktemp)
-          trap 'rm -f -- "$report"' EXIT
-          node scripts/collect-convergence.mjs --append docs/_data/convergence.json > "$report"
-          if [ -s "$report" ]; then
-            mv "$report" docs/_data/convergence.json
-          fi
+        run: node scripts/collect-convergence.mjs --append docs/_data/convergence.json
 
       - name: Commit and push changes
         if: ${{ !cancelled() && github.event_name != 'pull_request' && steps.adoption.outcome == 'success' }}

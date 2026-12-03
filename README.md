@@ -4,7 +4,7 @@ Documents and links from our group, "Agentic Engineers", at Microsoft.
 
 The [Convergence dashboard](https://agentic-engineers.net/convergence/) tracks weekly merged PR timing and native Copilot code review for `dotnet/aspnetcore`, separately from the main adoption dashboard.
 
-The existing **Fetch PRs from Repos** workflow appends newly completed UTC weeks on its normal schedule, or on a default-branch manual run with no month/year override. Collection waits at least eight hours after week close for GitHub search indexing. Each week's thread state is a snapshot from its collection date; previously collected weeks are not refreshed.
+The existing **Fetch PRs from Repos** workflow appends newly completed UTC weeks on its normal schedule, or on a default-branch manual run with no month/year override. Collection waits at least eight hours after week close for GitHub search indexing. Creation cohorts refresh until their 28-day horizon matures; merge and thread snapshots are kept as originally collected.
 
 To collect a standalone range locally, run the collector from the repo root with Node.js and authenticated GitHub CLI access to GitHub.com. Pass a UTC Monday start and an exclusive UTC Monday end:
 
@@ -12,7 +12,7 @@ To collect a standalone range locally, run the collector from the repo root with
 node scripts/collect-convergence.mjs 2026-11-16 2026-11-30
 ```
 
-The collector emits only weekly aggregates. It uses public PR creation and merge times, explicit commit trailers, and native Copilot review and thread metadata; the site explains which signals are not observable.
+Use `--write docs/_data/convergence.json` before the dates to replace the snapshot atomically after schema and week coverage checks. The collector emits only weekly aggregates, with creation cohorts, merge throughput, and native Copilot review timing split by target branch. The site explains which signals are not observable.
 
 > **Microsoft Employees:** You can also view the internal wiki page on how to join: [Agentic Engineers Wiki](https://dev.azure.com/devdiv/DevDiv/_wiki/wikis/DevDiv.wiki/50016/Agentic-Engineers)
 
