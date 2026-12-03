@@ -1,10 +1,10 @@
 {
   "repo": "dotnet/aspnetcore",
-  "collectedAt": "2026-12-03T19:09:46.574Z",
   "weeks": [
     {
       "start": "2026-11-16",
       "endExclusive": "2026-11-23",
+      "collectedAt": "2026-12-03T19:09:46.574Z",
       "mergedPrs": 77,
       "openToMergeHours": 70.2,
       "copilotBotPrs": 0,
@@ -22,6 +22,7 @@
     {
       "start": "2026-11-23",
       "endExclusive": "2026-11-30",
+      "collectedAt": "2026-12-03T19:09:46.574Z",
       "mergedPrs": 60,
       "openToMergeHours": 78.3,
       "copilotBotPrs": 0,

@@ -62,6 +62,7 @@ permalink: /convergence/
                     <th scope="col">Distinct reviewed commits</th>
                     <th scope="col">First review to merge (h)</th>
                     <th scope="col">Visible threads resolved</th>
+                    <th scope="col">Collected (UTC)</th>
                 </tr>
             </thead>
             <tbody>
@@ -73,6 +74,7 @@ permalink: /convergence/
                     <td>{{ week.reviewedCommits }}{% if week.reviewsWithSha < week.reviewSubmissions %} (SHA available for {{ week.reviewsWithSha }} of {{ week.reviewSubmissions }} reviews){% endif %}</td>
                     <td>{{ week.firstReviewToMergeHours | default: '—' }}</td>
                     <td>{% if week.visibleThreads > 0 %}{{ week.resolvedThreads }} / {{ week.visibleThreads }} ({{ week.resolvedThreads | times: 100.0 | divided_by: week.visibleThreads | round: 1 }}%){% else %}—{% endif %}</td>
+                    <td><time datetime="{{ week.collectedAt }}">{{ week.collectedAt | slice: 0, 10 }}</time></td>
                 </tr>
                 {% endfor %}
             </tbody>
@@ -86,5 +88,4 @@ permalink: /convergence/
         <li>Only reviews submitted by the native Copilot reviewer bot by merge time count. Distinct reviewed commit SHAs are deduplicated per PR and then summed. They do not measure pushes. First review to merge is measured only for PRs with a qualifying review.</li>
         <li>Thread resolution is the share of visible threads whose first comment links to a counted review and that GitHub marks resolved at collection time, which can be after merge. Resolution does not prove a fix; deleted or unlinked threads cannot be counted.</li>
     </ul>
-    <p>Snapshot collected <time datetime="{{ data.collectedAt }}">{{ data.collectedAt | date: '%Y-%m-%d' }} UTC</time>.</p>
 </main>

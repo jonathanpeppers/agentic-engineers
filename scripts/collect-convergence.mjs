@@ -1,4 +1,5 @@
 import { execFile } from 'node:child_process';
+import { readFile } from 'node:fs/promises';
 import { promisify } from 'node:util';
 import { pathToFileURL } from 'node:url';
 
@@ -128,10 +129,22 @@ function monday(date) {
 
 const dateOnly = time => new Date(time).toISOString().slice(0, 10);
 
+export function missingWeekRange(report, now = new Date()) {
+  if (report.repo !== repo || !report.weeks?.length) throw new Error('Expected a seeded ASP.NET Core report');
+  const start = report.weeks.at(-1).endExclusive;
+  // Give GitHub search time to index merges near the week boundary.
+  const cutoff = new Date(+now - day / 3);
+  const midnight = Date.parse(`${dateOnly(cutoff)}T00:00:00Z`);
+  const end = dateOnly(midnight - ((cutoff.getUTCDay() + 6) % 7) * day);
+  return monday(start) < monday(end) ? [start, end] : null;
+}
+
 async function collect(start, end) {
   const since = monday(start), until = monday(end);
   if (since >= until) throw new Error('Start must precede the exclusive end');
   if (until > Date.now()) throw new Error('The exclusive end must be in the past');
+  const { repository } = await graphql('query { repository(owner: "dotnet", name: "aspnetcore") { isPrivate } }', {});
+  if (repository?.isPrivate !== false) throw new Error(`Not collecting from a non-public repository: ${repo}`);
   const weeks = [];
   for (let from = since; from < until; from += week) {
     const weekStart = dateOnly(from), weekEnd = dateOnly(from + week);
@@ -157,15 +170,26 @@ async function collect(start, end) {
     for (let i = 0; i < prs.length; i += 4) {
       details.push(...await Promise.all(prs.slice(i, i + 4).map(loadDetails)));
     }
-    weeks.push({ start: weekStart, endExclusive: weekEnd, ...summarize(details) });
+    weeks.push({ start: weekStart, endExclusive: weekEnd, collectedAt: new Date().toISOString(), ...summarize(details) });
   }
-  return { repo, collectedAt: new Date().toISOString(), weeks };
+  return { repo, weeks };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
-    const report = await collect(process.argv[2], process.argv[3]);
-    console.log(JSON.stringify(report, null, 2));
+    const [start, end] = process.argv.slice(2);
+    if (start === '--append') {
+      const report = JSON.parse(await readFile(end, 'utf8'));
+      const range = missingWeekRange(report);
+      if (range) {
+        const { weeks } = await collect(...range);
+        console.log(JSON.stringify({ repo, weeks: report.weeks.concat(weeks) }, null, 2));
+      } else {
+        console.error('Convergence already covers all completed UTC weeks.');
+      }
+    } else {
+      console.log(JSON.stringify(await collect(start, end), null, 2));
+    }
   } catch (error) {
     console.error(`Convergence collection failed: ${error.message}`);
     process.exitCode = 1;

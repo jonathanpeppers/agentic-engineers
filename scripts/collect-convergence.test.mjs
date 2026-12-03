@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { summarize } from './collect-convergence.mjs';
+import { missingWeekRange, summarize } from './collect-convergence.mjs';
 
 const actor = (login, __typename = 'Bot') => ({ login, __typename });
 const reviewer = actor('copilot-pull-request-reviewer[bot]');
@@ -57,4 +57,11 @@ test('counts review submissions separately from per-PR SHAs and links only quali
     summary.reviewedCommits, summary.firstReviewToMergeHours, summary.visibleThreads, summary.resolvedThreads
   ], [2, 4, 3, 2, 2, 2, 1]);
   assert.equal(summarize([]).firstReviewToMergeHours, null);
+});
+
+test('catches up from the last saved week without fetching a partial UTC week', () => {
+  const report = { repo: 'dotnet/aspnetcore', weeks: [{ endExclusive: '2026-11-30' }] };
+  assert.equal(missingWeekRange(report, new Date('2026-12-07T07:59:59Z')), null);
+  assert.deepEqual(missingWeekRange(report, new Date('2026-12-07T08:00:00Z')), ['2026-11-30', '2026-12-07']);
+  assert.deepEqual(missingWeekRange(report, new Date('2026-12-22T01:00:00Z')), ['2026-11-30', '2026-12-21']);
 });
