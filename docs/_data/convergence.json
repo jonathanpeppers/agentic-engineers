@@ -1,0 +1,40 @@
+{
+  "repo": "dotnet/aspnetcore",
+  "collectedAt": "2026-12-03T19:09:46.574Z",
+  "weeks": [
+    {
+      "start": "2026-11-16",
+      "endExclusive": "2026-11-23",
+      "mergedPrs": 77,
+      "openToMergeHours": 70.2,
+      "copilotBotPrs": 0,
+      "botOpenToMergeHours": null,
+      "copilotTrailerPrs": 45,
+      "trailerOpenToMergeHours": 67.2,
+      "reviewedPrs": 54,
+      "reviewSubmissions": 90,
+      "reviewsWithSha": 90,
+      "reviewedCommits": 90,
+      "firstReviewToMergeHours": 140.2,
+      "visibleThreads": 33,
+      "resolvedThreads": 30
+    },
+    {
+      "start": "2026-11-23",
+      "endExclusive": "2026-11-30",
+      "mergedPrs": 60,
+      "openToMergeHours": 78.3,
+      "copilotBotPrs": 0,
+      "botOpenToMergeHours": null,
+      "copilotTrailerPrs": 35,
+      "trailerOpenToMergeHours": 123.4,
+      "reviewedPrs": 39,
+      "reviewSubmissions": 56,
+      "reviewsWithSha": 56,
+      "reviewedCommits": 55,
+      "firstReviewToMergeHours": 124.6,
+      "visibleThreads": 34,
+      "resolvedThreads": 30
+    }
+  ]
+}

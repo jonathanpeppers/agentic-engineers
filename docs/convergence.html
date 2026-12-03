@@ -1,0 +1,90 @@
+---
+layout: default
+title: Convergence
+permalink: /convergence/
+---
+{% assign data = site.data.convergence %}
+<style>
+    .convergence { max-width: 1200px; margin: auto; padding: 32px 24px; }
+    .convergence h2 { margin: 24px 0 8px; }
+    .convergence p, .convergence li { line-height: 1.6; margin-bottom: 8px; }
+    .convergence ul { padding-left: 24px; }
+    .convergence .table-scroll { overflow-x: auto; }
+    .convergence table { width: 100%; border-collapse: collapse; background: white; }
+    .convergence th, .convergence td { padding: 10px 14px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    .convergence thead { background: #e0e7ff; }
+    .convergence tbody th { white-space: nowrap; }
+</style>
+
+<main class="convergence">
+    <h1>Convergence: {{ data.repo | escape }}</h1>
+    <p>How long merged pull requests took to reach merge, with separate measures for visible Copilot authorship and native Copilot code review (CCR).</p>
+    <p>Weeks start on Monday at 00:00 UTC. Durations are medians in hours. A dash means no observations.</p>
+
+    <h2 id="merge-timing">Merge timing</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-labelledby="merge-timing">
+        <table aria-labelledby="merge-timing">
+            <thead>
+                <tr>
+                    <th scope="col">Week of</th>
+                    <th scope="col">Merged PRs</th>
+                    <th scope="col">Open to merge (h)</th>
+                    <th scope="col">Copilot bot PRs</th>
+                    <th scope="col">Bot open to merge (h)</th>
+                    <th scope="col">Copilot trailer PRs</th>
+                    <th scope="col">Trailer open to merge (h)</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for week in data.weeks %}
+                <tr>
+                    <th scope="row">{{ week.start }}</th>
+                    <td>{{ week.mergedPrs }}</td>
+                    <td>{{ week.openToMergeHours | default: '—' }}</td>
+                    <td>{{ week.copilotBotPrs }}</td>
+                    <td>{{ week.botOpenToMergeHours | default: '—' }}</td>
+                    <td>{{ week.copilotTrailerPrs }}</td>
+                    <td>{{ week.trailerOpenToMergeHours | default: '—' }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2 id="review-timing">Native Copilot code review</h2>
+    <div class="table-scroll" tabindex="0" role="region" aria-labelledby="review-timing">
+        <table aria-labelledby="review-timing">
+            <thead>
+                <tr>
+                    <th scope="col">Week of</th>
+                    <th scope="col">Reviewed PRs</th>
+                    <th scope="col">Review submissions</th>
+                    <th scope="col">Distinct reviewed commits</th>
+                    <th scope="col">First review to merge (h)</th>
+                    <th scope="col">Visible threads resolved</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for week in data.weeks %}
+                <tr>
+                    <th scope="row">{{ week.start }}</th>
+                    <td>{{ week.reviewedPrs }}</td>
+                    <td>{{ week.reviewSubmissions }}</td>
+                    <td>{{ week.reviewedCommits }}{% if week.reviewsWithSha < week.reviewSubmissions %} (SHA available for {{ week.reviewsWithSha }} of {{ week.reviewSubmissions }} reviews){% endif %}</td>
+                    <td>{{ week.firstReviewToMergeHours | default: '—' }}</td>
+                    <td>{% if week.visibleThreads > 0 %}{{ week.resolvedThreads }} / {{ week.visibleThreads }} ({{ week.resolvedThreads | times: 100.0 | divided_by: week.visibleThreads | round: 1 }}%){% else %}—{% endif %}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <h2>How to read these numbers</h2>
+    <ul>
+        <li>Each cohort contains public PRs merged that week, across all target branches. Open-to-merge starts at PR creation, including time spent in draft. Merge is an observed outcome, not proof of readiness. Open and closed-unmerged PRs are not counted.</li>
+        <li>Bot authorship uses known Copilot bot logins only. Trailer attribution uses explicit Copilot <code>Co-authored-by</code> trailers in PR commits. The groups can overlap; neither measures undisclosed assistance.</li>
+        <li>Only reviews submitted by the native Copilot reviewer bot by merge time count. Distinct reviewed commit SHAs are deduplicated per PR and then summed. They do not measure pushes. First review to merge is measured only for PRs with a qualifying review.</li>
+        <li>Thread resolution is the share of visible threads whose first comment links to a counted review and that GitHub marks resolved at collection time, which can be after merge. Resolution does not prove a fix; deleted or unlinked threads cannot be counted.</li>
+    </ul>
+    <p>Snapshot collected <time datetime="{{ data.collectedAt }}">{{ data.collectedAt | date: '%Y-%m-%d' }} UTC</time>.</p>
+</main>
