@@ -6,8 +6,10 @@ import { fileURLToPath } from 'node:url';
 import { promisify } from 'node:util';
 
 const exec = promisify(execFile);
-const repo = 'dotnet/aspnetcore';
-const target = 'main';
+const repositories = [
+  { repo: 'dotnet/aspnetcore', target: 'main' },
+  { repo: 'dotnet/maui', target: 'main' }
+];
 const day = 86_400_000;
 const week = 7 * day;
 const bins = 5; // 0, 1, 2, 3, 4+
@@ -56,7 +58,7 @@ async function paginate(fetchPage, page) {
   }
 }
 
-async function searchWeek(from) {
+async function searchWeek({ repo, target }, from) {
   const range = `${dateOnly(from)}..${dateOnly(from + week - day)}`;
   const q = `repo:${repo} is:pr is:merged base:${target} merged:${range}`;
   let expected;
@@ -83,21 +85,22 @@ async function searchWeek(from) {
   return prs;
 }
 
-async function loadReviews(prs) {
+async function loadReviews(prs, owner, name) {
   const fields = prs.map(({ number }, i) => `pr${i}: pullRequest(number: ${number}) {
     reviews(first: 50) { ${reviewFields} }
   }`);
   const { repository } = await graphql(`
-    query { repository(owner: "dotnet", name: "aspnetcore") { ${fields.join('\n')} } }
-  `);
+    query($owner: String!, $name: String!) {
+      repository(owner: $owner, name: $name) { ${fields.join('\n')} }
+    }`, { owner, name });
   for (const [i, pr] of prs.entries()) {
     pr.reviews = await paginate(async cursor => {
       const { repository } = await graphql(`
-        query($number: Int!, $cursor: String!) {
-          repository(owner: "dotnet", name: "aspnetcore") {
+        query($owner: String!, $name: String!, $number: Int!, $cursor: String!) {
+          repository(owner: $owner, name: $name) {
             pullRequest(number: $number) { reviews(first: 50, after: $cursor) { ${reviewFields} } }
           }
-        }`, { number: pr.number, cursor });
+        }`, { owner, name, number: pr.number, cursor });
       return repository.pullRequest.reviews;
     }, repository[`pr${i}`].reviews);
   }
@@ -111,8 +114,8 @@ function monday(date) {
   throw new Error('Start and exclusive end must be UTC Monday dates (YYYY-MM-DD)');
 }
 
-export function missingWeekRange(report, now = new Date()) {
-  const start = report.weeks.at(-1).endExclusive;
+export function missingWeekRange(snapshot, now = new Date()) {
+  const start = snapshot.repos[0].weeks.at(-1).endExclusive;
   // Give GitHub search time to index merges near the week boundary.
   const cutoff = new Date(+now - day / 3);
   const midnight = Date.parse(`${dateOnly(cutoff)}T00:00:00Z`);
@@ -120,18 +123,22 @@ export function missingWeekRange(report, now = new Date()) {
   return monday(start) < monday(end) ? [start, end] : null;
 }
 
-async function collect(start, end) {
-  const since = monday(start), until = monday(end);
-  if (since >= until) throw new Error('Start must precede the exclusive end');
-  if (until > Date.now()) throw new Error('The exclusive end must be in the past');
-  const { repository } = await graphql('query { repository(owner: "dotnet", name: "aspnetcore") { isPrivate } }');
-  if (repository?.isPrivate !== false) throw new Error(`Not collecting from a non-public repository: ${repo}`);
+async function collectRepo(config, since, until) {
+  const { repo, target } = config;
+  const [owner, name] = repo.split('/');
+  const { repository } = await graphql(`
+    query($owner: String!, $name: String!) {
+      repository(owner: $owner, name: $name) { visibility nameWithOwner }
+    }`, { owner, name });
+  if (repository?.visibility !== 'PUBLIC' || repository.nameWithOwner.toLowerCase() !== repo.toLowerCase()) {
+    throw new Error(`Expected the configured repository to be public: ${repo}`);
+  }
   const weeks = [];
   for (let from = since; from < until; from += week) {
-    const prs = await searchWeek(from);
+    const prs = await searchWeek(config, from);
     for (let i = 0; i < prs.length; i += 40) {
       const batches = [i, i + 10, i + 20, i + 30].filter(offset => offset < prs.length);
-      await Promise.all(batches.map(offset => loadReviews(prs.slice(offset, offset + 10))));
+      await Promise.all(batches.map(offset => loadReviews(prs.slice(offset, offset + 10), owner, name)));
     }
     weeks.push({
       start: dateOnly(from),
@@ -140,17 +147,35 @@ async function collect(start, end) {
       rounds: roundDistribution(prs)
     });
   }
-  const report = { repo, target, weeks };
-  validateReport(report, start, end);
-  return report;
+  return { repo, target, weeks };
+}
+
+async function collect(start, end) {
+  const since = monday(start), until = monday(end);
+  if (since >= until) throw new Error('Start must precede the exclusive end');
+  if (until > Date.now()) throw new Error('The exclusive end must be in the past');
+  const repos = [];
+  for (const config of repositories) repos.push(await collectRepo(config, since, until));
+  const snapshot = { repos };
+  validateSnapshot(snapshot, start, end);
+  return snapshot;
 }
 
 const isCount = value => Number.isSafeInteger(value) && value >= 0;
 const record = (value, keys) => value && typeof value === 'object' &&
   Object.keys(value).length === keys.length && keys.every(key => Object.hasOwn(value, key));
 
-export function validateReport(report, start, end) {
+function validateSnapshot(snapshot, start, end) {
   const from = monday(start), until = monday(end);
+  if (!record(snapshot, ['repos']) || !Array.isArray(snapshot.repos) || snapshot.repos.length !== repositories.length) {
+    throw new Error('Snapshot must contain all configured repositories');
+  }
+  for (const [i, report] of snapshot.repos.entries()) {
+    validateRepoReport(report, repositories[i], from, until);
+  }
+}
+
+function validateRepoReport(report, { repo, target }, from, until) {
   if (!record(report, ['repo', 'target', 'weeks']) || report.repo !== repo || report.target !== target ||
       from >= until || !Array.isArray(report.weeks) || report.weeks.length !== (until - from) / week) {
     throw new Error('Invalid convergence report or unexpected week coverage');
@@ -161,18 +186,18 @@ export function validateReport(report, start, end) {
         row.start !== dateOnly(rowStart) || row.endExclusive !== dateOnly(rowStart + week) ||
         !isCount(row.mergedPrs) || !Array.isArray(row.rounds) || row.rounds.length !== bins ||
         !row.rounds.every(isCount) || row.rounds.reduce((sum, count) => sum + count, 0) !== row.mergedPrs) {
-      throw new Error(`Invalid convergence week: ${dateOnly(rowStart)}`);
+      throw new Error(`Invalid convergence week for ${repo}: ${dateOnly(rowStart)}`);
     }
   }
 }
 
-export async function publishReport(path, report, start, end) {
-  validateReport(report, start, end);
+export async function publishReport(path, snapshot, start, end) {
+  validateSnapshot(snapshot, start, end);
   const tmp = await mkdtemp(join(dirname(path), '.convergence-'));
   try {
     const staged = join(tmp, 'report.json');
-    await writeFile(staged, `${JSON.stringify(report, null, 2)}\n`);
-    validateReport(JSON.parse(await readFile(staged, 'utf8')), start, end);
+    await writeFile(staged, `${JSON.stringify(snapshot, null, 2)}\n`);
+    validateSnapshot(JSON.parse(await readFile(staged, 'utf8')), start, end);
     await rename(staged, path);
   } finally {
     await rm(tmp, { recursive: true, force: true });
@@ -183,14 +208,15 @@ if (process.argv[1] && realpathSync(fileURLToPath(import.meta.url)) === realpath
   try {
     const [mode, path, start, end] = process.argv.slice(2);
     if (mode === '--append') {
-      const report = JSON.parse(await readFile(path, 'utf8'));
-      const firstWeek = report.weeks?.[0]?.start;
-      validateReport(report, firstWeek, report.weeks?.at(-1)?.endExclusive);
-      const range = missingWeekRange(report);
+      const snapshot = JSON.parse(await readFile(path, 'utf8'));
+      const weeks = snapshot.repos?.[0]?.weeks;
+      const firstWeek = weeks?.[0]?.start;
+      validateSnapshot(snapshot, firstWeek, weeks?.at(-1)?.endExclusive);
+      const range = missingWeekRange(snapshot);
       if (range) {
         const next = await collect(...range);
-        report.weeks.push(...next.weeks);
-        await publishReport(path, report, firstWeek, range[1]);
+        for (const [i, report] of snapshot.repos.entries()) report.weeks.push(...next.repos[i].weeks);
+        await publishReport(path, snapshot, firstWeek, range[1]);
       } else {
         console.error('Convergence already covers all completed UTC weeks.');
       }

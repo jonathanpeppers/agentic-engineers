@@ -53,18 +53,22 @@ test('rejects invalid counts and missing weeks before replacing the snapshot', a
   const file = join(temp, 'snapshot.json');
   writeFileSync(file, 'original');
   const row = { start: '2026-11-16', endExclusive: '2026-11-23', mergedPrs: 2, rounds: [1, 1, 0, 0, 0] };
-  const report = { repo: 'dotnet/aspnetcore', target: 'main', weeks: [row] };
-  await assert.rejects(publishReport(file, report, '2026-11-16', '2026-11-30'), /week coverage/);
+  const snapshot = { repos: [
+    { repo: 'dotnet/aspnetcore', target: 'main', weeks: [row] },
+    { repo: 'dotnet/maui', target: 'main', weeks: [{ ...row, mergedPrs: 0, rounds: [0, 0, 0, 0, 0] }] }
+  ] };
+  await assert.rejects(publishReport(file, { repos: snapshot.repos.slice(0, 1) }, '2026-11-16', '2026-11-23'), /all configured repositories/);
+  await assert.rejects(publishReport(file, snapshot, '2026-11-16', '2026-11-30'), /week coverage/);
   row.rounds[0] = 2;
-  await assert.rejects(publishReport(file, report, '2026-11-16', '2026-11-23'), /Invalid convergence week/);
+  await assert.rejects(publishReport(file, snapshot, '2026-11-16', '2026-11-23'), /Invalid convergence week/);
   assert.equal(readFileSync(file, 'utf8'), 'original');
   row.rounds[0] = 1;
-  await publishReport(file, report, '2026-11-16', '2026-11-23');
-  assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')), report);
+  await publishReport(file, snapshot, '2026-11-16', '2026-11-23');
+  assert.deepEqual(JSON.parse(readFileSync(file, 'utf8')), snapshot);
 });
 
 test('catches up from the last saved week after the indexing buffer', () => {
-  const report = { weeks: [{ endExclusive: '2026-11-30' }] };
+  const report = { repos: [{ weeks: [{ endExclusive: '2026-11-30' }] }] };
   assert.equal(missingWeekRange(report, new Date('2026-12-07T07:59:59Z')), null);
   assert.deepEqual(missingWeekRange(report, new Date('2026-12-07T08:00:00Z')), ['2026-11-30', '2026-12-07']);
   assert.deepEqual(missingWeekRange(report, new Date('2026-12-22T01:00:00Z')), ['2026-11-30', '2026-12-21']);

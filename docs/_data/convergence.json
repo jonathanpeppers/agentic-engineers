@@ -1,149 +1,303 @@
 {
-  "repo": "dotnet/aspnetcore",
-  "target": "main",
-  "weeks": [
+  "repos": [
     {
-      "start": "2026-09-07",
-      "endExclusive": "2026-09-14",
-      "mergedPrs": 40,
-      "rounds": [
-        15,
-        23,
-        1,
-        1,
-        0
+      "repo": "dotnet/aspnetcore",
+      "target": "main",
+      "weeks": [
+        {
+          "start": "2026-09-07",
+          "endExclusive": "2026-09-14",
+          "mergedPrs": 40,
+          "rounds": [
+            15,
+            23,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "start": "2026-09-14",
+          "endExclusive": "2026-09-21",
+          "mergedPrs": 33,
+          "rounds": [
+            11,
+            20,
+            1,
+            1,
+            0
+          ]
+        },
+        {
+          "start": "2026-09-21",
+          "endExclusive": "2026-09-28",
+          "mergedPrs": 42,
+          "rounds": [
+            19,
+            20,
+            2,
+            1,
+            0
+          ]
+        },
+        {
+          "start": "2026-09-28",
+          "endExclusive": "2026-10-05",
+          "mergedPrs": 35,
+          "rounds": [
+            10,
+            22,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "start": "2026-10-05",
+          "endExclusive": "2026-10-12",
+          "mergedPrs": 33,
+          "rounds": [
+            5,
+            25,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-10-12",
+          "endExclusive": "2026-10-19",
+          "mergedPrs": 33,
+          "rounds": [
+            11,
+            20,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "start": "2026-10-19",
+          "endExclusive": "2026-10-26",
+          "mergedPrs": 23,
+          "rounds": [
+            9,
+            14,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "start": "2026-10-26",
+          "endExclusive": "2026-11-02",
+          "mergedPrs": 32,
+          "rounds": [
+            7,
+            22,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-11-02",
+          "endExclusive": "2026-11-09",
+          "mergedPrs": 71,
+          "rounds": [
+            14,
+            51,
+            3,
+            0,
+            3
+          ]
+        },
+        {
+          "start": "2026-11-09",
+          "endExclusive": "2026-11-16",
+          "mergedPrs": 74,
+          "rounds": [
+            20,
+            52,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "start": "2026-11-16",
+          "endExclusive": "2026-11-23",
+          "mergedPrs": 66,
+          "rounds": [
+            14,
+            42,
+            6,
+            0,
+            4
+          ]
+        },
+        {
+          "start": "2026-11-23",
+          "endExclusive": "2026-11-30",
+          "mergedPrs": 51,
+          "rounds": [
+            12,
+            31,
+            4,
+            1,
+            3
+          ]
+        }
       ]
     },
     {
-      "start": "2026-09-14",
-      "endExclusive": "2026-09-21",
-      "mergedPrs": 33,
-      "rounds": [
-        11,
-        20,
-        1,
-        1,
-        0
-      ]
-    },
-    {
-      "start": "2026-09-21",
-      "endExclusive": "2026-09-28",
-      "mergedPrs": 42,
-      "rounds": [
-        19,
-        20,
-        2,
-        1,
-        0
-      ]
-    },
-    {
-      "start": "2026-09-28",
-      "endExclusive": "2026-10-05",
-      "mergedPrs": 35,
-      "rounds": [
-        10,
-        22,
-        3,
-        0,
-        0
-      ]
-    },
-    {
-      "start": "2026-10-05",
-      "endExclusive": "2026-10-12",
-      "mergedPrs": 33,
-      "rounds": [
-        5,
-        25,
-        2,
-        0,
-        1
-      ]
-    },
-    {
-      "start": "2026-10-12",
-      "endExclusive": "2026-10-19",
-      "mergedPrs": 33,
-      "rounds": [
-        11,
-        20,
-        2,
-        0,
-        0
-      ]
-    },
-    {
-      "start": "2026-10-19",
-      "endExclusive": "2026-10-26",
-      "mergedPrs": 23,
-      "rounds": [
-        9,
-        14,
-        0,
-        0,
-        0
-      ]
-    },
-    {
-      "start": "2026-10-26",
-      "endExclusive": "2026-11-02",
-      "mergedPrs": 32,
-      "rounds": [
-        7,
-        22,
-        2,
-        0,
-        1
-      ]
-    },
-    {
-      "start": "2026-11-02",
-      "endExclusive": "2026-11-09",
-      "mergedPrs": 71,
-      "rounds": [
-        14,
-        51,
-        3,
-        0,
-        3
-      ]
-    },
-    {
-      "start": "2026-11-09",
-      "endExclusive": "2026-11-16",
-      "mergedPrs": 74,
-      "rounds": [
-        20,
-        52,
-        2,
-        0,
-        0
-      ]
-    },
-    {
-      "start": "2026-11-16",
-      "endExclusive": "2026-11-23",
-      "mergedPrs": 66,
-      "rounds": [
-        14,
-        42,
-        6,
-        0,
-        4
-      ]
-    },
-    {
-      "start": "2026-11-23",
-      "endExclusive": "2026-11-30",
-      "mergedPrs": 51,
-      "rounds": [
-        12,
-        31,
-        4,
-        1,
-        3
+      "repo": "dotnet/maui",
+      "target": "main",
+      "weeks": [
+        {
+          "start": "2026-09-07",
+          "endExclusive": "2026-09-14",
+          "mergedPrs": 22,
+          "rounds": [
+            8,
+            11,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-09-14",
+          "endExclusive": "2026-09-21",
+          "mergedPrs": 15,
+          "rounds": [
+            7,
+            2,
+            4,
+            0,
+            2
+          ]
+        },
+        {
+          "start": "2026-09-21",
+          "endExclusive": "2026-09-28",
+          "mergedPrs": 5,
+          "rounds": [
+            1,
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "start": "2026-09-28",
+          "endExclusive": "2026-10-05",
+          "mergedPrs": 15,
+          "rounds": [
+            4,
+            6,
+            4,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-10-05",
+          "endExclusive": "2026-10-12",
+          "mergedPrs": 21,
+          "rounds": [
+            3,
+            9,
+            2,
+            4,
+            3
+          ]
+        },
+        {
+          "start": "2026-10-12",
+          "endExclusive": "2026-10-19",
+          "mergedPrs": 11,
+          "rounds": [
+            2,
+            7,
+            1,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-10-19",
+          "endExclusive": "2026-10-26",
+          "mergedPrs": 15,
+          "rounds": [
+            2,
+            11,
+            0,
+            0,
+            2
+          ]
+        },
+        {
+          "start": "2026-10-26",
+          "endExclusive": "2026-11-02",
+          "mergedPrs": 9,
+          "rounds": [
+            3,
+            5,
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "start": "2026-11-02",
+          "endExclusive": "2026-11-09",
+          "mergedPrs": 56,
+          "rounds": [
+            29,
+            20,
+            3,
+            0,
+            4
+          ]
+        },
+        {
+          "start": "2026-11-09",
+          "endExclusive": "2026-11-16",
+          "mergedPrs": 20,
+          "rounds": [
+            4,
+            15,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "start": "2026-11-16",
+          "endExclusive": "2026-11-23",
+          "mergedPrs": 18,
+          "rounds": [
+            3,
+            10,
+            3,
+            2,
+            0
+          ]
+        },
+        {
+          "start": "2026-11-23",
+          "endExclusive": "2026-11-30",
+          "mergedPrs": 94,
+          "rounds": [
+            11,
+            50,
+            17,
+            5,
+            11
+          ]
+        }
       ]
     }
   ]
