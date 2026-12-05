@@ -1,6 +1,176 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41337",
+      "number": 41337,
+      "title": "[ci] /review run-tests: fix the single-suite crash after dispatch",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T16:23:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41333",
+      "number": 41333,
+      "title": "MAUI Autopilot: rebase PRs that are behind their base before review and tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T12:21:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41202",
+      "number": 41202,
+      "title": "[Android] Track focus with one global listener per window",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T12:03:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41200",
+      "number": 41200,
+      "title": "[Perf] Slim BindablePropertyContext and stop storing framework bookkeeping properties",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T11:54:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41292",
+      "number": 41292,
+      "title": "[Mac Catalyst] Fix data loss during cross-window drag and drop",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-05T11:53:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41324",
+      "number": 41324,
+      "title": "[Templates] Pin Syncfusion.Maui.Toolkit to 1.0.12 (1.0.13 is not in dotnet-public)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T11:49:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41325",
+      "number": 41325,
+      "title": "[Android] Keep FlyoutPage open after leaving split mode",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T11:49:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41327",
+      "number": 41327,
+      "title": "Fix main integration tests: Resizetizer WebP assertions and Syncfusion 1.0.12 pin",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T11:49:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41329",
+      "number": 41329,
+      "title": "[ci] Resync trusted Catalyst Retina screenshot patch with UITest.cs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T11:48:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41331",
+      "number": 41331,
+      "title": "[Testing] Issue40498: tolerate iOS 26 overflow menu placement jitter [candidate/11.0.1xx-sr3]",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T11:48:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13933",
+      "number": 13933,
+      "title": "[build] Add the Gradle integration foundation",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-05T10:30:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13965",
+      "number": 13965,
+      "title": "[Mono.Android] Avoid duplicate ANDROID_* defines after generator reruns",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-05T10:28:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13480",
+      "number": 13480,
+      "title": "[Microsoft.Android.Build.Tasks] Enable multithreaded tasks",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T10:27:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41330",
+      "number": 41330,
+      "title": "[candidate/11.0.1xx-sr3] [Testing] [iOS] Stabilize Issue35490 screenshot without comparing glass tint (backport #40799)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T09:31:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2096",
+      "number": 2096,
+      "title": "Link Java member references in package, camera, location and Java docs (java-member-crefs group 8)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-05T08:26:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2095",
+      "number": 2095,
+      "title": "Link Java member references in Accounts, Animation, Content and related docs (java-member-crefs group 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-05T07:56:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41326",
+      "number": 41326,
+      "title": "[candidate/11 sr3] Make Issue30535 RefreshView snapshot stable on iOS 26",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T07:13:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android-api-docs/pull/2094",
       "number": 2094,
       "title": "Link Java member references in Provider and group 1 docs (java-member-crefs group 1)",
@@ -147191,7 +147361,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-05T05:49:10.635Z",
+  "lastUpdated": "2026-12-05T16:46:48.360Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
