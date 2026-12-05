@@ -100,6 +100,18 @@ permalink: /dashboard/
         tr:hover {
             background-color: #f1f8ff;
         }
+
+        .review-rounds {
+            margin-top: 30px;
+        }
+
+        .review-rounds p {
+            margin: 8px 0;
+        }
+
+        .review-rounds-table {
+            overflow-x: auto;
+        }
         
         .badge {
             display: inline-block;
@@ -244,6 +256,8 @@ permalink: /dashboard/
             </select>
         </div>
         
+        <p id="adoptionNotCollected" role="status" hidden>No adoption data is available for this repository.</p>
+        <div id="adoptionSummary">
         <div class="summary-cards">
             <div class="summary-card">
                 <h3>Total Merged PRs</h3>
@@ -280,7 +294,51 @@ permalink: /dashboard/
             <tbody id="monthlyBody">
             </tbody>
         </table>
+        </div>
+
+        <section class="review-rounds" aria-labelledby="review-rounds-heading">
+            <h2 id="review-rounds-heading">Copilot review rounds</h2>
+            <p>Only repositories with review-round collection are shown. The repo filter applies here; month and author filters do not.</p>
+            <p id="reviewRoundsNotCollected" role="status" {% if site.data.convergence.repos.size > 0 %}hidden{% endif %}>Review-round data has not been collected for this selection.</p>
+            {% for report in site.data.convergence.repos %}
+            {% assign first_week = report.weeks | first %}
+            {% assign last_week = report.weeks | last %}
+            {% assign sample = 0 %}
+            {% for week in report.weeks %}{% assign sample = sample | plus: week.mergedPrs %}{% endfor %}
+            <div data-review-repo="{{ report.repo | escape }}">
+            <p id="review-rounds-scope-{{ forloop.index }}"><strong>{{ report.repo | escape }}:{{ report.target | escape }}</strong> · {{ sample }} merged PRs from {{ first_week.start }} up to (not including) {{ last_week.endExclusive }} UTC.</p>
+            {% if sample == 0 %}
+            <p>No PRs merged in this collected window.</p>
+            {% else %}
+            <div class="review-rounds-table" tabindex="0" role="region" aria-labelledby="review-rounds-scope-{{ forloop.index }}">
+                <table aria-labelledby="review-rounds-heading" aria-describedby="review-rounds-scope-{{ forloop.index }}">
+                    <thead>
+                        <tr>
+                            <th scope="col">0 rounds</th>
+                            <th scope="col">1 round</th>
+                            <th scope="col">2 rounds</th>
+                            <th scope="col">3 rounds</th>
+                            <th scope="col">4+ rounds</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            {% for bin in (0..4) %}
+                            {% assign total = 0 %}
+                            {% for week in report.weeks %}{% assign total = total | plus: week.rounds[bin] %}{% endfor %}
+                            <td>{{ total }}</td>
+                            {% endfor %}
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            {% endif %}
+            </div>
+            {% endfor %}
+            <p>One round is one distinct commit SHA that GitHub shows as reviewed by native Copilot between PR creation and merge. Repeat reviews on the same SHA count once; reviews without a visible SHA do not count. Zero means no qualifying round was observed. This is not a push count.</p>
+        </section>
         
+        <div id="adoptionRecent">
         <h2 style="margin-top: 30px;">Recent Merged PRs</h2>
         <table id="prTable">
             <thead>
@@ -296,11 +354,15 @@ permalink: /dashboard/
             <tbody id="prBody">
             </tbody>
         </table>
+        </div>
     </div>
     
     <script>
         // Data injected at build time by Jekyll from _data/prs.json
         const prData = {{ site.data.prs | jsonify }};
+        const adoptionPRs = prData?.prs ?? [];
+        const adoptionRepos = new Set(adoptionPRs.map(pr => pr.repo));
+        const reviewRoundSections = [...document.querySelectorAll('[data-review-repo]')];
         
         function loadData() {
             if (prData && prData.lastUpdated) {
@@ -308,12 +370,11 @@ permalink: /dashboard/
                     new Date(prData.lastUpdated).toLocaleString();
             }
             
-            if (prData && prData.prs) {
-                populateFilters();
-                updateDisplay();
-            } else {
+            if (!prData?.prs) {
                 document.getElementById('lastUpdated').textContent = 'No data available';
             }
+            populateFilters();
+            updateDisplay();
         }
         
         function populateFilters() {
@@ -322,7 +383,7 @@ permalink: /dashboard/
             const authorFilter = document.getElementById('authorFilter');
             
             // Populate repo filter (sorted alphabetically)
-            const repos = [...new Set(prData.prs.map(pr => pr.repo))].sort();
+            const repos = [...new Set([...adoptionRepos, ...reviewRoundSections.map(section => section.dataset.reviewRepo)])].sort();
             repos.forEach(repo => {
                 const option = document.createElement('option');
                 option.value = repo;
@@ -331,7 +392,7 @@ permalink: /dashboard/
             });
             
             // Populate author filter (sorted alphabetically, case-insensitive)
-            const authors = [...new Set(prData.prs.map(pr => pr.author))].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }));
+            const authors = [...new Set(adoptionPRs.map(pr => pr.author))].sort((a, b) => a.localeCompare(b, undefined, { sensitivity: 'base' }));
             authors.forEach(author => {
                 const option = document.createElement('option');
                 option.value = author;
@@ -340,7 +401,7 @@ permalink: /dashboard/
             });
             
             // Populate month filter
-            const months = [...new Set(prData.prs.map(pr => {
+            const months = [...new Set(adoptionPRs.map(pr => {
                 const date = new Date(pr.mergedAt);
                 return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`;
             }))].sort().reverse();
@@ -365,7 +426,7 @@ permalink: /dashboard/
             const monthFilter = document.getElementById('monthFilter').value;
             const authorFilter = document.getElementById('authorFilter').value;
             
-            return prData.prs.filter(pr => {
+            return adoptionPRs.filter(pr => {
                 if (repoFilter !== 'all' && pr.repo !== repoFilter) return false;
                 if (authorFilter !== 'all' && pr.author !== authorFilter) return false;
                 if (monthFilter !== 'all') {
@@ -378,13 +439,25 @@ permalink: /dashboard/
         }
         
         function updateDisplay() {
+            const repoFilter = document.getElementById('repoFilter').value;
+            const hasAdoptionData = repoFilter === 'all' ? adoptionRepos.size > 0 : adoptionRepos.has(repoFilter);
+            document.getElementById('adoptionNotCollected').hidden = hasAdoptionData;
+            document.getElementById('adoptionSummary').hidden = !hasAdoptionData;
+            document.getElementById('adoptionRecent').hidden = !hasAdoptionData;
+            let hasReviewRounds = false;
+            for (const section of reviewRoundSections) {
+                section.hidden = repoFilter !== 'all' && section.dataset.reviewRepo !== repoFilter;
+                if (!section.hidden) hasReviewRounds = true;
+            }
+            document.getElementById('reviewRoundsNotCollected').hidden = hasReviewRounds;
+            if (!hasAdoptionData) return;
+
             const filteredPRs = getFilteredPRs();
             
             // Update summary cards
             document.getElementById('totalPRs').textContent = filteredPRs.length;
             document.getElementById('copilotPRs').textContent = 
                 filteredPRs.filter(pr => pr.copilotAuthored).length;
-            const repoFilter = document.getElementById('repoFilter').value;
             const showReviewerData = repoFilter === 'all' || repoFilter === 'dotnet/maui';
             document.getElementById('reviewerPRs').textContent = showReviewerData
                 ? filteredPRs.filter(pr => pr.mauiReviewerUsed).length
