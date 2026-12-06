@@ -1,6 +1,146 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2107",
+      "number": 2107,
+      "title": "Auto Publish – main to live - 2026-12-06 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-06T05:18:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41343",
+      "number": 41343,
+      "title": "Restore on-disk assemblies for Release Android device tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T23:51:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2099",
+      "number": 2099,
+      "title": "Link Java member references in Android Telecom, Accessibility, Java.Time and related docs (java-member-crefs group 10)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-05T22:56:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/mono/SkiaSharp/pull/5963",
+      "number": 5963,
+      "title": "Strip [UnmanagedCallConv] for browser-wasm AOT to avoid Mono AOT abort",
+      "repo": "mono/SkiaSharp",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-05T21:46:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41053",
+      "number": 41053,
+      "title": "[iOS] Fix VoiceOver stuck in TitleView",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-05T20:26:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41336",
+      "number": 41336,
+      "title": "BindingSourceGen: create SetBinding bindings of the target property type",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T20:22:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41339",
+      "number": 41339,
+      "title": "Reduce warnings in test projects",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T20:21:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41342",
+      "number": 41342,
+      "title": "[candidate/11 sr3] [Windows] Fix MakeVisible oversized-item device test closing its window mid-layout",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T20:21:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41340",
+      "number": 41340,
+      "title": "Provision workloads before Arcade SDK evaluation",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T20:16:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41341",
+      "number": 41341,
+      "title": "[autopilot] Fix the CS8892 and CA1416 build break on net11",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-05T18:34:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40690",
+      "number": 40690,
+      "title": "[Windows] Fix ScrollToPosition.MakeVisible behavior on subsequent button clicks",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-05T18:30:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41334",
+      "number": 41334,
+      "title": "[Catalyst] Dismiss the device-test context menu without needing PostEvent permission",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-05T18:29:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41188",
+      "number": 41188,
+      "title": "Reduce per-element allocations and make RelativeSource ancestor bindings scale linearly",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T17:30:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41338",
+      "number": 41338,
+      "title": "[Android] Enable nullable annotations in View device tests",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-05T17:30:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/41337",
       "number": 41337,
       "title": "[ci] /review run-tests: fix the single-suite crash after dispatch",
@@ -147361,7 +147501,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-05T16:46:48.360Z",
+  "lastUpdated": "2026-12-06T05:33:46.099Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
