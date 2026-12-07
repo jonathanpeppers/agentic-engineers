@@ -5,12 +5,12 @@ on:
     branches: ["main"]
   pull_request:
     branches: ["main"]
+  schedule:
+    - cron: '20 9 * * 1'
   workflow_dispatch:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: "pages-${{ github.ref }}"
@@ -19,12 +19,17 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     defaults:
       run:
         working-directory: docs
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
@@ -36,6 +41,21 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+
+      - name: Test AI review monitoring
+        run: node --test ../scripts/review-monitor.test.mjs
+
+      - name: Generate ASP.NET Core review aggregates
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node ../scripts/review-monitor.mjs "$RUNNER_TEMP/ai_review_monitor.json"
+          cp "$RUNNER_TEMP/ai_review_monitor.json" _data/ai_review_monitor.json
+
+      - name: Use synthetic review aggregates for validation
+        if: github.ref != 'refs/heads/main'
+        run: cp ../scripts/fixtures/review-monitor.json _data/ai_review_monitor.json
 
       - name: Build with Jekyll
         run: bundle exec jekyll build
@@ -57,6 +77,9 @@ jobs:
 
   deploy:
     if: github.ref == 'refs/heads/main'
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

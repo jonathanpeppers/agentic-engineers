@@ -1,0 +1,61 @@
+---
+layout: default
+title: AI Review Monitoring
+permalink: /ai-review-monitoring/
+---
+{% assign report = site.data.ai_review_monitor %}
+<style>
+    .review-monitor { max-width: 1060px; margin: auto; padding: 32px 24px; }
+    .review-monitor h2 { margin-top: 24px; }
+    .review-monitor h3, .review-monitor p { margin: 10px 0; }
+    .review-monitor p { line-height: 1.55; }
+    .review-monitor .table-scroll { overflow-x: auto; }
+    .review-monitor table { width: 100%; border-collapse: collapse; background: white; }
+    .review-monitor th, .review-monitor td { padding: 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    .review-monitor thead { background: #e0e7ff; }
+</style>
+
+<main class="review-monitor">
+    <h1>ASP.NET Core AI review monitoring</h1>
+    {% if report %}
+    <p><strong>{{ report.merged }} PRs</strong> merged into <code>dotnet/aspnetcore:main</code> from {{ report.start }} up to (not including) {{ report.endExclusive }} UTC.</p>
+    {% for source in report.sources %}
+    <section>
+        <h2>{% if source.source == 'ccr' %}Native Copilot code review (CCR){% else %}Hosted review (GitHub Actions){% endif %}</h2>
+        <p>{{ source.submissions }} published review submissions before merge. {{ source.reviewsWithoutInline }} had no visible inline findings.</p>
+        <h3 id="{{ source.source }}-rounds">Review submissions per merged PR by size</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-rounds">
+            <table aria-labelledby="{{ source.source }}-rounds">
+                <thead><tr>
+                    <th scope="col">Lines changed in PR</th><th scope="col">0 observed</th><th scope="col">1</th>
+                    <th scope="col">2</th><th scope="col">3</th><th scope="col">4+</th>
+                </tr></thead>
+                <tbody>
+                    {% for size in source.sizes %}
+                    <tr><th scope="row">{{ size.label }}</th>{% for count in size.rounds %}<td>{{ count }}</td>{% endfor %}</tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <h3 id="{{ source.source }}-outcomes">Inline findings through merge ({{ source.findings }})</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-outcomes">
+            <table aria-labelledby="{{ source.source }}-outcomes">
+                <thead><tr>
+                    <th scope="col">Lines changed</th><th scope="col">Replied without line change</th>
+                    <th scope="col">Reaction only</th><th scope="col">No observed response</th><th scope="col">Could not classify</th>
+                </tr></thead>
+                <tbody><tr>
+                    <td>{{ source.outcomes.changed }}</td><td>{{ source.outcomes.replied }}</td>
+                    <td>{{ source.outcomes.reacted }}</td><td>{{ source.outcomes.unanswered }}</td><td>{{ source.outcomes.unknown }}</td>
+                </tr></tbody>
+            </table>
+        </div>
+    </section>
+    {% endfor %}
+    <h2>What the counts mean</h2>
+    <p>PR size is additions plus deletions reported by GitHub. A round is a distinct submitted review, even on the same commit. Zero means no qualifying review was observed. Hosted counts include only reviews attributed to the ASP.NET Core workflow, not PR conversation comments or silent runs. Unattributed GitHub Actions submissions excluded: {{ report.unverifiedActionsReviews }}.</p>
+    <p>Line changes are overlaps in the retained PR history, using committer timestamps to approximate when changes happened. They are not proof of a fix or exact push timing. A reply shows engagement, not disagreement. Only replies and reactions still visible at collection time count. Missing or ambiguous line history is not counted as no response. Reviews without visible inline findings are not assigned line outcomes.</p>
+    {% else %}
+    <p>No review report has been generated for this build.</p>
+    {% endif %}
+</main>

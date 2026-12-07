@@ -2,17 +2,9 @@
 
 Documents and links from our group, "Agentic Engineers", at Microsoft.
 
-The [PR Dashboard](https://agentic-engineers.net/dashboard/) includes review rounds below Monthly Totals. It counts distinct commits reviewed by native Copilot on PRs merged into `main` for `dotnet/aspnetcore` and `dotnet/maui`. Use **Filter by Repo** to select a repository; **All Repos** shows the measured repositories separately. Month and author filters do not apply to review rounds.
+The [AI Review Monitoring page](https://agentic-engineers.net/ai-review-monitoring/) reports published native Copilot and hosted review submissions for `dotnet/aspnetcore` PRs merged into `main`. It groups PRs by additions plus deletions and reports observable inline finding outcomes through merge.
 
-The existing **Fetch PRs from Repos** workflow appends completed UTC merge weeks on its normal schedule, or on a default-branch manual run with no month/year override. Collection waits at least eight hours after week close for GitHub search indexing.
-
-To collect a standalone range locally, run the collector from the repo root with Node.js and authenticated GitHub CLI access to GitHub.com. Pass a UTC Monday start and an exclusive UTC Monday end:
-
-```sh
-node scripts/collect-convergence.mjs 2026-11-16 2026-11-30
-```
-
-Use `--write docs/_data/convergence.json` before the dates to replace the snapshot atomically after schema and week coverage checks. The collector publishes weekly aggregate counts only, including merged PRs with no observed rounds. To add a public repository, add its repository and target branch to `repositories` in the collector, then regenerate the snapshot for the full existing date range.
+The Pages workflow generates aggregates from public GitHub data for the two most recent completed UTC merge weeks, including on a Monday schedule. No measurement snapshot is committed. For a local preview with synthetic data, copy `scripts/fixtures/review-monitor.json` to `docs/_data/ai_review_monitor.json` and run `bundle exec jekyll serve` from `docs`.
 
 > **Microsoft Employees:** You can also view the internal wiki page on how to join: [Agentic Engineers Wiki](https://dev.azure.com/devdiv/DevDiv/_wiki/wikis/DevDiv.wiki/50016/Agentic-Engineers)
 

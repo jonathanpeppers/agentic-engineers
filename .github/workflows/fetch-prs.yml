@@ -13,7 +13,6 @@ on:
   pull_request:
     paths:
       - '.github/workflows/fetch-prs.yml'
-      - 'scripts/collect-convergence*.mjs'
 
 permissions:
   contents: write
@@ -25,12 +24,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Test convergence aggregation
-        if: github.event_name == 'pull_request'
-        run: node --test scripts/collect-convergence.test.mjs
-
       - name: Fetch PRs and update data
-        id: adoption
         uses: actions/github-script@v7
         with:
           github-token: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
@@ -271,21 +265,20 @@ jobs:
             fs.writeFileSync(dataPath, JSON.stringify(outputData, null, 2));
             console.log(`Saved ${allPRs.length} PRs to ${dataPath}`);
 
-      - name: Append completed convergence weeks
-        if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.month_year == ''))
-        env:
-          GH_TOKEN: ${{ secrets.PAT_TOKEN || secrets.GITHUB_TOKEN }}
-        run: node scripts/collect-convergence.mjs --append docs/_data/convergence.json
-
       - name: Commit and push changes
-        if: ${{ !cancelled() && github.event_name != 'pull_request' && steps.adoption.outcome == 'success' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          TARGET_BRANCH="$GITHUB_REF_NAME"
+          
+          # Determine target branch
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            TARGET_BRANCH="${{ github.head_ref }}"
+          else
+            TARGET_BRANCH="${{ github.ref_name }}"
+          fi
           
           # Stash local changes before fetching/checkout
-          git stash push -m "pr-data-changes" -- docs/_data/prs.json docs/_data/convergence.json
+          git stash push -m "pr-data-changes" -- docs/_data/prs.json || true
           
           # Fetch latest and checkout
           git fetch origin "$TARGET_BRANCH"
@@ -294,7 +287,7 @@ jobs:
           # Restore stashed changes - fail if there's a merge conflict
           if git stash list | grep -q "pr-data-changes"; then
             if ! git stash pop; then
-              echo "::error::Merge conflict detected when applying stashed PR data changes"
+              echo "::error::Merge conflict detected when applying stashed changes to prs.json"
               echo "This can happen when multiple workflow runs modify the file simultaneously."
               echo "Please re-run the workflow."
               git stash drop || true
@@ -302,6 +295,14 @@ jobs:
             fi
           fi
           
-          git add docs/_data/prs.json docs/_data/convergence.json
-          git diff --staged --quiet || git commit -m "Update PR data"
+          # Commit and push
+          # Skip CI on PRs to avoid triggering unnecessary workflow runs,
+          # but allow it on main so the Pages deployment workflow runs.
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            COMMIT_MSG="Update PR data [skip ci]"
+          else
+            COMMIT_MSG="Update PR data"
+          fi
+          git add docs/_data/prs.json
+          git diff --staged --quiet || git commit -m "$COMMIT_MSG"
           git push origin "$TARGET_BRANCH"
