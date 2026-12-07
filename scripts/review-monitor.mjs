@@ -63,6 +63,44 @@ export function hostedRun(review, number, { repo, hosted } = repositories[0]) {
   return markers.length === 1 && footers.length === 1 && markers[0][1] === footers[0][1] ? markers[0][1] : null;
 }
 
+export async function pullBatch(repo, numbers, { api, pages }) {
+  const [owner, name] = repo.split('/');
+  const fields = `number createdAt updatedAt merged mergedAt baseRefName baseRepository { nameWithOwner }
+    headRefOid additions deletions commits(first:1) { totalCount }
+    reviews(first:10) { totalCount pageInfo { hasNextPage } nodes {
+      fullDatabaseId state submittedAt body commit { oid } author { login __typename }
+    } }`;
+  const pulls = numbers.map(number => `p${number}: pullRequest(number:${number}) { ${fields} }`).join('\n');
+  const query = `query($owner:String!,$name:String!) { repository(owner:$owner,name:$name) { ${pulls} } }`;
+  const result = await api('graphql', '-f', `query=${query}`, '-f', `owner=${owner}`, '-f', `name=${name}`);
+  if (result.errors?.length) throw new Error('Incomplete GitHub PR batch');
+  return Promise.all(numbers.map(async number => {
+    const row = result.data?.repository?.[`p${number}`];
+    if (row?.number !== number || !Array.isArray(row.reviews?.nodes) ||
+        typeof row.reviews.pageInfo?.hasNextPage !== 'boolean' ||
+        (!row.reviews.pageInfo.hasNextPage && row.reviews.nodes.length !== row.reviews.totalCount)) {
+      throw new Error('Incomplete GitHub PR batch');
+    }
+    const pr = {
+      created_at: row.createdAt, updated_at: row.updatedAt, merged: row.merged, merged_at: row.mergedAt,
+      base: { ref: row.baseRefName, repo: { full_name: row.baseRepository?.nameWithOwner } },
+      head: { sha: row.headRefOid }, additions: row.additions, deletions: row.deletions,
+      commits: row.commits?.totalCount
+    };
+    const reviews = row.reviews.pageInfo?.hasNextPage === true ? await pages(`repos/${repo}/pulls/${number}/reviews`) :
+      row.reviews.nodes.map(review => ({
+        id: Number(review.fullDatabaseId), state: review.state, submitted_at: review.submittedAt,
+        body: review.body, commit_id: review.commit?.oid,
+        user: review.author && {
+          type: review.author.__typename,
+          login: review.author.__typename === 'Bot' && !review.author.login.endsWith('[bot]') ?
+            `${review.author.login}[bot]` : review.author.login
+        }
+      }));
+    return [pr, reviews];
+  }));
+}
+
 // Only carry a range across patches that contain every changed line GitHub reports.
 export function mapRange(file, start, end) {
   if (file.status === 'removed' && !file.patch) return null;
@@ -105,22 +143,27 @@ export function mapRange(file, start, end) {
   return changed ? { changed: true } : { start: start + offset, end: end + offset };
 }
 
-export async function lineChange(finding, review, pr, history, filesFor) {
+export async function lineChange(finding, review, pr, history, filesFor, cutoff = Date.parse(pr.merged_at)) {
   const { original_commit_id: anchor, original_line: last } = finding;
   let start = finding.original_start_line ?? last, end = last, path = finding.path;
   if (finding.subject_type !== 'line' || finding.side !== 'RIGHT' ||
       (finding.start_side && finding.start_side !== 'RIGHT') || !Number.isSafeInteger(start) ||
       !Number.isSafeInteger(end) || start < 1 || end < start || typeof path !== 'string' || !path ||
       !sha.test(anchor) || anchor !== review.commit_id) return null;
-  if (!history || history.at(-1)?.sha !== pr.head.sha) return null;
-  const index = history.findIndex(commit => commit.sha === anchor);
-  if (index < 0) return null;
-  for (let i = index + 1; i < history.length; i++) {
-    if (history[i].parents?.length !== 1 || history[i].parents[0].sha !== history[i - 1].sha) return null;
+  if (!history) return null;
+  const commits = new Map(history.map(commit => [commit.sha, commit]));
+  if (commits.size !== history.length) return null;
+  const chain = [];
+  let commit = commits.get(pr.head.sha);
+  while (commit && commit.sha !== anchor && chain.length < history.length) {
+    chain.push(commit);
+    commit = commits.get(commit.parents?.[0]?.sha);
   }
+  if (commit?.sha !== anchor) return null;
+
   const published = Math.max(Date.parse(finding.created_at), Date.parse(review.submitted_at));
-  for (const commit of history.slice(index + 1)) {
-    const files = await filesFor(commit.sha);
+  for (const commit of chain.reverse()) {
+    const files = await filesFor(commit.sha, commit.parents[0].sha);
     if (!files) return null;
     const matches = files.filter(file => file.filename === path || file.previous_filename === path);
     if (!matches.length) continue;
@@ -131,7 +174,7 @@ export async function lineChange(finding, review, pr, history, filesFor) {
     if (result.changed) {
       // An older descendant can already exist when a review on a stale SHA is published.
       const committed = Date.parse(commit.commit?.committer?.date);
-      return committed > published && committed <= Date.parse(pr.merged_at) ? true : null;
+      return committed > published && committed <= cutoff ? true : null;
     }
     ({ start, end } = result);
     path = file.filename;
@@ -161,48 +204,65 @@ function sizeIndex(pr) {
 
 function newReport(start, end, merged, enabledSources) {
   return {
-    start: dateOnly(start), endExclusive: dateOnly(end), merged, unverifiedActionsReviews: 0,
+    start: dateOnly(start), endExclusive: dateOnly(end), merged, unmerged: 0, unverifiedActionsReviews: 0,
+    links: { pulls: [], unverifiedReviews: [] },
     sources: enabledSources.map(source => ({
       source, submissions: 0, reviewsWithoutInline: 0, findings: 0,
       sizes: sizes.map(label => ({ label, rounds: [0, 0, 0, 0, 0] })),
-      outcomes: Object.fromEntries(outcomes.map(key => [key, 0]))
+      outcomes: Object.fromEntries(outcomes.map(key => [key, 0])),
+      links: {
+        reviews: [], withoutInline: [],
+        rounds: sizes.map(() => Array.from({ length: 5 }, () => [])),
+        outcomes: Object.fromEntries(outcomes.map(key => [key, []]))
+      }
     }))
   };
 }
 
-async function searchWeek({ repo, base }, from, until, api) {
-  const q = `repo:${repo} is:pr is:merged base:${base} merged:${dateOnly(from)}..${dateOnly(until - day)}`;
+async function searchPRs(q, api) {
   const result = await api('search/issues', '-X', 'GET', '-f', `q=${q}`, '-F', 'per_page=100', '--paginate', '--slurp');
   if (!Array.isArray(result) || !result.length) throw new Error('Missing GitHub search results');
   const expected = result[0].total_count;
   const numbers = result.flatMap(page => page.items.map(item => item.number));
   if (expected > 1000 || result.some(page => page.incomplete_results !== false || page.total_count !== expected) ||
       numbers.length !== expected || new Set(numbers).size !== expected ||
-      numbers.some(n => !Number.isSafeInteger(n) || n <= 0)) throw new Error('Incomplete GitHub merge search');
+      numbers.some(n => !Number.isSafeInteger(n) || n <= 0)) throw new Error('Incomplete GitHub PR search');
   return numbers;
 }
 
-async function commitFiles(repo, oid, api) {
+async function commitFiles(repo, oid, parent, api) {
   const result = await api(`repos/${repo}/commits/${oid}`, '-X', 'GET', '-F', 'per_page=100', '--paginate', '--slurp');
-  if (!Array.isArray(result) || !result.length || !result.every(page => page.sha === oid && Array.isArray(page.files))) return null;
+  // GitHub's commit file list compares the commit to its first parent, including for merges.
+  if (!Array.isArray(result) || !result.length ||
+      !result.every(page => page.sha === oid && page.parents?.[0]?.sha === parent && Array.isArray(page.files))) return null;
   const files = result.flatMap(page => page.files);
   if (!files.every(file => typeof file?.filename === 'string') || files.length >= 3000 ||
       new Set(files.map(file => file.filename)).size !== files.length) return null;
   return files;
 }
 
-async function inspect(target, number, from, until, report, runs, { api, pages }) {
+async function inspect(target, number, from, until, report, runs, { api, pages }, unmerged, details) {
   const { repo, base, hosted } = target;
   const endpoint = `repos/${repo}/pulls/${number}`;
-  const [pr, reviews] = await Promise.all([api(endpoint), pages(`${endpoint}/reviews`)]);
+  const [pr, reviews] = details;
+  if (unmerged) {
+    if (!reviews.some(review => inWindow(review.submitted_at, from, until - 1) && hostedRun(review, number, target))) return;
+  }
   const opened = Date.parse(pr.created_at), merged = Date.parse(pr.merged_at);
-  if (!pr.merged || pr.base?.ref !== base || pr.base?.repo?.full_name !== repo ||
-      !(opened <= merged && merged >= from && merged < until)) throw new Error('PR outside the expected merge cohort');
+  if (pr.base?.ref !== base || pr.base?.repo?.full_name !== repo) throw new Error('PR outside the configured target');
+  if (unmerged) {
+    if (!(opened < until) || (pr.merged && merged < until)) return;
+  } else if (!pr.merged || !(opened <= merged && merged >= from && merged < until)) {
+    throw new Error('PR outside the expected merge cohort');
+  }
+  const cutoff = unmerged ? until - 1 : merged;
+  const reviewStart = unmerged ? Math.max(from, opened) : opened;
   const accepted = new Map(), counts = { ccr: 0, hosted: 0 }, reviewById = new Map();
+  const unverified = [];
   for (const review of reviews) {
-    if (!Number.isSafeInteger(review.id) || reviewById.has(review.id)) throw new Error('Invalid or duplicate review ID');
+    if (!Number.isSafeInteger(review.id) || review.id <= 0 || reviewById.has(review.id)) throw new Error('Invalid or duplicate review ID');
     reviewById.set(review.id, review);
-    if (review.state === 'PENDING' || !inWindow(review.submitted_at, opened, merged)) continue;
+    if (review.state === 'PENDING' || !inWindow(review.submitted_at, reviewStart, cutoff)) continue;
     let source;
     if (review.user?.type === 'Bot' && /^copilot-pull-request-reviewer(?:\[bot\])?$/i.test(review.user.login)) {
       source = 'ccr';
@@ -215,49 +275,67 @@ async function inspect(target, number, from, until, report, runs, { api, pages }
             meta.path?.split('@')[0] === hosted.path &&
             meta.event === hosted.event && inWindow(meta.created_at, opened, Date.parse(review.submitted_at))) source = 'hosted';
       }
-      if (!source) report.unverifiedActionsReviews++;
+      if (!source) {
+        unverified.push([number, review.id]);
+      }
     }
     if (source) {
       counts[source]++;
       accepted.set(review.id, { review, source });
     }
   }
+  if (unmerged && counts.hosted === 0) return;
+  if (unmerged) report.unmerged++;
+  report.links.pulls.push([number]);
+  report.unverifiedActionsReviews += unverified.length;
+  report.links.unverifiedReviews.push(...unverified);
+  const size = sizeIndex(pr);
   for (const stats of report.sources) {
+    const bucket = Math.min(counts[stats.source], 4);
     stats.submissions += counts[stats.source];
-    stats.sizes[sizeIndex(pr)].rounds[Math.min(counts[stats.source], 4)]++;
+    stats.sizes[size].rounds[bucket]++;
+    stats.links.rounds[size][bucket].push([number]);
   }
   if (!accepted.size) return;
   const comments = await pages(`${endpoint}/comments`);
-  if (new Set(comments.map(comment => comment.id)).size !== comments.length) throw new Error('Duplicate inline comments');
-  const visible = comments.filter(comment => inWindow(comment.created_at, opened, merged));
+  if (!comments.every(comment => Number.isSafeInteger(comment.id) && comment.id > 0) ||
+      new Set(comments.map(comment => comment.id)).size !== comments.length) throw new Error('Invalid or duplicate inline comment ID');
+  const visible = comments.filter(comment => inWindow(comment.created_at, opened, cutoff));
   const findings = visible.filter(comment => !comment.in_reply_to_id && accepted.has(comment.pull_request_review_id));
   const inline = new Set(findings.map(comment => comment.pull_request_review_id));
   for (const [id, { source }] of accepted) {
-    if (!inline.has(id)) report.sources.find(s => s.source === source).reviewsWithoutInline++;
-  }
-  if (!findings.length) return;
-  let history = null;
-  if (Number.isSafeInteger(pr.commits) && pr.commits > 0 && pr.commits <= 250) {
-    const [commits, timeline] = await Promise.all([pages(`${endpoint}/commits`), pages(`repos/${repo}/issues/${number}/timeline`)]);
-    if (commits.length === pr.commits &&
-        !timeline.some(event => event.event === 'head_ref_force_pushed' && inWindow(event.created_at, opened, merged))) {
-      history = commits;
+    const stats = report.sources.find(s => s.source === source);
+    const link = [number, id];
+    stats.links.reviews.push(link);
+    if (!inline.has(id)) {
+      stats.reviewsWithoutInline++;
+      stats.links.withoutInline.push(link);
     }
   }
+  if (!findings.length) return;
+  let history = null, forcePushes = [];
+  if ((!unmerged || Date.parse(pr.updated_at) <= cutoff) &&
+      Number.isSafeInteger(pr.commits) && pr.commits > 0 && pr.commits <= 250) {
+    const [commits, timeline] = await Promise.all([pages(`${endpoint}/commits`), pages(`repos/${repo}/issues/${number}/timeline`)]);
+    if (commits.length === pr.commits) history = commits;
+    forcePushes = timeline.filter(event => event.event === 'head_ref_force_pushed').map(event => Date.parse(event.created_at));
+  }
   const files = new Map();
-  const filesFor = oid => {
-    if (!files.has(oid)) files.set(oid, commitFiles(repo, oid, api).catch(missingEvidence));
+  const filesFor = (oid, parent) => {
+    if (!files.has(oid)) files.set(oid, commitFiles(repo, oid, parent, api).catch(missingEvidence));
     return files.get(oid);
   };
   for (const finding of findings) {
     const { review, source } = accepted.get(finding.pull_request_review_id);
-    const published = Math.max(Date.parse(finding.created_at), Date.parse(review.submitted_at));
-    const changed = await lineChange(finding, review, pr, history, filesFor);
+    const created = Date.parse(finding.created_at);
+    const published = Math.max(created, Date.parse(review.submitted_at));
+    const rewritten = forcePushes.some(time => !Number.isFinite(time) || (time >= created && time <= cutoff));
+    const changed = rewritten ? null : await lineChange(finding, review, pr, history, filesFor, cutoff);
     let replied = false;
     for (const comment of visible) {
-      if (comment.in_reply_to_id !== finding.id || !inWindow(comment.created_at, published, merged)) continue;
+      if (comment.in_reply_to_id !== finding.id || !inWindow(comment.created_at, published, cutoff)) continue;
       const parent = reviewById.get(comment.pull_request_review_id);
-      if (!comment.pull_request_review_id || (parent?.state !== 'PENDING' && inWindow(parent?.submitted_at, published, merged))) {
+      if (!comment.pull_request_review_id || (parent?.state !== 'PENDING' && inWindow(parent?.submitted_at, published, cutoff))) {
         replied = true;
         break;
       }
@@ -266,11 +344,13 @@ async function inspect(target, number, from, until, report, runs, { api, pages }
     let reacted = false;
     if (changed === false && replied === false && finding.reactions?.total_count !== 0) {
       const reactions = await pages(`repos/${repo}/pulls/comments/${finding.id}/reactions`).catch(missingEvidence);
-      reacted = reactions ? reactions.some(reaction => inWindow(reaction.created_at, published, merged)) : null;
+      reacted = reactions ? reactions.some(reaction => inWindow(reaction.created_at, published, cutoff)) : null;
     }
     const stats = report.sources.find(s => s.source === source);
+    const outcome = classify(changed, replied, reacted);
     stats.findings++;
-    stats.outcomes[classify(changed, replied, reacted)]++;
+    stats.outcomes[outcome]++;
+    stats.links.outcomes[outcome].push([number, finding.id]);
   }
 }
 
@@ -291,12 +371,22 @@ export function validateReport(report, expected, enabledSources = sources) {
     names.every(name => Object.hasOwn(value, name));
   const count = n => Number.isSafeInteger(n) && n >= 0;
   const sum = values => values.reduce((a, b) => a + b, 0);
-  if (!keys(report, ['start', 'endExclusive', 'merged', 'unverifiedActionsReviews', 'sources']) ||
+  if (!keys(report, ['start', 'endExclusive', 'merged', 'unmerged', 'unverifiedActionsReviews', 'sources', 'links']) ||
       report.start !== dateOnly(expected[0]) || report.endExclusive !== dateOnly(expected[1]) ||
-      !count(report.merged) || !count(report.unverifiedActionsReviews) ||
+      !count(report.merged) || !count(report.unmerged) || !count(report.unverifiedActionsReviews) ||
       !Array.isArray(report.sources) || report.sources.length !== enabledSources.length) throw new Error('Invalid review report');
+  const total = report.merged + report.unmerged;
+  const validLinks = (list, total, width) => Array.isArray(list) && list.length === total &&
+    list.every(ref => Array.isArray(ref) && ref.length === width && ref.every(n => count(n) && n > 0)) &&
+    new Set(list.map(ref => ref.join(':'))).size === list.length;
+  if (!keys(report.links, ['pulls', 'unverifiedReviews']) ||
+      !validLinks(report.links.pulls, total, 1) ||
+      !validLinks(report.links.unverifiedReviews, report.unverifiedActionsReviews, 2)) throw new Error('Invalid report links');
+  const prNumbers = new Set(report.links.pulls.flat());
+  const inCohort = list => list.every(([number]) => prNumbers.has(number));
+  if (!inCohort(report.links.unverifiedReviews)) throw new Error('Review links outside cohort');
   for (const [i, row] of report.sources.entries()) {
-    if (!keys(row, ['source', 'submissions', 'reviewsWithoutInline', 'findings', 'sizes', 'outcomes']) ||
+    if (!keys(row, ['source', 'submissions', 'reviewsWithoutInline', 'findings', 'sizes', 'outcomes', 'links']) ||
         row.source !== enabledSources[i] || ![row.submissions, row.reviewsWithoutInline, row.findings].every(count) ||
         row.reviewsWithoutInline > row.submissions || row.findings < row.submissions - row.reviewsWithoutInline ||
         !keys(row.outcomes, outcomes) || !Object.values(row.outcomes).every(count) ||
@@ -304,13 +394,28 @@ export function validateReport(report, expected, enabledSources = sources) {
         row.sizes.length !== sizes.length || !row.sizes.every((size, j) =>
           keys(size, ['label', 'rounds']) && size.label === sizes[j] && Array.isArray(size.rounds) &&
           size.rounds.length === 5 && size.rounds.every(count)) ||
-        sum(row.sizes.flatMap(size => size.rounds)) !== report.merged) {
+        sum(row.sizes.flatMap(size => size.rounds)) !== total) {
       throw new Error('Invalid review source totals');
     }
     const minimum = sum(row.sizes.flatMap(size => size.rounds.map((n, rounds) => n * rounds)));
     if (minimum > row.submissions || (minimum !== row.submissions && row.sizes.every(size => size.rounds[4] === 0))) {
       throw new Error('Invalid review submission distribution');
     }
+    const links = row.links;
+    if (!keys(links, ['reviews', 'withoutInline', 'rounds', 'outcomes']) ||
+        !validLinks(links.reviews, row.submissions, 2) || !inCohort(links.reviews) ||
+        !validLinks(links.withoutInline, row.reviewsWithoutInline, 2) ||
+        !keys(links.outcomes, outcomes) ||
+        !outcomes.every(key => validLinks(links.outcomes[key], row.outcomes[key], 2)) ||
+        !Array.isArray(links.rounds) || links.rounds.length !== sizes.length ||
+        !links.rounds.every((bins, j) => Array.isArray(bins) && bins.length === 5 &&
+          bins.every((refs, k) => validLinks(refs, row.sizes[j].rounds[k], 1)))) throw new Error('Invalid review source links');
+    const reviews = new Set(links.reviews.map(ref => ref.join(':')));
+    const comments = Object.values(links.outcomes).flat();
+    const pulls = links.rounds.flat(1).flat(1);
+    if (!links.withoutInline.every(ref => reviews.has(ref.join(':'))) ||
+        !inCohort(comments) || !validLinks(comments, row.findings, 2) ||
+        !inCohort(pulls) || !validLinks(pulls, total, 1)) throw new Error('Review links do not reconcile');
   }
   if (report.sources.length > 1 &&
       !report.sources[0].sizes.every((size, i) => sum(size.rounds) === sum(report.sources[1].sizes[i].rounds))) {
@@ -322,21 +427,41 @@ export async function collect(start, end, read = { api, pages }, target = reposi
   if (start % day !== 0 || end % day !== 0 || start >= end) throw new Error('Expected a complete UTC date window');
   const metadata = await read.api(`repos/${target.repo}`);
   if (metadata.visibility !== 'public' || metadata.full_name !== target.repo) throw new Error('Expected a public repository');
+  const scope = `repo:${target.repo} is:pr base:${target.base}`;
   const cohorts = [];
   for (let from = start; from < end; from += week) {
     const until = Math.min(from + week, end);
-    cohorts.push({ from, until, numbers: await searchWeek(target, from, until, read.api) });
+    const q = `${scope} is:merged merged:${dateOnly(from)}..${dateOnly(until - day)}`;
+    cohorts.push({ from, until, numbers: await searchPRs(q, read.api) });
   }
   const numbers = cohorts.flatMap(cohort => cohort.numbers);
-  if (new Set(numbers).size !== numbers.length) throw new Error('Duplicate PRs across merge weeks');
+  const merged = new Set(numbers);
+  if (merged.size !== numbers.length) throw new Error('Duplicate PRs across merge weeks');
   const enabledSources = target.hosted ? sources : ['ccr'];
   const report = newReport(start, end, numbers.length, enabledSources), runs = new Map();
-  for (const { from, until, numbers } of cohorts) {
-    for (let i = 0; i < numbers.length; i += 3) {
-      await Promise.all(numbers.slice(i, i + 3).map(number => inspect(target, number, from, until, report, runs, read)));
+  const inspectCohort = async (numbers, from, until, unmerged) => {
+    for (let i = 0; i < numbers.length; i += 12) {
+      const batch = numbers.slice(i, i + 12);
+      const details = await (read.pullBatch ?? pullBatch)(target.repo, batch, read);
+      for (let j = 0; j < batch.length; j += 3) {
+        await Promise.all(batch.slice(j, j + 3).map((number, k) =>
+          inspect(target, number, from, until, report, runs, read, unmerged, details[j + k])));
+      }
     }
+  };
+  for (const { from, until, numbers } of cohorts) {
+    await inspectCohort(numbers, from, until, false);
+  }
+  if (target.hosted) {
+    const candidates = await searchPRs(`${scope} updated:>=${dateOnly(start)} reviewed-by:github-actions[bot]`, read.api);
+    await inspectCohort(candidates.filter(number => !merged.has(number)), start, end, true);
   }
   validateReport(report, [start, end], enabledSources);
+  const lists = [report.links.pulls, report.links.unverifiedReviews];
+  for (const { links } of report.sources) {
+    lists.push(links.reviews, links.withoutInline, ...links.rounds.flat(), ...Object.values(links.outcomes));
+  }
+  for (const list of lists) list.sort(([a, first = 0], [b, second = 0]) => a - b || first - second);
   return report;
 }
 

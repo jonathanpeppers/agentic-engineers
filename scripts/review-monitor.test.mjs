@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { classify, collect, hostedRun, lineChange, mapRange, reportWindow, validateReport } from './review-monitor.mjs';
+import { classify, collect as collectReport, hostedRun, lineChange, mapRange, pullBatch, reportWindow, validateReport } from './review-monitor.mjs';
 
 const reviewed = 'a'.repeat(40), next = 'b'.repeat(40), head = 'c'.repeat(40);
 const finding = {
@@ -29,6 +29,14 @@ function hostedPublication(number) {
   };
 }
 
+const collect = (start, end, read, target) => collectReport(start, end, {
+  ...read,
+  pullBatch: (repo, numbers) => Promise.all(numbers.map(number => {
+    const endpoint = `repos/${repo}/pulls/${number}`;
+    return Promise.all([read.api(endpoint), read.pages(`${endpoint}/reviews`)]);
+  }))
+}, target);
+
 test('attributes hosted reviews only with matching workflow, PR and bot provenance', () => {
   const publication = hostedPublication(42);
   const { body } = publication;
@@ -39,6 +47,35 @@ test('attributes hosted reviews only with matching workflow, PR and bot provenan
   assert.equal(hostedRun({ ...publication, user: { type: 'User', login: 'github-actions[bot]' } }, 42), null);
 });
 
+test('batches PR details and keeps complete review IDs and attribution', async () => {
+  const { body } = hostedPublication(42);
+  const row = {
+    number: 42, headRefOid: reviewed, baseRefName: 'main', baseRepository: { nameWithOwner: 'dotnet/aspnetcore' },
+    reviews: { totalCount: 1, pageInfo: { hasNextPage: false }, nodes: [{
+      fullDatabaseId: '6041755318', state: 'COMMENTED', submittedAt: review.submitted_at,
+      body, commit: { oid: reviewed }, author: { __typename: 'Bot', login: 'github-actions' }
+    }] }
+  };
+  const remainingReviews = [{ id: 17 }];
+  const [[first, reviews], [, allReviews]] = await pullBatch('dotnet/aspnetcore', [42, 43], {
+    api: async (endpoint, ...args) => {
+      assert.equal(endpoint, 'graphql');
+      assert.match(args[1], /p42: pullRequest\(number:42\)[\s\S]*p43: pullRequest\(number:43\)/);
+      return { data: { repository: { p42: row, p43: {
+        ...row, number: 43, reviews: { ...row.reviews, pageInfo: { hasNextPage: true } }
+      } } } };
+    },
+    pages: async endpoint => {
+      assert.equal(endpoint, 'repos/dotnet/aspnetcore/pulls/43/reviews');
+      return remainingReviews;
+    }
+  });
+  assert.equal(first.head.sha, reviewed);
+  assert.equal(reviews[0].id, 6041755318);
+  assert.equal(hostedRun(reviews[0], 42), '123');
+  assert.equal(allReviews, remainingReviews);
+});
+
 test('maps shifts and renames without counting them as changes to the finding', async () => {
   assert.deepEqual(mapRange(rename, 7, 8), { start: 8, end: 9 });
   assert.equal(await lineChange(finding, review, pr, history, async oid => oid === next ? [rename] : []), false);
@@ -47,9 +84,25 @@ test('maps shifts and renames without counting them as changes to the finding', 
   assert.equal(await lineChange({ ...finding, side: 'LEFT' }, review, pr, history, async () => []), null);
   assert.equal(await lineChange(finding, review, pr, history.slice(1), async () => []), null);
   assert.equal(await lineChange(finding, review, pr,
-    [...history.slice(0, 2), { ...history[2], parents: [{ sha: reviewed }] }], async () => []), null);
+    [...history.slice(0, 2), { ...history[2], parents: [{ sha: 'd'.repeat(40) }, { sha: reviewed }] }], async () => []), null);
   assert.equal(await lineChange({ ...finding, created_at: '2025-01-11T12:00:00Z' },
     review, pr, history, async oid => oid === next ? [rename] : [overwrite]), null);
+});
+
+test('follows merge commits on the first-parent path without counting side-branch commits', async () => {
+  const side = { sha: 'd'.repeat(40), parents: [{ sha: reviewed }] };
+  const merge = { ...history[2], parents: [{ sha: next }, { sha: side.sha }] };
+  const filesFor = async (oid, parent) => {
+    if (oid === next) {
+      assert.equal(parent, reviewed);
+      return [rename];
+    }
+    assert.equal(oid, head);
+    assert.equal(parent, next);
+    return [overwrite];
+  };
+  assert.equal(await lineChange(finding, review, pr, [history[0], history[1], side, merge], filesFor), true);
+  assert.equal(await lineChange(finding, review, pr, [history[0], history[1], side, merge], async () => []), false);
 });
 
 test('separates reactions and unknown evidence from no observed response', () => {
@@ -78,7 +131,6 @@ test('counts review submissions by size and uses only visible responses through 
   ];
   const api = new Map([
     [repo, { full_name: 'dotnet/aspnetcore', visibility: 'public' }],
-    ['search/issues', [{ items: [{ number: 42 }, { number: 43 }], total_count: 2, incomplete_results: false }]],
     [pull, { ...detail, additions: 30, deletions: 21 }], [quiet, { ...detail, additions: 1, deletions: 49 }],
     [`${repo}/actions/runs/123`, {
       id: 123, path: '.github/workflows/pull-request-review.lock.yml', event: 'issue_comment',
@@ -101,7 +153,15 @@ test('counts review submissions by size and uses only visible responses through 
     assert.ok(records.has(endpoint), `Unexpected test request: ${endpoint}`);
     return records.get(endpoint);
   };
-  const readers = { api: read(api), pages: read(pages) };
+  let incomplete = false;
+  const readers = {
+    api: async (endpoint, ...args) => {
+      if (endpoint !== 'search/issues') return read(api)(endpoint);
+      const items = args.some(arg => arg.includes('reviewed-by:')) ? [] : [{ number: 42 }, { number: 43 }];
+      return [{ items, total_count: items.length, incomplete_results: incomplete }];
+    },
+    pages: read(pages)
+  };
   const { merged, sources: [native, hosted], unverifiedActionsReviews } = await collect(start, end, readers);
   assert.equal(merged, 2);
   assert.equal(unverifiedActionsReviews, 1);
@@ -110,16 +170,71 @@ test('counts review submissions by size and uses only visible responses through 
   assert.deepEqual(native.sizes[0].rounds, [1, 0, 0, 0, 0]);
   assert.deepEqual(native.sizes[1].rounds, [0, 0, 1, 0, 0]);
   assert.deepEqual(native.outcomes, { changed: 0, replied: 1, reacted: 0, unanswered: 1, unknown: 0 });
+  assert.deepEqual(native.links.outcomes, { changed: [], replied: [[42, 12]], reacted: [], unanswered: [[42, 11]], unknown: [] });
+  assert.deepEqual(native.links.reviews, [[42, 1], [42, 2]]);
+  assert.deepEqual(native.links.withoutInline, [[42, 2]]);
+  assert.deepEqual(native.links.rounds[1][2], [[42]]);
   assert.deepEqual(hosted.sizes[1].rounds, [0, 1, 0, 0, 0]);
   assert.deepEqual(hosted.outcomes, { changed: 0, replied: 0, reacted: 1, unanswered: 0, unknown: 0 });
+  assert.deepEqual(hosted.links.outcomes.reacted, [[42, 13]]);
 
+  pages.set(`${repo}/issues/42/timeline`, [{ event: 'head_ref_force_pushed', created_at: detail.created_at }]);
+  assert.deepEqual((await collect(start, end, readers)).sources[0].outcomes, native.outcomes);
   pages.set(`${repo}/issues/42/timeline`, [{ event: 'head_ref_force_pushed', created_at: beforeMerge }]);
   assert.equal((await collect(start, end, readers)).sources[0].outcomes.unknown, 2);
-  api.set('search/issues', [{ items: [], total_count: 2, incomplete_results: true }]);
-  await assert.rejects(collect(start, end, readers), /Incomplete GitHub merge search/);
+  incomplete = true;
+  await assert.rejects(collect(start, end, readers), /Incomplete GitHub PR search/);
 });
 
-test('only accepts aggregate reports with matching windows and totals', () => {
+test('adds only unmerged PRs with a verified hosted submission before the cutoff', async () => {
+  const repo = 'repos/dotnet/aspnetcore', pull = `${repo}/pulls/42`;
+  const start = Date.parse('2025-01-06'), end = Date.parse('2025-01-13');
+  const detail = {
+    ...pr, head: { sha: reviewed }, merged: false, merged_at: null, created_at: '2025-01-05T12:00:00Z',
+    updated_at: '2025-01-09T12:00:00Z', commits: 1,
+    base: { ref: 'main', repo: { full_name: 'dotnet/aspnetcore' } }
+  };
+  const root = { ...finding, id: 11, pull_request_review_id: 1, reactions: { total_count: 0 } };
+  let runEvent = 'issue_comment';
+  const read = {
+    api: async (endpoint, ...args) => {
+      if (endpoint === repo) return { full_name: 'dotnet/aspnetcore', visibility: 'public' };
+      if (endpoint === pull || endpoint === `${repo}/pulls/43`) return detail;
+      if (endpoint === `${repo}/actions/runs/123`) {
+        return { id: 123, path: '.github/workflows/pull-request-review.lock.yml', event: runEvent,
+          repository: { full_name: 'dotnet/aspnetcore' }, created_at: detail.created_at };
+      }
+      assert.equal(endpoint, 'search/issues');
+      const items = args.some(arg => arg.includes('reviewed-by:')) ? [{ number: 42 }, { number: 43 }] : [];
+      return [{ items, total_count: items.length, incomplete_results: false }];
+    },
+    pages: async endpoint => {
+      if (endpoint === `${pull}/reviews`) return [{ ...review, ...hostedPublication(42), id: 1 }];
+      if (endpoint === `${repo}/pulls/43/reviews`) return [
+        { ...review, ...hostedPublication(43), id: 2, submitted_at: '2025-01-13T00:00:00Z' }
+      ];
+      if (endpoint === `${pull}/comments`) return [root];
+      if (endpoint === `${pull}/commits`) return [{ sha: reviewed }];
+      assert.equal(endpoint, `${repo}/issues/42/timeline`);
+      return [];
+    }
+  };
+  const report = await collect(start, end, read);
+  assert.equal(report.merged, 0);
+  assert.equal(report.unmerged, 1);
+  assert.deepEqual(report.links.pulls, [[42]]);
+  assert.deepEqual(report.sources[1].links.outcomes.unanswered, [[42, 11]]);
+
+  detail.merged = true;
+  detail.merged_at = '2025-01-14T00:00:00Z';
+  detail.updated_at = '2025-01-14T00:00:00Z';
+  assert.deepEqual((await collect(start, end, read)).sources[1].links.outcomes.unknown, [[42, 11]]);
+
+  runEvent = 'workflow_dispatch';
+  assert.equal((await collect(start, end, read)).unmerged, 0);
+});
+
+test('only accepts aggregate counts and matching numeric public record references', () => {
   const { reports: [{ repository, base, ...fixture }] } =
     JSON.parse(readFileSync(new URL('./fixtures/review-monitor.json', import.meta.url)));
   const window = [Date.parse(fixture.start), Date.parse(fixture.endExclusive)];
@@ -127,6 +242,12 @@ test('only accepts aggregate reports with matching windows and totals', () => {
   const leaked = structuredClone(fixture);
   leaked.sources[0].comment = 'synthetic raw record';
   assert.throws(() => validateReport(leaked, window), /Invalid review source totals/);
+  const wrongTarget = structuredClone(fixture);
+  wrongTarget.sources[0].links.outcomes.unknown = [[9, 25]];
+  assert.throws(() => validateReport(wrongTarget, window), /Review links do not reconcile/);
+  const rawLink = structuredClone(fixture);
+  rawLink.sources[0].links.outcomes.unknown = [[5, 'https://example.test']];
+  assert.throws(() => validateReport(rawLink, window), /Invalid review source links/);
   assert.throws(() => validateReport(fixture, [window[0], window[0]]), /Invalid review report/);
   fixture.sources[0].outcomes.unknown++;
   assert.throws(() => validateReport(fixture, window), /Invalid review source totals/);
@@ -162,8 +283,8 @@ test('scopes collection to a configured repository and clips a partial last week
   };
   const report = await collect(start, end, read, target);
   assert.deepEqual(searches, [
-    'q=repo:example/project is:pr is:merged base:trunk merged:2026-11-01..2026-11-07',
-    'q=repo:example/project is:pr is:merged base:trunk merged:2026-11-08..2026-11-08'
+    'q=repo:example/project is:pr base:trunk is:merged merged:2026-11-01..2026-11-07',
+    'q=repo:example/project is:pr base:trunk is:merged merged:2026-11-08..2026-11-08'
   ]);
   assert.equal(report.merged, 1);
   assert.deepEqual(report.sources.map(source => source.source), ['ccr']);
