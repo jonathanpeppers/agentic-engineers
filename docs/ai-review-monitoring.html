@@ -3,7 +3,7 @@ layout: default
 title: AI Review Monitoring
 permalink: /ai-review-monitoring/
 ---
-{% assign report = site.data.ai_review_monitor %}
+{% assign reports = site.data.ai_review_monitor.reports %}
 <style>
     .review-monitor { max-width: 1060px; margin: auto; padding: 32px 24px; }
     .review-monitor h2 { margin-top: 24px; }
@@ -17,16 +17,29 @@ permalink: /ai-review-monitoring/
 </style>
 
 <main class="review-monitor">
-    <h1>ASP.NET Core AI review monitoring</h1>
-    {% if report %}
-    <p><strong>{{ report.merged }} PRs</strong> merged into <code>dotnet/aspnetcore:main</code> from {{ report.start }} up to (not including) {{ report.endExclusive }} UTC.</p>
+    <h1>AI review monitoring</h1>
+    {% if reports and reports.size > 0 %}
+    <label for="review-repository">Repository</label>
+    <select id="review-repository">
+        {% for report in reports %}
+        <option value="{{ forloop.index }}">{{ report.repository | escape }}</option>
+        {% endfor %}
+    </select>
+    {% for report in reports %}
+    {% assign report_id = forloop.index %}
+    <div data-review-report="{{ report_id }}"{% unless forloop.first %} hidden{% endunless %}>
+    <p><strong>{{ report.merged }} PRs</strong> merged into <code>{{ report.repository | escape }}:{{ report.base | escape }}</code> from {{ report.start }} up to (not including) {{ report.endExclusive }} UTC. The report excludes incomplete UTC days.</p>
     {% for source in report.sources %}
+    {% assign source_id = source.source | append: '-' | append: report_id %}
     <section>
         <h2>{% if source.source == 'ccr' %}Native Copilot code review (CCR){% else %}Hosted review (GitHub Actions){% endif %}</h2>
         <p>{{ source.submissions }} published review submissions before merge. {{ source.reviewsWithoutInline }} had no visible inline comments.</p>
-        <h3 id="{{ source.source }}-rounds">Review submissions per merged PR by size</h3>
-        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-rounds">
-            <table aria-labelledby="{{ source.source }}-rounds">
+        {% if source.source == 'hosted' %}
+        <p>Zero means no attributable published submission was observed, not that no workflow ran. Unattributed GitHub Actions submissions excluded: {{ report.unverifiedActionsReviews }}.</p>
+        {% endif %}
+        <h3 id="{{ source_id }}-rounds">Review submissions per merged PR by size</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source_id }}-rounds">
+            <table aria-labelledby="{{ source_id }}-rounds">
                 <thead><tr>
                     <th scope="col">Lines changed in PR</th><th scope="col">0 observed</th><th scope="col">1</th>
                     <th scope="col">2</th><th scope="col">3</th><th scope="col">4+</th>
@@ -38,9 +51,9 @@ permalink: /ai-review-monitoring/
                 </tbody>
             </table>
         </div>
-        <h3 id="{{ source.source }}-outcomes">Inline comments through merge ({{ source.findings }})</h3>
-        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-outcomes">
-            <table aria-labelledby="{{ source.source }}-outcomes">
+        <h3 id="{{ source_id }}-outcomes">Inline comments through merge ({{ source.findings }})</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source_id }}-outcomes">
+            <table aria-labelledby="{{ source_id }}-outcomes">
                 <thead><tr>
                     <th scope="col">
                         Line edit in retained history
@@ -57,9 +70,26 @@ permalink: /ai-review-monitoring/
         </div>
     </section>
     {% endfor %}
+    {% assign hosted = report.sources | where: 'source', 'hosted' | first %}
+    {% unless hosted %}
+    <p>Hosted reviews are not collected for this repository.</p>
+    {% endunless %}
+    </div>
+    {% endfor %}
     <h2>What the counts mean</h2>
-    <p>PR size is additions plus deletions reported by GitHub. A round is a distinct submitted review, even on the same commit. Zero means no qualifying review was observed. Hosted counts include only reviews attributed to the ASP.NET Core workflow, not PR conversation comments or silent runs. Unattributed GitHub Actions submissions excluded: {{ report.unverifiedActionsReviews }}.</p>
+    <p>PR size is additions plus deletions reported by GitHub. Each submission counts separately, even on the same commit. Zero means no qualifying submission was observed. The tables for each repository use the same merged PRs; PRs can appear in both the native and hosted tables.</p>
     <p>A reply shows engagement, not disagreement. Only replies and reactions still visible at collection time count. Missing or ambiguous line history is not counted as no response. Reviews without visible inline comments are not assigned line outcomes. These counts describe observed activity; they do not measure reviewer effectiveness.</p>
+    <script>
+        const repositorySelect = document.getElementById('review-repository');
+        const repositoryPanels = document.querySelectorAll('[data-review-report]');
+        function showSelectedRepository() {
+            for (const panel of repositoryPanels) {
+                panel.hidden = panel.dataset.reviewReport !== repositorySelect.value;
+            }
+        }
+        repositorySelect.addEventListener('change', showSelectedRepository);
+        showSelectedRepository();
+    </script>
     {% else %}
     <p>No review report has been generated for this build.</p>
     {% endif %}

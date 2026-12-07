@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { classify, collect, hostedRun, lineChange, mapRange, validateReport } from './review-monitor.mjs';
+import { classify, collect, hostedRun, lineChange, mapRange, reportWindow, validateReport } from './review-monitor.mjs';
 
 const reviewed = 'a'.repeat(40), next = 'b'.repeat(40), head = 'c'.repeat(40);
 const finding = {
@@ -120,7 +120,8 @@ test('counts review submissions by size and uses only visible responses through 
 });
 
 test('only accepts aggregate reports with matching windows and totals', () => {
-  const fixture = JSON.parse(readFileSync(new URL('./fixtures/review-monitor.json', import.meta.url)));
+  const { reports: [{ repository, base, ...fixture }] } =
+    JSON.parse(readFileSync(new URL('./fixtures/review-monitor.json', import.meta.url)));
   const window = [Date.parse(fixture.start), Date.parse(fixture.endExclusive)];
   validateReport(fixture, window);
   const leaked = structuredClone(fixture);
@@ -129,4 +130,44 @@ test('only accepts aggregate reports with matching windows and totals', () => {
   assert.throws(() => validateReport(fixture, [window[0], window[0]]), /Invalid review report/);
   fixture.sources[0].outcomes.unknown++;
   assert.throws(() => validateReport(fixture, window), /Invalid review source totals/);
+});
+
+test('starts on November 1 and leaves eight hours for indexing the last UTC day', () => {
+  const start = Date.parse('2026-11-01');
+  assert.deepEqual(reportWindow(Date.parse('2026-12-07T07:59:59Z')), [start, Date.parse('2026-12-06')]);
+  assert.deepEqual(reportWindow(Date.parse('2026-12-07T08:00:00Z')), [start, Date.parse('2026-12-07')]);
+});
+
+test('scopes collection to a configured repository and clips a partial last week', async () => {
+  const target = { repo: 'example/project', base: 'trunk' };
+  const start = Date.parse('2026-11-01'), end = Date.parse('2026-11-09');
+  const searches = [];
+  const detail = {
+    merged: true, base: { ref: target.base, repo: { full_name: target.repo } },
+    created_at: '2026-11-03T12:00:00Z', merged_at: '2026-11-08T23:59:59Z', additions: 1, deletions: 2
+  };
+  const read = {
+    api: async (endpoint, ...args) => {
+      if (endpoint === `repos/${target.repo}`) return { full_name: target.repo, visibility: 'public' };
+      if (endpoint === `repos/${target.repo}/pulls/1`) return detail;
+      assert.equal(endpoint, 'search/issues');
+      searches.push(args.find(arg => arg.startsWith('q=')));
+      const items = searches.length % 2 ? [] : [{ number: 1 }];
+      return [{ items, total_count: items.length, incomplete_results: false }];
+    },
+    pages: async endpoint => {
+      assert.equal(endpoint, `repos/${target.repo}/pulls/1/reviews`);
+      return [{ ...hostedPublication(1), id: 1, submitted_at: detail.merged_at }];
+    }
+  };
+  const report = await collect(start, end, read, target);
+  assert.deepEqual(searches, [
+    'q=repo:example/project is:pr is:merged base:trunk merged:2026-11-01..2026-11-07',
+    'q=repo:example/project is:pr is:merged base:trunk merged:2026-11-08..2026-11-08'
+  ]);
+  assert.equal(report.merged, 1);
+  assert.deepEqual(report.sources.map(source => source.source), ['ccr']);
+  assert.deepEqual(report.sources[0].sizes[0].rounds, [1, 0, 0, 0, 0]);
+  detail.merged_at = '2026-11-09T00:00:00Z';
+  await assert.rejects(collect(start, end, read, target), /outside the expected merge cohort/);
 });

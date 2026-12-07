@@ -45,7 +45,7 @@ jobs:
       - name: Test AI review monitoring
         run: node --test ../scripts/review-monitor.test.mjs
 
-      - name: Generate ASP.NET Core review aggregates
+      - name: Generate repository review aggregates
         if: github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
