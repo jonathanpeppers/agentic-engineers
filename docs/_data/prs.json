@@ -1,6 +1,216 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2108",
+      "number": 2108,
+      "title": "Auto Publish – main to live - 2026-12-07 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-07T05:18:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41393",
+      "number": 41393,
+      "title": "MAUI Autopilot: share one NuGet package root between setup and the agent",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T02:41:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41375",
+      "number": 41375,
+      "title": "MAUI Autopilot: keep test-host crash lines in the failing-test evidence",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T00:40:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2097",
+      "number": 2097,
+      "title": "Link Java member references in Views and related API docs (java-member-crefs group 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T00:14:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41386",
+      "number": 41386,
+      "title": "MAUI Autopilot: retry the Android warm-up build once when the Gradle download times out",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:55:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41054",
+      "number": 41054,
+      "title": "[Android] Fix disabled Button blocking parent tap gesture recognizers",
+      "repo": "dotnet/maui",
+      "author": "SyedAbdulAzeemSF4852",
+      "mergedAt": "2026-12-06T22:51:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41385",
+      "number": 41385,
+      "title": "[iOS/Mac Catalyst] Make Shell flyout items reachable with keyboard navigation",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:48:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41125",
+      "number": 41125,
+      "title": "[iOS, MacCatalyst] Fix CollectionView EmptyViewTemplate size requests",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-06T22:47:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41373",
+      "number": 41373,
+      "title": "Cache brush change proxy delegates",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-06T22:42:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41365",
+      "number": 41365,
+      "title": "MAUI Autopilot: bound the expert review's regression cross-reference so Gather doesn't time out",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:39:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41364",
+      "number": 41364,
+      "title": "MAUI Autopilot: don't stop on platforms Linux can't build; read withheld findings of older reviews",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:39:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41363",
+      "number": 41363,
+      "title": "[Testing] [Mac] Re-query Issue2951 buttons when a click target goes stale",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:02:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41362",
+      "number": 41362,
+      "title": "[Testing] [Mac] Stabilize ScrollTo Carrot and TitleBar trailing-content snapshots",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-06T22:02:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41380",
+      "number": 41380,
+      "title": "[autopilot] Fix the CS8892 build break on main",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-06T19:25:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41274",
+      "number": 41274,
+      "title": "[Android] Fix picker dialog leaks and stale dates when closing with IsOpen",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-06T19:04:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41136",
+      "number": 41136,
+      "title": "[ci] Fail Pack when a package imports a banned C function with P/Invoke",
+      "repo": "dotnet/maui",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-06T18:35:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41283",
+      "number": 41283,
+      "title": "[Windows] [Button] Prevent decoded images from scaling beyond their natural size",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-06T18:18:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41360",
+      "number": 41360,
+      "title": "[autopilot] Fix the CA1422 and CA1416 build break on net11",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-06T18:15:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41349",
+      "number": 41349,
+      "title": "[net11] [Android] SafeArea: measure views against their window, not the screen (fixes #41109)",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-06T18:15:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41268",
+      "number": 41268,
+      "title": "[Windows][CV2] Fix ScrollTo being overridden after item additions",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-06T18:14:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41282",
+      "number": 41282,
+      "title": "[Windows] Fix Image remains blank when StreamImageSource returns a non-seekable stream",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-06T18:13:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/13975",
       "number": 13975,
       "title": "[tests] Run TrimmingTests cases as Android console apps",
@@ -147621,7 +147831,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-06T16:47:00.243Z",
+  "lastUpdated": "2026-12-07T05:56:17.143Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
