@@ -2,9 +2,9 @@
 
 Documents and links from our group, "Agentic Engineers", at Microsoft.
 
-The [AI Review Monitoring page](https://agentic-engineers.net/ai-review-monitoring/) reports published native Copilot and hosted review submissions for `dotnet/aspnetcore` PRs merged into `main`. It groups PRs by additions plus deletions and reports observable inline finding outcomes through merge.
+The [AI Review Monitoring page](https://agentic-engineers.net/ai-review-monitoring/) reports published native Copilot and hosted review submissions for `dotnet/aspnetcore` PRs merged into `main`. It groups PRs by additions plus deletions and reports observable responses to inline comments through merge.
 
-The Pages workflow generates aggregates from public GitHub data for the two most recent completed UTC merge weeks, including on a Monday schedule. No measurement snapshot is committed. For a local preview with synthetic data, copy `scripts/fixtures/review-monitor.json` to `docs/_data/ai_review_monitor.json` and run `bundle exec jekyll serve` from `docs`.
+The Pages workflow generates aggregates from public GitHub data for the two most recent completed UTC merge weeks, including on a Monday schedule. It does not use the one-off audit JSON. For a local preview with synthetic data, copy `scripts/fixtures/review-monitor.json` to `docs/_data/ai_review_monitor.json` and run `bundle exec jekyll serve` from `docs`.
 
 > **Microsoft Employees:** You can also view the internal wiki page on how to join: [Agentic Engineers Wiki](https://dev.azure.com/devdiv/DevDiv/_wiki/wikis/DevDiv.wiki/50016/Agentic-Engineers)
 

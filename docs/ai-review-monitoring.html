@@ -13,6 +13,7 @@ permalink: /ai-review-monitoring/
     .review-monitor table { width: 100%; border-collapse: collapse; background: white; }
     .review-monitor th, .review-monitor td { padding: 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
     .review-monitor thead { background: #e0e7ff; }
+    .review-monitor th small { display: block; margin-top: 4px; font-weight: normal; }
 </style>
 
 <main class="review-monitor">
@@ -22,7 +23,7 @@ permalink: /ai-review-monitoring/
     {% for source in report.sources %}
     <section>
         <h2>{% if source.source == 'ccr' %}Native Copilot code review (CCR){% else %}Hosted review (GitHub Actions){% endif %}</h2>
-        <p>{{ source.submissions }} published review submissions before merge. {{ source.reviewsWithoutInline }} had no visible inline findings.</p>
+        <p>{{ source.submissions }} published review submissions before merge. {{ source.reviewsWithoutInline }} had no visible inline comments.</p>
         <h3 id="{{ source.source }}-rounds">Review submissions per merged PR by size</h3>
         <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-rounds">
             <table aria-labelledby="{{ source.source }}-rounds">
@@ -37,11 +38,15 @@ permalink: /ai-review-monitoring/
                 </tbody>
             </table>
         </div>
-        <h3 id="{{ source.source }}-outcomes">Inline findings through merge ({{ source.findings }})</h3>
+        <h3 id="{{ source.source }}-outcomes">Inline comments through merge ({{ source.findings }})</h3>
         <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source.source }}-outcomes">
             <table aria-labelledby="{{ source.source }}-outcomes">
                 <thead><tr>
-                    <th scope="col">Lines changed</th><th scope="col">Replied without line change</th>
+                    <th scope="col">
+                        Line edit in retained history
+                        <small>The committer timestamp only approximates when the edit reached the PR. An edit is not proof of a fix.</small>
+                    </th>
+                    <th scope="col">Replied, no line edit observed</th>
                     <th scope="col">Reaction only</th><th scope="col">No observed response</th><th scope="col">Could not classify</th>
                 </tr></thead>
                 <tbody><tr>
@@ -54,7 +59,7 @@ permalink: /ai-review-monitoring/
     {% endfor %}
     <h2>What the counts mean</h2>
     <p>PR size is additions plus deletions reported by GitHub. A round is a distinct submitted review, even on the same commit. Zero means no qualifying review was observed. Hosted counts include only reviews attributed to the ASP.NET Core workflow, not PR conversation comments or silent runs. Unattributed GitHub Actions submissions excluded: {{ report.unverifiedActionsReviews }}.</p>
-    <p>Line changes are overlaps in the retained PR history, using committer timestamps to approximate when changes happened. They are not proof of a fix or exact push timing. A reply shows engagement, not disagreement. Only replies and reactions still visible at collection time count. Missing or ambiguous line history is not counted as no response. Reviews without visible inline findings are not assigned line outcomes.</p>
+    <p>A reply shows engagement, not disagreement. Only replies and reactions still visible at collection time count. Missing or ambiguous line history is not counted as no response. Reviews without visible inline comments are not assigned line outcomes. These counts describe observed activity; they do not measure reviewer effectiveness.</p>
     {% else %}
     <p>No review report has been generated for this build.</p>
     {% endif %}
