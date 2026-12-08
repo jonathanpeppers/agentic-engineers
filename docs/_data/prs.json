@@ -1,6 +1,1146 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14010",
+      "number": 14010,
+      "title": "[release/10.0.1xx] Bump R8 to 9.5.33",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T15:07:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14026",
+      "number": 14026,
+      "title": "[generator, Xamarin.Android.Build.Tasks] Replace linear scans with indexes",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-08T15:02:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14027",
+      "number": 14027,
+      "title": "[tests] Clean up Mono.Android.NET-Tests warnings",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-08T14:59:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14029",
+      "number": 14029,
+      "title": "[java-runtime] Fix javac warning and restore Java 8 targeting",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-08T14:52:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14017",
+      "number": 14017,
+      "title": "[Xamarin.Android.Build.Tasks] Remove mSYM archive cleanup",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T14:40:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14009",
+      "number": 14009,
+      "title": "[release/11.0.1xx] Bump R8 to 9.5.33",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T14:29:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14015",
+      "number": 14015,
+      "title": "[ci] Disable build servers in Skill Runner host bootstrap",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T14:28:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14016",
+      "number": 14016,
+      "title": "[Microsoft.Android.Run] Simplify temporary TRX file handling",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T14:11:51Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14013",
+      "number": 14013,
+      "title": "[Xamarin.Android.Tools.AndroidSdk] Remove legacy Windows SDK paths",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T14:11:17Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/719",
+      "number": 719,
+      "title": "Updated SafeAreaDemos sample with detailed SafeAreaEdges examples",
+      "repo": "dotnet/maui-samples",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-08T14:03:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27624",
+      "number": 27624,
+      "title": "[tests] Add a NWFramer.StopHandler regression test",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-08T13:30:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27622",
+      "number": 27622,
+      "title": "[docs] Document AVFoundation delegates",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-08T13:30:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27176",
+      "number": 27176,
+      "title": "[CoreMedia] Bind missing format description constants. Fixes #7485",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-08T13:29:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27070",
+      "number": 27070,
+      "title": "[Network] Align NWIPVersion values and preserve compatibility",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-08T13:29:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/884",
+      "number": 884,
+      "title": "Redesign the MauiAspire clients with a shared weather dashboard and fix the HybridWebView page",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:24:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/868",
+      "number": 868,
+      "title": "Redesign PhotoPuzzle with its own toy-puzzle look and a sample picture",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:23:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/867",
+      "number": 867,
+      "title": "Redesign MandelbrotAnimation with its own deep-zoom look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:23:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/866",
+      "number": 866,
+      "title": "Redesign SpinPaint with its own record-player look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:23:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/865",
+      "number": 865,
+      "title": "Redesign CatClock with its own retro wall-clock look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:22:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/864",
+      "number": 864,
+      "title": "Redesign SkiaSharpDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:22:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/834",
+      "number": 834,
+      "title": "Redesign CreateHandlerDemo (VideoDemos) with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:21:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14032",
+      "number": 14032,
+      "title": "Bump external/android-api-docs from `8e797cd` to `d480a40`",
+      "repo": "dotnet/android",
+      "author": "dependabot",
+      "mergedAt": "2026-12-08T13:13:22Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/802",
+      "number": 802,
+      "title": "Fix the Scale transform text not drawing on iOS in 10.0 GraphicsViewDemos",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:10:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/878",
+      "number": 878,
+      "title": "Update MandelbrotAnimation to SkiaSharp 3.119.4",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:09:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/879",
+      "number": 879,
+      "title": "Update PhotoPuzzle to SkiaSharp 3.119.4",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:09:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/880",
+      "number": 880,
+      "title": "Update SkiaSharpDemos to SkiaSharp 3.119.4",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:09:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/877",
+      "number": 877,
+      "title": "Update SpinPaint to SkiaSharp 3.119.4",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:08:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/881",
+      "number": 881,
+      "title": "Redesign TodoSQLite with its own todo look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:08:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/882",
+      "number": 882,
+      "title": "Redesign TodoREST with its own todo look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:08:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/883",
+      "number": 883,
+      "title": "Redesign PushNotificationsDemo and fix an Android startup crash without Firebase config",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:07:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/885",
+      "number": 885,
+      "title": "Redesign LocalNotificationsDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:07:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/886",
+      "number": 886,
+      "title": "Redesign InvokePlatformCodeDemos with the gallery design system and fix iOS orientation",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:07:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/887",
+      "number": 887,
+      "title": "Redesign LiveActivityDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:06:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/888",
+      "number": 888,
+      "title": "Redesign the Passkeys client with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:06:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/889",
+      "number": 889,
+      "title": "Redesign the NativeEmbeddingDemo MAUI content with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:06:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/890",
+      "number": 890,
+      "title": "Redesign ChatClient with its own chat look and fix the mobile startup crash",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:05:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/891",
+      "number": 891,
+      "title": "Redesign ChatClientWithTools with its own chat look and show tool calls",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:05:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/892",
+      "number": 892,
+      "title": "Redesign BillingService with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:04:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/893",
+      "number": 893,
+      "title": "Redesign AgeSignals with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:04:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/795",
+      "number": 795,
+      "title": "Redesign CarouselViewDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:02:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/799",
+      "number": 799,
+      "title": "Redesign GraphicsViewDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:02:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/800",
+      "number": 800,
+      "title": "Redesign ShapesDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T13:01:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/801",
+      "number": 801,
+      "title": "Redesign BrushesDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:57:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/803",
+      "number": 803,
+      "title": "Redesign GridDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:57:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/804",
+      "number": 804,
+      "title": "Redesign AbsoluteLayoutDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:53:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/813",
+      "number": 813,
+      "title": "Redesign RadioButtonDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:53:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/805",
+      "number": 805,
+      "title": "Redesign FlexLayoutDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:53:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/807",
+      "number": 807,
+      "title": "Redesign CustomLayoutDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:52:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/808",
+      "number": 808,
+      "title": "Redesign StackLayoutDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:50:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/817",
+      "number": 817,
+      "title": "Redesign RefreshViewDemo with the gallery design system and fix tiles drifting down",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:49:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/814",
+      "number": 814,
+      "title": "Redesign SwitchDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:49:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/816",
+      "number": 816,
+      "title": "Redesign SwipeViewDemos with the gallery design system and fix swipe right on iOS 26+",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:47:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/820",
+      "number": 820,
+      "title": "Redesign Localization with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:46:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/818",
+      "number": 818,
+      "title": "Redesign BehaviorsDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:46:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/819",
+      "number": 819,
+      "title": "Redesign DataTemplateDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:46:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/823",
+      "number": 823,
+      "title": "Redesign ControlTemplateDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:44:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/825",
+      "number": 825,
+      "title": "Redesign ClassHierarchy with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:44:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/826",
+      "number": 826,
+      "title": "Redesign MarkupExtensions with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:43:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/827",
+      "number": 827,
+      "title": "Redesign LongPressGesture, cover the whole .NET 11 API and move it next to the other gesture samples",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:43:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/835",
+      "number": 835,
+      "title": "Redesign CustomizeHandlersDemo with the gallery design system and fix a crash when leaving a page",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:43:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/862",
+      "number": 862,
+      "title": "Redesign TabbedPageSVGIcons with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:42:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/836",
+      "number": 836,
+      "title": "Redesign WindowButtonsHandlerDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:42:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/837",
+      "number": 837,
+      "title": "Redesign HyperlinkDemo with the gallery design system and theme-aware links",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:40:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/838",
+      "number": 838,
+      "title": "Redesign WorkingWithColors with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:40:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/840",
+      "number": 840,
+      "title": "Redesign WorkingWithFonts with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:39:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/839",
+      "number": 839,
+      "title": "Redesign WorkingWithFiles with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:39:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/841",
+      "number": 841,
+      "title": "Redesign PickerDemo with the gallery design system and fix two Android crashes",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:38:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/842",
+      "number": 842,
+      "title": "Redesign InvalidateStyleDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:38:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/843",
+      "number": 843,
+      "title": "Redesign TitleBarDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:38:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/844",
+      "number": 844,
+      "title": "Redesign TwoPaneView with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:37:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/845",
+      "number": 845,
+      "title": "Redesign HybridWebViewDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:37:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/846",
+      "number": 846,
+      "title": "Redesign the Map samples (MapDemo and MapClustering) with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:36:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/847",
+      "number": 847,
+      "title": "Redesign Animations with the gallery design system and fix an Android startup crash",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:35:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/848",
+      "number": 848,
+      "title": "Redesign Hierarchical navigation sample with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:34:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/853",
+      "number": 853,
+      "title": "Redesign Pop-ups with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:34:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/849",
+      "number": 849,
+      "title": "Redesign FlyoutPageNavigation with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:34:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/850",
+      "number": 850,
+      "title": "Redesign FlyoutPageSample with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:34:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/851",
+      "number": 851,
+      "title": "Redesign ModalNavigation with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:33:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/852",
+      "number": 852,
+      "title": "Redesign PassingData with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:32:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/857",
+      "number": 857,
+      "title": "Redesign TabbedPage with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:32:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/854",
+      "number": 854,
+      "title": "Redesign ShellFlyoutSample with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:30:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/855",
+      "number": 855,
+      "title": "Redesign ShellRouteTemplates with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:29:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/856",
+      "number": 856,
+      "title": "Redesign LoginFlow with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:29:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/858",
+      "number": 858,
+      "title": "Redesign ShellMixedSample with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:28:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/859",
+      "number": 859,
+      "title": "Redesign TitleView with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:28:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/874",
+      "number": 874,
+      "title": "Redesign TipCalc with its own diner guest-check look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:27:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/860",
+      "number": 860,
+      "title": "Redesign ShellTabBarSample with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:27:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/861",
+      "number": 861,
+      "title": "Redesign TabbedPageDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:27:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/863",
+      "number": 863,
+      "title": "Redesign TabbedPageWithNavigationPage with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:26:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/829",
+      "number": 829,
+      "title": "Redesign PinchGesture with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:26:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/828",
+      "number": 828,
+      "title": "Redesign PanGesture with the gallery design system and fix the pan bounds",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:25:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/796",
+      "number": 796,
+      "title": "Redesign DataBindingDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:21:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/797",
+      "number": 797,
+      "title": "Redesign Xaminals (Shell sample) with its own field-guide look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:18:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/798",
+      "number": 798,
+      "title": "Redesign XamlSamples with the gallery design system and add .NET 11 XAML pages",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:18:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/815",
+      "number": 815,
+      "title": "Redesign IndicatorViewDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:17:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/812",
+      "number": 812,
+      "title": "Redesign ScrollViewDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:16:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/822",
+      "number": 822,
+      "title": "Redesign TriggersDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:15:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/821",
+      "number": 821,
+      "title": "Redesign Tooltips with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T12:00:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/824",
+      "number": 824,
+      "title": "Redesign ContextMenu with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:59:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/830",
+      "number": 830,
+      "title": "Redesign DragAndDropGesture with the gallery design system and fix pages that crashed",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:58:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/832",
+      "number": 832,
+      "title": "Redesign SwipeGesture with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:57:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/831",
+      "number": 831,
+      "title": "Redesign TapGesture with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:57:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/833",
+      "number": 833,
+      "title": "Redesign ScaleAndRotate with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:56:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/806",
+      "number": 806,
+      "title": "Redesign BindableLayoutDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:52:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/811",
+      "number": 811,
+      "title": "Redesign ContentViewDemo with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:51:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/810",
+      "number": 810,
+      "title": "Redesign CheckBoxDemos with the gallery design system",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:51:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/872",
+      "number": 872,
+      "title": "Redesign SolitaireEncryption with its own cipher-kit look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:48:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/876",
+      "number": 876,
+      "title": "Redesign WordPuzzle with its own letter-tile look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:48:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/871",
+      "number": 871,
+      "title": "Redesign RpnCalculator with its own vintage calculator look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:47:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/873",
+      "number": 873,
+      "title": "Redesign TiltMaze with its own wooden labyrinth look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:46:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/875",
+      "number": 875,
+      "title": "Redesign Weather with its own sky look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:45:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/809",
+      "number": 809,
+      "title": "Build 10.0 samples with .NET 10 in PR CI",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:45:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/870",
+      "number": 870,
+      "title": "Redesign GameOfLife with its own culture-plate look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:42:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-samples/pull/869",
+      "number": 869,
+      "title": "Redesign BugSweeper with its own garden-bed look",
+      "repo": "dotnet/maui-samples",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-08T11:42:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14007",
       "number": 14007,
       "title": "[ci] Skip Azure DevOps validation for GitHub-only changes",
@@ -328,7 +1468,7 @@
       "author": "mattleibow",
       "mergedAt": "2026-12-07T19:17:43Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41398",
@@ -348,7 +1488,7 @@
       "author": "Kebechet",
       "mergedAt": "2026-12-07T19:09:09Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41456",
@@ -418,7 +1558,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-07T17:32:05Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41397",
@@ -678,7 +1818,7 @@
       "author": "praveenkumarkarunanithi",
       "mergedAt": "2026-12-07T11:40:52Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41417",
@@ -748,7 +1888,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:24:01Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41372",
@@ -758,7 +1898,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:23:47Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41371",
@@ -768,7 +1908,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:23:28Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41370",
@@ -778,7 +1918,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:23:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41369",
@@ -788,7 +1928,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:22:49Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41368",
@@ -798,7 +1938,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T11:22:32Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40950",
@@ -808,7 +1948,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-07T11:17:37Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui-labs/pull/952",
@@ -828,7 +1968,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-07T11:00:36Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41102",
@@ -838,7 +1978,7 @@
       "author": "SyedAbdulAzeemSF4852",
       "mergedAt": "2026-12-07T10:59:17Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41048",
@@ -848,7 +1988,7 @@
       "author": "HarishwaranVijayakumar",
       "mergedAt": "2026-12-07T10:56:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40877",
@@ -868,7 +2008,7 @@
       "author": "TheCodeTraveler",
       "mergedAt": "2026-12-07T10:48:28Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41146",
@@ -878,7 +2018,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-07T10:46:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android-api-docs/pull/2104",
@@ -898,7 +2038,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T10:43:34Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android-api-docs/pull/2103",
@@ -928,7 +2068,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-07T10:27:54Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41392",
@@ -938,7 +2078,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-07T10:27:00Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41405",
@@ -1038,7 +2178,7 @@
       "author": "SyedAbdulAzeemSF4852",
       "mergedAt": "2026-12-06T22:51:38Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41385",
@@ -1058,7 +2198,7 @@
       "author": "SubhikshaSf4851",
       "mergedAt": "2026-12-06T22:47:49Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41373",
@@ -1068,7 +2208,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-06T22:42:41Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41365",
@@ -1098,7 +2238,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-06T22:02:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41362",
@@ -1108,7 +2248,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-06T22:02:37Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41380",
@@ -1128,7 +2268,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-06T19:04:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41136",
@@ -1138,7 +2278,7 @@
       "author": "rolfbjarne",
       "mergedAt": "2026-12-06T18:35:23Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41283",
@@ -1148,7 +2288,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-06T18:18:01Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41360",
@@ -1168,7 +2308,7 @@
       "author": "wbv-profile",
       "mergedAt": "2026-12-06T18:15:35Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41268",
@@ -1178,7 +2318,7 @@
       "author": "praveenkumarkarunanithi",
       "mergedAt": "2026-12-06T18:14:48Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41282",
@@ -1188,7 +2328,7 @@
       "author": "HarishwaranVijayakumar",
       "mergedAt": "2026-12-06T18:13:11Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13975",
@@ -1298,7 +2438,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-06T11:31:13Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41348",
@@ -1328,7 +2468,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T23:51:58Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android-api-docs/pull/2099",
@@ -1358,7 +2498,7 @@
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2026-12-05T20:26:36Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41336",
@@ -1368,7 +2508,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-05T20:22:20Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41339",
@@ -1418,7 +2558,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-05T18:30:38Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41334",
@@ -1428,7 +2568,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T18:29:04Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41188",
@@ -1438,7 +2578,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-05T17:30:52Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41338",
@@ -1448,7 +2588,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-05T17:30:17Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41337",
@@ -1478,7 +2618,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-05T12:03:24Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41200",
@@ -1488,7 +2628,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-05T11:54:03Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41292",
@@ -1498,7 +2638,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-05T11:53:24Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41324",
@@ -1508,7 +2648,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T11:49:45Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41325",
@@ -1518,7 +2658,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T11:49:32Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41327",
@@ -1528,7 +2668,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T11:49:16Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41329",
@@ -1538,7 +2678,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-05T11:48:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41331",
@@ -1678,7 +2818,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T23:34:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41319",
@@ -1828,7 +2968,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:38:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41063",
@@ -1838,7 +2978,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-04T20:37:23Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41279",
@@ -1848,7 +2988,7 @@
       "author": "SyedAbdulAzeemSF4852",
       "mergedAt": "2026-12-04T20:35:05Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41312",
@@ -1868,7 +3008,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:33:47Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41127",
@@ -1878,7 +3018,7 @@
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2026-12-04T20:32:15Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41166",
@@ -1888,7 +3028,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:28:17Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41257",
@@ -1898,7 +3038,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-04T20:26:28Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41150",
@@ -1908,7 +3048,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-04T20:21:35Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41305",
@@ -1948,7 +3088,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:15:50Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13951",
@@ -1968,7 +3108,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:12:32Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41185",
@@ -1978,7 +3118,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:11:15Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41205",
@@ -1988,7 +3128,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:10:17Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41218",
@@ -1998,7 +3138,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T20:09:43Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41309",
@@ -2048,7 +3188,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T19:30:07Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41162",
@@ -2058,7 +3198,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T19:28:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41163",
@@ -2068,7 +3208,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T19:27:24Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41118",
@@ -2078,7 +3218,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-04T19:22:44Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41265",
@@ -2088,7 +3228,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T19:18:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40568",
@@ -2098,7 +3238,7 @@
       "author": "HarishwaranVijayakumar",
       "mergedAt": "2026-12-04T19:15:41Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41164",
@@ -2108,7 +3248,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T19:14:46Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41303",
@@ -2128,7 +3268,7 @@
       "author": "BagavathiPerumal",
       "mergedAt": "2026-12-04T19:06:29Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41112",
@@ -2138,7 +3278,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-04T18:54:00Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41302",
@@ -2168,7 +3308,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:44:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41160",
@@ -2188,7 +3328,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-04T18:42:09Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13902",
@@ -2218,7 +3358,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:32:59Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13882",
@@ -2238,7 +3378,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:32:13Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13878",
@@ -2268,7 +3408,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:28:30Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13910",
@@ -2298,7 +3438,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:25:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13948",
@@ -2318,7 +3458,7 @@
       "author": "SubhikshaSf4851",
       "mergedAt": "2026-12-04T18:23:41Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41210",
@@ -2328,7 +3468,7 @@
       "author": "Dreamescaper",
       "mergedAt": "2026-12-04T18:22:31Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41270",
@@ -2338,7 +3478,7 @@
       "author": "noiseonwires",
       "mergedAt": "2026-12-04T18:08:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41271",
@@ -2358,7 +3498,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T18:07:01Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41277",
@@ -2368,7 +3508,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-04T18:06:19Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41280",
@@ -2588,7 +3728,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:52:31Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41201",
@@ -2598,7 +3738,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:46:48Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41198",
@@ -2608,7 +3748,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:46:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41189",
@@ -2618,7 +3758,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:44:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41211",
@@ -2628,7 +3768,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:37:44Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41259",
@@ -2638,7 +3778,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:36:19Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41266",
@@ -2648,7 +3788,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T12:35:21Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40637",
@@ -2658,7 +3798,7 @@
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2026-12-04T12:33:41Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40847",
@@ -2678,7 +3818,7 @@
       "author": "SubhikshaSf4851",
       "mergedAt": "2026-12-04T12:24:18Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41045",
@@ -2688,7 +3828,7 @@
       "author": "SubhikshaSf4851",
       "mergedAt": "2026-12-04T12:20:25Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40525",
@@ -2698,7 +3838,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-04T12:19:27Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41212",
@@ -2708,7 +3848,7 @@
       "author": "mattleibow",
       "mergedAt": "2026-12-04T12:01:13Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41273",
@@ -2738,7 +3878,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-04T11:20:45Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41264",
@@ -2748,7 +3888,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-04T11:09:35Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41272",
@@ -2858,7 +3998,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-04T06:57:18Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41242",
@@ -3188,7 +4328,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T23:13:00Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41192",
@@ -3198,7 +4338,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T23:12:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41187",
@@ -3448,7 +4588,7 @@
       "author": "rolfbjarne",
       "mergedAt": "2026-12-03T19:47:26Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41167",
@@ -3518,7 +4658,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-03T18:25:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41135",
@@ -3538,7 +4678,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T18:22:34Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41139",
@@ -3558,7 +4698,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T18:21:18Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41140",
@@ -3568,7 +4708,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T18:14:29Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41141",
@@ -3578,7 +4718,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T18:14:09Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41142",
@@ -3598,7 +4738,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-03T18:09:42Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41145",
@@ -3628,7 +4768,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-03T18:06:33Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41152",
@@ -3658,7 +4798,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-03T17:50:34Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41151",
@@ -3868,7 +5008,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-03T13:09:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40939",
@@ -3888,7 +5028,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-03T13:03:02Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41085",
@@ -3898,7 +5038,7 @@
       "author": "Dreamescaper",
       "mergedAt": "2026-12-03T13:02:31Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41099",
@@ -3908,7 +5048,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-03T13:01:21Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41096",
@@ -3918,7 +5058,7 @@
       "author": "wbv-profile",
       "mergedAt": "2026-12-03T12:58:36Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41098",
@@ -3928,7 +5068,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-03T12:56:40Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41100",
@@ -3948,7 +5088,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-03T12:51:26Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/macios/pull/27504",
@@ -3968,7 +5108,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-03T12:50:54Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41129",
@@ -3998,7 +5138,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-03T12:31:07Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40962",
@@ -4008,7 +5148,7 @@
       "author": "praveenkumarkarunanithi",
       "mergedAt": "2026-12-03T12:27:44Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40926",
@@ -4018,7 +5158,7 @@
       "author": "SubhikshaSf4851",
       "mergedAt": "2026-12-03T12:27:23Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41108",
@@ -4058,7 +5198,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-03T11:49:12Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41119",
@@ -4138,7 +5278,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-03T11:32:06Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/macios/pull/27262",
@@ -4478,7 +5618,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T22:00:17Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/mono/SkiaSharp/pull/5955",
@@ -4718,7 +5858,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T20:06:38Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40616",
@@ -4728,7 +5868,7 @@
       "author": "HarishwaranVijayakumar",
       "mergedAt": "2026-12-02T20:05:37Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40653",
@@ -4738,7 +5878,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-02T20:04:52Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40654",
@@ -4748,7 +5888,7 @@
       "author": "praveenkumarkarunanithi",
       "mergedAt": "2026-12-02T20:03:38Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40841",
@@ -4758,7 +5898,7 @@
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2026-12-02T20:01:38Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40865",
@@ -4778,7 +5918,7 @@
       "author": "NirmalKumarYuvaraj",
       "mergedAt": "2026-12-02T19:59:31Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40932",
@@ -4788,7 +5928,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-02T19:56:34Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41064",
@@ -4798,7 +5938,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T19:51:43Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13890",
@@ -4968,7 +6108,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T13:24:39Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41041",
@@ -5008,7 +6148,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-02T13:19:44Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40969",
@@ -5018,7 +6158,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-02T13:19:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41040",
@@ -5038,7 +6178,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:41:33Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41038",
@@ -5048,7 +6188,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:40:18Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41037",
@@ -5058,7 +6198,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:39:50Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41035",
@@ -5068,7 +6208,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:37:40Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41027",
@@ -5078,7 +6218,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-02T12:36:26Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41026",
@@ -5088,7 +6228,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-02T12:35:00Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41024",
@@ -5098,7 +6238,7 @@
       "author": "wbv-profile",
       "mergedAt": "2026-12-02T12:33:59Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/mono/SkiaSharp/pull/5931",
@@ -5118,7 +6258,7 @@
       "author": "Dreamescaper",
       "mergedAt": "2026-12-02T12:33:00Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41017",
@@ -5138,7 +6278,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:30:38Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41014",
@@ -5148,7 +6288,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:30:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41012",
@@ -5158,7 +6298,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:29:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41009",
@@ -5168,7 +6308,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:28:42Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41005",
@@ -5178,7 +6318,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-02T12:27:46Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41044",
@@ -5188,7 +6328,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-12-02T12:03:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40904",
@@ -5218,7 +6358,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-02T11:57:44Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40294",
@@ -5228,7 +6368,7 @@
       "author": "praveenkumarkarunanithi",
       "mergedAt": "2026-12-02T11:56:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40482",
@@ -5238,7 +6378,7 @@
       "author": "jfversluis",
       "mergedAt": "2026-12-02T11:55:54Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41008",
@@ -5248,7 +6388,7 @@
       "author": "jonathanpeppers",
       "mergedAt": "2026-12-02T11:30:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/macios/pull/27557",
@@ -5428,7 +6568,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-02T00:42:12Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40966",
@@ -5438,7 +6578,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-02T00:40:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android-api-docs/pull/2076",
@@ -5478,7 +6618,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-01T22:39:43Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40694",
@@ -5488,7 +6628,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-01T22:35:57Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40994",
@@ -5508,7 +6648,7 @@
       "author": "Vignesh-SF3580",
       "mergedAt": "2026-12-01T22:33:52Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40727",
@@ -5518,7 +6658,7 @@
       "author": "Shalini-Ashokan",
       "mergedAt": "2026-12-01T22:32:50Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40524",
@@ -5528,7 +6668,7 @@
       "author": "SuthiYuvaraj",
       "mergedAt": "2026-12-01T22:26:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40659",
@@ -5538,7 +6678,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T22:15:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13851",
@@ -5558,7 +6698,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T22:13:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/41002",
@@ -5698,7 +6838,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T21:23:30Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40955",
@@ -5708,7 +6848,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T21:21:37Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40959",
@@ -6318,7 +7458,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T14:30:08Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13837",
@@ -6408,7 +7548,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T14:11:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40949",
@@ -6418,7 +7558,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T14:11:26Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40946",
@@ -6428,7 +7568,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T14:09:51Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40941",
@@ -6438,7 +7578,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T13:56:43Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40936",
@@ -6448,7 +7588,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T13:56:03Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40906",
@@ -6458,7 +7598,7 @@
       "author": "MykhailoDav",
       "mergedAt": "2026-12-01T13:55:09Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40905",
@@ -6468,7 +7608,7 @@
       "author": "MykhailoDav",
       "mergedAt": "2026-12-01T13:53:27Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40601",
@@ -6478,7 +7618,7 @@
       "author": "NafeelaNazhir",
       "mergedAt": "2026-12-01T13:52:11Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40614",
@@ -6488,7 +7628,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T13:51:39Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40677",
@@ -6498,7 +7638,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T13:48:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40709",
@@ -6508,7 +7648,7 @@
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2026-12-01T13:25:06Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40712",
@@ -6518,7 +7658,7 @@
       "author": "marcelomoresco",
       "mergedAt": "2026-12-01T13:16:52Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40726",
@@ -6528,7 +7668,7 @@
       "author": "SyedAbdulAzeemSF4852",
       "mergedAt": "2026-12-01T13:13:52Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40385",
@@ -6538,7 +7678,7 @@
       "author": "rolfbjarne",
       "mergedAt": "2026-12-01T13:04:40Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40934",
@@ -6548,7 +7688,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T13:03:48Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/macios/pull/27552",
@@ -6708,7 +7848,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T12:41:09Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40933",
@@ -6718,7 +7858,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T12:39:33Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40947",
@@ -6728,7 +7868,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-12-01T12:38:41Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40942",
@@ -6738,7 +7878,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T12:17:07Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40948",
@@ -6748,7 +7888,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-12-01T12:16:01Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40963",
@@ -7028,7 +8168,7 @@
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-12-01T00:45:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android-api-docs/pull/2062",
@@ -7188,7 +8328,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-11-30T22:21:05Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40835",
@@ -7348,7 +8488,7 @@
       "author": "Redth",
       "mergedAt": "2026-11-30T21:55:45Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40890",
@@ -7608,7 +8748,7 @@
       "author": "simonrozsival",
       "mergedAt": "2026-11-30T19:38:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40882",
@@ -8018,7 +9158,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2026-11-30T12:22:57Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40607",
@@ -8089,6 +9229,16 @@
       "mergedAt": "2026-11-30T11:36:31Z",
       "copilotAuthored": true,
       "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/29952",
+      "number": 29952,
+      "title": "[trimming] Trimmable element handlers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-11-30T11:35:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40469",
@@ -10178,7 +11328,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-11-27T15:00:10Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": false
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40722",
@@ -10839,6 +11989,16 @@
       "mergedAt": "2026-11-26T21:06:44Z",
       "copilotAuthored": true,
       "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/33561",
+      "number": 33561,
+      "title": "[XSG] Trimmable Styles",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-11-26T20:46:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/android/pull/13802",
@@ -11819,6 +12979,16 @@
       "mergedAt": "2026-11-25T20:20:41Z",
       "copilotAuthored": false,
       "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/36581",
+      "number": 36581,
+      "title": "[net12][Graphics/Essentials] Add image metadata APIs and non-destructive MediaPicker processing",
+      "repo": "dotnet/maui",
+      "author": "mattleibow",
+      "mergedAt": "2026-11-25T19:54:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
     },
     {
       "url": "https://github.com/dotnet/maui/pull/40548",
@@ -20057,6 +21227,16 @@
       "repo": "dotnet/maui",
       "author": "devanathan-vaithiyanathan",
       "mergedAt": "2026-11-17T11:42:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/32898",
+      "number": 32898,
+      "title": "[net11.0] Support C# 14 extension properties in XAML SourceGen",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-11-17T11:27:31Z",
       "copilotAuthored": true,
       "mauiReviewerUsed": true
     },
@@ -34878,7 +36058,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-22T16:57:26Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui-labs/pull/741",
@@ -40318,7 +41498,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-13T14:41:35Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39333",
@@ -41438,7 +42618,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-09T15:56:27Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39262",
@@ -42038,7 +43218,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-07T17:56:46Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39193",
@@ -42478,7 +43658,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-06T17:21:59Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39099",
@@ -42498,7 +43678,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-06T17:20:27Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/38193",
@@ -43768,7 +44948,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-10-03T11:24:25Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39094",
@@ -45098,7 +46278,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-09-30T21:56:30Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39031",
@@ -45268,7 +46448,7 @@
       "author": "PureWeen",
       "mergedAt": "2026-09-30T18:35:35Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/39010",
@@ -45288,7 +46468,7 @@
       "author": "kubaflo",
       "mergedAt": "2026-09-30T18:28:13Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/android/pull/12931",
@@ -148811,7 +149991,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-08T09:37:54.720Z",
+  "lastUpdated": "2026-12-08T15:21:48.985Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
