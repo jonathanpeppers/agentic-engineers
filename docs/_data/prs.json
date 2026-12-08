@@ -1,6 +1,236 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14007",
+      "number": 14007,
+      "title": "[ci] Skip Azure DevOps validation for GitHub-only changes",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T09:18:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2114",
+      "number": 2114,
+      "title": "Auto Publish – main to live - 2026-12-08 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-08T05:22:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2113",
+      "number": 2113,
+      "title": "Fix behavior and version claims in Android.Telephony methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-08T03:57:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27643",
+      "number": 27643,
+      "title": "[xcode27.3-net11.0] [devops] Run pipeline tasks with Node.js 20 as a temporary workaround, and fix shellcheck SC2337 warnings.",
+      "repo": "dotnet/macios",
+      "author": "dalexsoto",
+      "mergedAt": "2026-12-08T02:07:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27644",
+      "number": 27644,
+      "title": "[xcode27.3] [devops] Run pipeline tasks with Node.js 20 as a temporary workaround, and fix shellcheck SC2337 warnings.",
+      "repo": "dotnet/macios",
+      "author": "dalexsoto",
+      "mergedAt": "2026-12-08T00:45:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27642",
+      "number": 27642,
+      "title": "[release/11.0.1xx] [devops] Run pipeline tasks with Node.js 20 as a temporary workaround.",
+      "repo": "dotnet/macios",
+      "author": "dalexsoto",
+      "mergedAt": "2026-12-08T00:32:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27641",
+      "number": 27641,
+      "title": "[release/10.0.1xx] [devops] Run pipeline tasks with Node.js 20 as a temporary workaround.",
+      "repo": "dotnet/macios",
+      "author": "dalexsoto",
+      "mergedAt": "2026-12-08T00:32:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13872",
+      "number": 13872,
+      "title": "[native] Enforce C++ warnings as errors and harden compiler flags",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-08T00:11:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14001",
+      "number": 14001,
+      "title": "[ci] Run Windows MSBuild tests in 10 slices",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T23:57:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/mono/SkiaSharp/pull/5994",
+      "number": 5994,
+      "title": "Move internal tests to OS-matched dnceng agents",
+      "repo": "mono/SkiaSharp",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-07T23:36:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14006",
+      "number": 14006,
+      "title": "[Xamarin.Android.Build.Tasks] Track bundle config inputs",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T23:20:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14003",
+      "number": 14003,
+      "title": "[native] Shorten the runtime build dependency chain",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T23:14:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2112",
+      "number": 2112,
+      "title": "Audit merged java-member-crefs links; restore Configuration whitespace and make live-doc self-tests cref-aware",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T23:12:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13998",
+      "number": 13998,
+      "title": "[ci] Complete Android PR reviews when CI is unverified",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T23:07:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13952",
+      "number": 13952,
+      "title": "[release/11.0.1xx] [xabt] Scope R8 mono.android.jar keep rules to surviving peers",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T22:29:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41460",
+      "number": 41460,
+      "title": "Fix issue-duplicate-detector: GitHub guard rejects tool-call-limits, so it never posts",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T22:29:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13954",
+      "number": 13954,
+      "title": "[release/11.0.1xx] [Java.Interop] Throw instead of recursing for unconstructable peers",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T22:28:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41461",
+      "number": 41461,
+      "title": "[gh-aw] Make the daily leak hunter productive again",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T22:28:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41462",
+      "number": 41462,
+      "title": "Gate leak-fixer on actionable work and stop duplicate [leak-fix] PRs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T22:27:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41466",
+      "number": 41466,
+      "title": "[net11][Testing] Wait for CollectionView ItemsSource main page after applying options",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-07T22:25:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14002",
+      "number": 14002,
+      "title": "[build] Regenerate API XML after Android platform updates",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T22:24:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13994",
+      "number": 13994,
+      "title": "[Xamarin.Android.Build.Tasks] Clarify AAR ABI errors",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T22:10:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13989",
+      "number": 13989,
+      "title": "[tests] Avoid shared-list edits for new Kotlin binding features",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-07T22:07:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android-api-docs/pull/2110",
       "number": 2110,
       "title": "Harden Java member cref repairs",
@@ -148581,7 +148811,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-07T21:21:07.415Z",
+  "lastUpdated": "2026-12-08T09:37:54.720Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
