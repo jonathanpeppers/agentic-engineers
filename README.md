@@ -36,7 +36,7 @@ limit.
 
 * [dotnet/runtime — Code Review](https://github.com/dotnet/runtime/blob/main/.github/skills/code-review/SKILL.md) — review code changes for correctness, performance, and project conventions
 * [dotnet/android — AzDO Build Investigator](https://github.com/dotnet/android/blob/main/.github/skills/azdo-build-investigator/SKILL.md) — analyze Azure DevOps CI build failures
-* [dotnet/android — Android Reviewer](https://github.com/dotnet/android/blob/main/.github/skills/android-reviewer/SKILL.md) — code review for Android-specific repos
+* [dotnet/android — Code Review](https://github.com/dotnet/android/blob/main/.github/skills/code-review/SKILL.md) — code review for Android-specific repos
 * [dotnet/maui — PR Build Status](https://github.com/dotnet/maui/blob/main/.github/skills/pr-build-status/SKILL.md) — PR build status and CI context for MAUI
 * [mono/SkiaSharp — API Docs](https://github.com/mono/SkiaSharp/blob/main/.github/skills/api-docs/SKILL.md) — generate and validate API documentation
 
