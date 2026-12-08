@@ -4,6 +4,18 @@ Documents and links from our group, "Agentic Engineers", at Microsoft.
 
 > **Microsoft Employees:** You can also view the internal wiki page on how to join: [Agentic Engineers Wiki](https://dev.azure.com/devdiv/DevDiv/_wiki/wikis/DevDiv.wiki/50016/Agentic-Engineers)
 
+## Dashboard data
+
+The [fetch workflow](.github/workflows/fetch-prs.yml) counts `s/agent-*`,
+`s/ai-agent-*`, and `s/autopilot-*` labels as MAUI reviewer use, for `dotnet/maui`
+only. Scheduled runs refresh reviewer flags for saved PRs merged in the past 90 days.
+
+To fix older data, run **Fetch PRs from Repos** in GitHub Actions with `month_year`
+set to the merge month (for example, `2026-11`). This re-evaluates saved PRs as well
+as adding missing PRs, and preserves detected Copilot authorship. Repeat for each
+month needed. Large date ranges are split to avoid GitHub's 1,000-result search
+limit.
+
 ## Agent Frameworks
 
 * [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Microsoft's framework for building AI agents
@@ -24,7 +36,7 @@ Documents and links from our group, "Agentic Engineers", at Microsoft.
 
 * [dotnet/runtime — Code Review](https://github.com/dotnet/runtime/blob/main/.github/skills/code-review/SKILL.md) — review code changes for correctness, performance, and project conventions
 * [dotnet/android — AzDO Build Investigator](https://github.com/dotnet/android/blob/main/.github/skills/azdo-build-investigator/SKILL.md) — analyze Azure DevOps CI build failures
-* [dotnet/android — Android Reviewer](https://github.com/dotnet/android/blob/main/.github/skills/android-reviewer/SKILL.md) — code review for Android-specific repos
+* [dotnet/android — Code Review](https://github.com/dotnet/android/blob/main/.github/skills/code-review/SKILL.md) — code review for Android-specific repos
 * [dotnet/maui — PR Build Status](https://github.com/dotnet/maui/blob/main/.github/skills/pr-build-status/SKILL.md) — PR build status and CI context for MAUI
 * [mono/SkiaSharp — API Docs](https://github.com/mono/SkiaSharp/blob/main/.github/skills/api-docs/SKILL.md) — generate and validate API documentation
 
