@@ -33,14 +33,14 @@ jobs:
             const path = require('path');
             
             // Check for specific month/year parameter
-            const monthYearInput = '${{ github.event.inputs.month_year }}';
+            const monthYearInput = process.env.MONTH_YEAR || '';
             let sinceDate, untilDate;
             
             if (monthYearInput && monthYearInput.trim() !== '') {
               // Parse YYYY-MM format
               const [year, month] = monthYearInput.split('-').map(Number);
-              sinceDate = new Date(year, month - 1, 1); // First day of month
-              untilDate = new Date(year, month, 0, 23, 59, 59); // Last day of month
+              sinceDate = new Date(Date.UTC(year, month - 1, 1)); // First day of month
+              untilDate = new Date(Date.UTC(year, month, 0, 23, 59, 59)); // Last day of month
               console.log(`Fetching PRs for ${monthYearInput} (${sinceDate.toISOString()} to ${untilDate.toISOString()})`);
             } else {
               // Default: past 90 days
@@ -96,6 +96,7 @@ jobs:
             const searchQuery = `
               query($searchQuery: String!, $cursor: String) {
                 search(query: $searchQuery, type: ISSUE, first: 100, after: $cursor) {
+                  issueCount
                   pageInfo { hasNextPage, endCursor }
                   nodes {
                     ... on PullRequest {
@@ -106,7 +107,7 @@ jobs:
                       mergedAt
                       author { login }
                       headRefName
-                      labels(first: 10) { nodes { name } }
+                      labels(first: 100) { nodes { name } }
                     }
                   }
                 }
@@ -137,26 +138,54 @@ jobs:
               console.log(`Fetching PRs from ${owner}/${repo}...`);
               
               try {
+                const ranges = [[sinceDateStr, untilDateStr]];
                 let cursor = null;
                 let pageNum = 1;
-                const repoSearchQuery = `repo:${owner}/${repo} is:pr is:merged merged:${sinceDateStr}..${untilDateStr}`;
-                console.log(`  Search query: ${repoSearchQuery}`);
                 
-                while (true) {
+                while (ranges.length > 0) {
+                  const [rangeStart, rangeEnd] = ranges[ranges.length - 1];
+                  const repoSearchQuery = `repo:${owner}/${repo} is:pr is:merged merged:${rangeStart}..${rangeEnd}`;
+                  console.log(`  Search query: ${repoSearchQuery}`);
                   console.log(`  Fetching page ${pageNum}...`);
                   const { search } = await github.graphql(searchQuery, { searchQuery: repoSearchQuery, cursor });
                   const { nodes, pageInfo } = search;
+
+                  // GitHub search exposes at most 1,000 results per query.
+                  if (search.issueCount > 1000) {
+                    if (rangeStart === rangeEnd) {
+                      throw new Error(`More than 1,000 PRs merged on ${rangeStart}; cannot fetch the complete day`);
+                    }
+                    const start = Date.parse(rangeStart);
+                    const end = Date.parse(rangeEnd);
+                    const midpoint = start + Math.floor((end - start) / 86400000 / 2) * 86400000;
+                    ranges.pop();
+                    ranges.push(
+                      [rangeStart, formatDate(new Date(midpoint))],
+                      [formatDate(new Date(midpoint + 86400000)), rangeEnd]
+                    );
+                    cursor = null;
+                    pageNum = 1;
+                    continue;
+                  }
                   
                   console.log(`  Found ${nodes.length} PRs on this page`);
                   
                   for (const pr of nodes) {
                     if (!pr.number) continue; // Skip non-PR nodes
                     
-                    // Skip PRs we already have in existing data (unless backfilling)
-                    if (!isBackfill && existingPRs.has(pr.url)) continue;
-                    
                     const authorLogin = pr.author?.login?.toLowerCase() || '';
                     const labels = pr.labels.nodes.map(l => l.name.toLowerCase());
+                    const mauiReviewerUsed = (owner === 'dotnet' && repo === 'maui') &&
+                      labels.some(l => /^s\/(?:(?:ai-)?agents?|autopilot)\b/.test(l));
+                    const existingPR = existingPRs.get(pr.url);
+
+                    // Refresh MAUI labels even when the PR is already saved.
+                    if (!isBackfill && existingPR) {
+                      if (owner === 'dotnet' && repo === 'maui') {
+                        existingPR.mauiReviewerUsed = mauiReviewerUsed;
+                      }
+                      continue;
+                    }
                     
                     // Check if PR was authored by GitHub Copilot coding agent
                     const isCopilotAuthored = 
@@ -168,12 +197,7 @@ jobs:
                     
                     // Preserve existing copilotAuthored flag — once detected as
                     // Copilot (e.g. via Co-authored-by commit scan), never downgrade
-                    const existingPR = existingPRs.get(pr.url);
                     const copilotAuthored = isCopilotAuthored || (existingPR?.copilotAuthored === true);
-                    
-                    // Check if AI agent reviewed - only valid for dotnet/maui
-                    const mauiReviewerUsed = (repo === 'maui') && 
-                      pr.labels.nodes.some(l => /\bagents?\b/i.test(l.name) || /\bai\b/i.test(l.name));
                     
                     const prData = {
                       url: pr.url,
@@ -194,12 +218,17 @@ jobs:
                     }
                   }
                   
-                  if (!pageInfo.hasNextPage) break;
-                  cursor = pageInfo.endCursor;
-                  pageNum++;
+                  if (pageInfo.hasNextPage) {
+                    cursor = pageInfo.endCursor;
+                    pageNum++;
+                  } else {
+                    ranges.pop();
+                    cursor = null;
+                    pageNum = 1;
+                  }
                 }
               } catch (e) {
-                console.log(`Error fetching PRs from ${owner}/${repo}: ${e.message}`);
+                throw new Error(`Error fetching PRs from ${owner}/${repo}: ${e.message}`);
               }
             }
             
@@ -264,6 +293,8 @@ jobs:
             // Write data
             fs.writeFileSync(dataPath, JSON.stringify(outputData, null, 2));
             console.log(`Saved ${allPRs.length} PRs to ${dataPath}`);
+        env:
+          MONTH_YEAR: ${{ inputs.month_year }}
 
       - name: Commit and push changes
         run: |

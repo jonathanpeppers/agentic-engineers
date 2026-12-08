@@ -4,6 +4,18 @@ Documents and links from our group, "Agentic Engineers", at Microsoft.
 
 > **Microsoft Employees:** You can also view the internal wiki page on how to join: [Agentic Engineers Wiki](https://dev.azure.com/devdiv/DevDiv/_wiki/wikis/DevDiv.wiki/50016/Agentic-Engineers)
 
+## Dashboard data
+
+The [fetch workflow](.github/workflows/fetch-prs.yml) counts `s/agent-*`,
+`s/ai-agent-*`, and `s/autopilot-*` labels as MAUI reviewer use, for `dotnet/maui`
+only. Scheduled runs refresh reviewer flags for saved PRs merged in the past 90 days.
+
+To fix older data, run **Fetch PRs from Repos** in GitHub Actions with `month_year`
+set to the merge month (for example, `2026-11`). This re-evaluates saved PRs as well
+as adding missing PRs, and preserves detected Copilot authorship. Repeat for each
+month needed. Large date ranges are split to avoid GitHub's 1,000-result search
+limit.
+
 ## Agent Frameworks
 
 * [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Microsoft's framework for building AI agents
