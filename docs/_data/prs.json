@@ -122707,7 +122707,7 @@
       "repo": "dotnet/macios",
       "author": "rolfbjarne",
       "mergedAt": "2025-11-27T14:44:40Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -122757,7 +122757,7 @@
       "repo": "dotnet/maui",
       "author": "KarthikRajaKalaimani",
       "mergedAt": "2025-11-27T12:02:17Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -122768,7 +122768,7 @@
       "author": "StephaneDelcroix",
       "mergedAt": "2025-11-27T10:40:22Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32875",
@@ -122877,7 +122877,7 @@
       "repo": "dotnet/maui",
       "author": "StephaneDelcroix",
       "mergedAt": "2025-11-26T09:53:21Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -122937,8 +122937,8 @@
       "repo": "dotnet/maui",
       "author": "PureWeen",
       "mergedAt": "2025-11-25T13:38:25Z",
-      "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32787",
@@ -122967,7 +122967,7 @@
       "repo": "dotnet/maui",
       "author": "mattleibow",
       "mergedAt": "2025-11-25T12:05:10Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123108,7 +123108,7 @@
       "author": "kubaflo",
       "mergedAt": "2025-11-24T00:10:21Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32804",
@@ -123118,7 +123118,7 @@
       "author": "kubaflo",
       "mergedAt": "2025-11-23T18:28:19Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/macios/pull/24311",
@@ -123187,7 +123187,7 @@
       "repo": "dotnet/macios",
       "author": "dalexsoto",
       "mergedAt": "2025-11-21T16:19:04Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123217,7 +123217,7 @@
       "repo": "dotnet/macios",
       "author": "rolfbjarne",
       "mergedAt": "2025-11-21T15:18:35Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123348,7 +123348,7 @@
       "author": "kubaflo",
       "mergedAt": "2025-11-20T21:00:02Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32761",
@@ -123417,7 +123417,7 @@
       "repo": "dotnet/maui",
       "author": "StephaneDelcroix",
       "mergedAt": "2025-11-20T15:23:01Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123527,7 +123527,7 @@
       "repo": "dotnet/maui",
       "author": "StephaneDelcroix",
       "mergedAt": "2025-11-20T13:39:07Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123568,7 +123568,7 @@
       "author": "kubaflo",
       "mergedAt": "2025-11-20T09:42:24Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32582",
@@ -123817,7 +123817,7 @@
       "repo": "dotnet/maui",
       "author": "simonrozsival",
       "mergedAt": "2025-11-19T19:54:10Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -123958,7 +123958,7 @@
       "author": "kubaflo",
       "mergedAt": "2025-11-18T22:42:11Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32646",
@@ -124137,7 +124137,7 @@
       "repo": "dotnet/android",
       "author": "grendello",
       "mergedAt": "2025-11-17T20:08:10Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -124677,7 +124677,7 @@
       "repo": "dotnet/macios",
       "author": "rolfbjarne",
       "mergedAt": "2025-11-13T22:01:30Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -124767,7 +124767,7 @@
       "repo": "dotnet/macios",
       "author": "dalexsoto",
       "mergedAt": "2025-11-13T08:11:15Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -124808,7 +124808,7 @@
       "author": "copilot-swe-agent",
       "mergedAt": "2025-11-12T23:28:02Z",
       "copilotAuthored": true,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/maui/pull/32501",
@@ -125308,7 +125308,7 @@
       "author": "PureWeen",
       "mergedAt": "2025-11-07T17:34:26Z",
       "copilotAuthored": false,
-      "mauiReviewerUsed": true
+      "mauiReviewerUsed": false
     },
     {
       "url": "https://github.com/dotnet/macios/pull/24201",
@@ -125437,7 +125437,7 @@
       "repo": "dotnet/macios",
       "author": "dalexsoto",
       "mergedAt": "2025-11-07T07:41:26Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -125517,7 +125517,7 @@
       "repo": "dotnet/android-libraries",
       "author": "mattleibow",
       "mergedAt": "2025-11-06T20:32:46Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -125887,7 +125887,7 @@
       "repo": "dotnet/android",
       "author": "grendello",
       "mergedAt": "2025-11-04T15:33:44Z",
-      "copilotAuthored": false,
+      "copilotAuthored": true,
       "mauiReviewerUsed": false
     },
     {
@@ -149991,7 +149991,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-08T15:31:51.081Z",
+  "lastUpdated": "2026-12-08T15:59:24.106Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
