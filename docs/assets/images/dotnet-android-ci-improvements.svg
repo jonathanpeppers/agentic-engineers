@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-labelledby="ci-chart-title ci-chart-desc" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+  <title id="ci-chart-title">dotnet/android CI Time Reductions — Before vs. After</title>
+  <desc id="ci-chart-desc">Comparison of before and after CI timings in dotnet/android: Windows MSBuild test stage dropped from 110.9 to 77.4 minutes, macOS build job from 20.6 to 7.8 minutes, Windows SDK setup per slice from about 10 to about 4 minutes, parallel MSBuild test sample from 253.8s to 125.3s, and docs/.github fast paths finishing in about 40 seconds.</desc>
+
+  <rect x="0.5" y="0.5" width="759" height="447" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+
+  <!-- Header -->
+  <text x="24" y="34" font-size="16.5" font-weight="700" fill="#1e293b">dotnet/android CI Improvements — Before vs. After</text>
+  <text x="24" y="54" font-size="12.5" fill="#64748b">Paired runs per pull request (pipeline stages overlap, so savings are not additive)</text>
+
+  <!-- Legend -->
+  <g transform="translate(596, 22)">
+    <rect x="0" y="0" width="12" height="12" rx="3" fill="#94a3b8"/>
+    <text x="17" y="10.5" font-size="12" fill="#334155" font-weight="500">Before</text>
+
+    <rect x="74" y="0" width="12" height="12" rx="3" fill="#4338ca"/>
+    <text x="91" y="10.5" font-size="12" fill="#334155" font-weight="500">After</text>
+  </g>
+
+  <!-- Section 1: Stage Wall-Clock Time (0..120 min, x0=230, width=360, scale=3.0 px/min) -->
+  <text x="24" y="82" font-size="11" font-weight="700" letter-spacing="0.5" fill="#64748b">FULL STAGE WALL-CLOCK TIME (0–120 MIN)</text>
+
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="230" y1="92" x2="230" y2="140" stroke="#cbd5e1"/>
+    <line x1="320" y1="92" x2="320" y2="140"/>
+    <line x1="410" y1="92" x2="410" y2="140"/>
+    <line x1="500" y1="92" x2="500" y2="140"/>
+    <line x1="590" y1="92" x2="590" y2="140"/>
+  </g>
+
+  <g transform="translate(0, 95)">
+    <text x="218" y="15" text-anchor="end" font-size="13" font-weight="600" fill="#1e293b">Windows MSBuild Tests</text>
+    <text x="218" y="31" text-anchor="end" font-size="11" fill="#64748b">7 → 10 slices (#14001)</text>
+
+    <rect x="230" y="1" width="332.7" height="16" rx="3" fill="#94a3b8"/>
+    <text x="570" y="13.5" font-size="12" font-weight="600" fill="#475569">110.9 min</text>
+
+    <rect x="230" y="21" width="232.2" height="16" rx="3" fill="#4338ca"/>
+    <text x="470" y="33.5" font-size="12.5" font-weight="700" fill="#1e293b">77.4 min</text>
+    <rect x="530" y="19.5" width="94" height="19" rx="9.5" fill="#dcfce7"/>
+    <text x="577" y="32.5" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">-30% (-33.5m)</text>
+  </g>
+
+  <g font-size="10.5" fill="#94a3b8" text-anchor="middle">
+    <text x="230" y="154">0m</text>
+    <text x="320" y="154">30m</text>
+    <text x="410" y="154">60m</text>
+    <text x="500" y="154">90m</text>
+    <text x="590" y="154">120m</text>
+  </g>
+
+  <line x1="24" y1="168" x2="736" y2="168" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Section 2: Per-Job Build, Setup & Parallel Test Sample (0..24 min, x0=230, width=360, scale=15.0 px/min) -->
+  <text x="24" y="190" font-size="11" font-weight="700" letter-spacing="0.5" fill="#64748b">JOB, SDK SETUP &amp; PARALLEL TEST SAMPLE (0–24 MIN)</text>
+
+  <g stroke="#f1f5f9" stroke-width="1">
+    <line x1="230" y1="200" x2="230" y2="338" stroke="#cbd5e1"/>
+    <line x1="320" y1="200" x2="320" y2="338"/>
+    <line x1="410" y1="200" x2="410" y2="338"/>
+    <line x1="500" y1="200" x2="500" y2="338"/>
+    <line x1="590" y1="200" x2="590" y2="338"/>
+  </g>
+
+  <!-- macOS Build Job: 20.6 -> 7.8 min -->
+  <g transform="translate(0, 203)">
+    <text x="218" y="14" text-anchor="end" font-size="13" font-weight="600" fill="#1e293b">macOS Build Job</text>
+    <text x="218" y="29" text-anchor="end" font-size="11" fill="#64748b">Remove cache restore (#13949)</text>
+
+    <rect x="230" y="1" width="309.0" height="15" rx="3" fill="#94a3b8"/>
+    <text x="546" y="12.5" font-size="12" font-weight="600" fill="#475569">20.6 min</text>
+
+    <rect x="230" y="19" width="117.0" height="15" rx="3" fill="#4338ca"/>
+    <text x="354" y="30.5" font-size="12.5" font-weight="700" fill="#1e293b">7.8 min</text>
+    <rect x="408" y="17" width="46" height="19" rx="9.5" fill="#dcfce7"/>
+    <text x="431" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">-62%</text>
+  </g>
+
+  <!-- Windows SDK Setup: ~10.0 -> ~4.15 min -->
+  <g transform="translate(0, 250)">
+    <text x="218" y="14" text-anchor="end" font-size="13" font-weight="600" fill="#1e293b">Windows SDK Setup</text>
+    <text x="218" y="29" text-anchor="end" font-size="11" fill="#64748b">Per test slice (#13949)</text>
+
+    <rect x="230" y="1" width="150.0" height="15" rx="3" fill="#94a3b8"/>
+    <text x="387" y="12.5" font-size="12" font-weight="600" fill="#475569">9.7–10.3 min</text>
+
+    <rect x="230" y="19" width="62.3" height="15" rx="3" fill="#4338ca"/>
+    <text x="300" y="30.5" font-size="12.5" font-weight="700" fill="#1e293b">3.9–4.4 min</text>
+    <rect x="378" y="17" width="46" height="19" rx="9.5" fill="#dcfce7"/>
+    <text x="401" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">-58%</text>
+  </g>
+
+  <!-- Parallel MSBuild Tests: 4.23 -> 2.09 min -->
+  <g transform="translate(0, 297)">
+    <text x="218" y="14" text-anchor="end" font-size="13" font-weight="600" fill="#1e293b">Parallel Test Methods</text>
+    <text x="218" y="29" text-anchor="end" font-size="11" fill="#64748b">65-test sample, 4 workers (#13963)</text>
+
+    <rect x="230" y="1" width="63.5" height="15" rx="3" fill="#94a3b8"/>
+    <text x="301" y="12.5" font-size="12" font-weight="600" fill="#475569">4.2 min (253.8s)</text>
+
+    <rect x="230" y="19" width="31.3" height="15" rx="3" fill="#4338ca"/>
+    <text x="269" y="30.5" font-size="12.5" font-weight="700" fill="#1e293b">2.1 min (125.3s)</text>
+    <rect x="378" y="17" width="46" height="19" rx="9.5" fill="#dcfce7"/>
+    <text x="401" y="30" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">-51%</text>
+  </g>
+
+  <g font-size="10.5" fill="#94a3b8" text-anchor="middle">
+    <text x="230" y="352">0m</text>
+    <text x="320" y="352">6m</text>
+    <text x="410" y="352">12m</text>
+    <text x="500" y="352">18m</text>
+    <text x="590" y="352">24m</text>
+  </g>
+
+  <line x1="24" y1="366" x2="736" y2="366" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Section 3: Skipping Unneeded PR Work -->
+  <g transform="translate(24, 378)">
+    <rect x="0" y="0" width="229" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="14" y="21" font-size="12" font-weight="700" fill="#1e293b">Docs &amp; .github PRs (#13951, #14007)</text>
+    <text x="14" y="39" font-size="12" fill="#475569">~40 VM-h (38 jobs) → <tspan font-weight="700" fill="#4338ca">~40s check</tspan></text>
+
+    <rect x="241" y="0" width="229" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="255" y="21" font-size="12" font-weight="700" fill="#1e293b">API-Docs PRs (#13951)</text>
+    <text x="255" y="39" font-size="12" fill="#475569">38 jobs → <tspan font-weight="700" fill="#4338ca">3 builds, 0 test VMs</tspan></text>
+
+    <rect x="482" y="0" width="230" height="52" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="496" y="21" font-size="12" font-weight="700" fill="#1e293b">Nightly Test Split (#13826)</text>
+    <text x="496" y="39" font-size="12" fill="#475569">53 slowest of 1,866 tests → <tspan font-weight="700" fill="#4338ca">nightly</tspan></text>
+  </g>
+</svg>
