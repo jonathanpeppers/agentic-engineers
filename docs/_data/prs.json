@@ -1,6 +1,446 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41525",
+      "number": 41525,
+      "title": "[Net12] [Enhancement] Support scrolling to specific CollectionView groups",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-12T22:03:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41673",
+      "number": 41673,
+      "title": "[Android] Fix TextToSpeech drops characters when splitting long text",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-12T22:00:19Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41528",
+      "number": 41528,
+      "title": "[Android] Apply keyboard insets when the animation starts in resize mode",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-12T21:53:51Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41452",
+      "number": 41452,
+      "title": "[Android] ObservableItemsSource.GetPosition: find the position in one pass",
+      "repo": "dotnet/maui",
+      "author": "lltwist",
+      "mergedAt": "2026-12-12T21:53:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41437",
+      "number": 41437,
+      "title": "[Android] CollectionView: check if a position is selected without building an array on every bind",
+      "repo": "dotnet/maui",
+      "author": "lltwist",
+      "mergedAt": "2026-12-12T21:52:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41514",
+      "number": 41514,
+      "title": "[Windows][CV1] Fix horizontal scrollbar flickering when opening the Horizontal List page",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-12T21:51:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41535",
+      "number": 41535,
+      "title": "[Graphics] Fix PathBuilder control points for S/s and T/t",
+      "repo": "dotnet/maui",
+      "author": "farisbasha",
+      "mergedAt": "2026-12-12T21:51:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41725",
+      "number": 41725,
+      "title": "[Android] Avoid redundant BringChildToFront calls in RefreshView",
+      "repo": "dotnet/maui",
+      "author": "apptade",
+      "mergedAt": "2026-12-12T21:49:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41144",
+      "number": 41144,
+      "title": "Add ParentContext bindings in DataTemplates",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T17:28:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40903",
+      "number": 40903,
+      "title": "[Perf] Share PropertyChanged handlers between compiled bindings of an object",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T17:27:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40891",
+      "number": 40891,
+      "title": "[XAML] Source-generate AOT-safe EventTrigger subscriptions",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T17:26:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41657",
+      "number": 41657,
+      "title": "[Android] Reapply the AppCompat night mode after creating a BlazorWebView",
+      "repo": "dotnet/maui",
+      "author": "MykhailoDav",
+      "mergedAt": "2026-12-12T17:25:38Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41727",
+      "number": 41727,
+      "title": "MAUI Autopilot watchdog: mark loops left with a stale step label as paused",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-12T17:25:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41691",
+      "number": 41691,
+      "title": "[Testing] Refactoring Feature Matrix UITest Cases for TitleBar Control",
+      "repo": "dotnet/maui",
+      "author": "HarishKumarSF4517",
+      "mergedAt": "2026-12-12T16:19:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41133",
+      "number": 41133,
+      "title": "Fix horizontal CollectionView EmptyView sizing with headers and footers",
+      "repo": "dotnet/maui",
+      "author": "SuthiYuvaraj",
+      "mergedAt": "2026-12-12T16:18:53Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41455",
+      "number": 41455,
+      "title": "[Android] Create gesture handlers only for views that have gesture recognizers",
+      "repo": "dotnet/maui",
+      "author": "lltwist",
+      "mergedAt": "2026-12-12T15:57:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41123",
+      "number": 41123,
+      "title": "[iOS/Mac]Fix horizontal CollectionView EmptyView layout with headers and footers",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-12T15:34:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41688",
+      "number": 41688,
+      "title": "[Feature] Enhanced CSS: media queries, variables, pseudo-classes (opt-in)",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-12T15:30:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41726",
+      "number": 41726,
+      "title": "[net11] [Testing] Wait for initial navigation in ToolbarTests back-button tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-12T15:28:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1019",
+      "number": 1019,
+      "title": "AppKit: skip POSIX-path WebView options tests on Windows",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-12T13:40:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41351",
+      "number": 41351,
+      "title": "fix(templates): register SQLitePCLRaw bundle in cgmanifest",
+      "repo": "dotnet/maui",
+      "author": "NginxL",
+      "mergedAt": "2026-12-12T08:38:26Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41720",
+      "number": 41720,
+      "title": "[CI] Dismiss persistent Notification Center alerts on Catalyst UI test agents",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-12T08:36:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41702",
+      "number": 41702,
+      "title": "[ci] Select release builds by BAR ID",
+      "repo": "dotnet/maui",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T08:32:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41704",
+      "number": 41704,
+      "title": "Remove trim analysis warning suppression",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:31:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41706",
+      "number": 41706,
+      "title": "Fix MauiAppBuilder retention through metrics factory",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:31:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41707",
+      "number": 41707,
+      "title": "Make Shell navigation unit tests wait for events, not elapsed time",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:30:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41710",
+      "number": 41710,
+      "title": "[allocations-audit] Create DataTemplate dictionaries and IdString lazily",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:29:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41711",
+      "number": 41711,
+      "title": "[allocations-audit] Reuse VSM VisualElement weak references when cloning style visual state groups",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:29:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41708",
+      "number": 41708,
+      "title": "[iOS] Read NavigationPage.BackButtonAccessibilityLabel from the page showing the back button",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-12T08:28:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40344",
+      "number": 40344,
+      "title": "Unify Shell active-tab reselection navigation and pop-to-root across platforms",
+      "repo": "dotnet/maui",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-12T08:28:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40656",
+      "number": 40656,
+      "title": "[iOS] Fix OnNavigatedTo not called on iOS on tabs placed in the \"More\" section of a TabbedPage",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-12T08:26:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41671",
+      "number": 41671,
+      "title": "[Android] Fix ConcatenateTransform swapping X and Y translation",
+      "repo": "dotnet/maui",
+      "author": "SyedAbdulAzeemSF4852",
+      "mergedAt": "2026-12-12T08:24:56Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41668",
+      "number": 41668,
+      "title": "Avoid reflection when computing ScrollView element scroll positions",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:24:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41669",
+      "number": 41669,
+      "title": "Fix \"duplicate file names\" build error when an app's libraries use NuGets that have .svg images",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-12T08:23:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41679",
+      "number": 41679,
+      "title": "[Windows][CarouselView] Fix Looping Items Rendering Outside Bounds When Using PeekAreaInsets",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-12T08:23:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41696",
+      "number": 41696,
+      "title": "[iOS] Fix Shell flyout rows not reloading after NSIndexPath wrapper aliasing",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-12T08:22:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41701",
+      "number": 41701,
+      "title": "MAUI Autopilot: say why threat detection blocked a fix; stop filing [aw] failure issues",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-12T08:21:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14134",
+      "number": 14134,
+      "title": "[tests] Use Job.Dry in DotNetRunConsoleBenchmarkDotNet",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-12T08:04:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2136",
+      "number": 2136,
+      "title": "Repair Javadoc import leftovers (part 2 of 4: Android.Util to Java.Security namespace)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T05:30:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2139",
+      "number": 2139,
+      "title": "Auto Publish – main to live - 2026-12-12 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-12T05:21:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2130",
+      "number": 2130,
+      "title": "Fix documentation claims in Android.Net methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T03:40:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14095",
+      "number": 14095,
+      "title": "[Xamarin.Android.Tools.Aidl] Support user-defined transaction IDs",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T02:57:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2129",
+      "number": 2129,
+      "title": "Fix documentation claims in Android.Graphics methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T02:03:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2137",
+      "number": 2137,
+      "title": "Fix documentation claims in Android.Provider methods (part 2 of 2)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-12T01:44:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14141",
       "number": 14141,
       "title": "[release/11.0.1xx] [Mono.Android] Mark .NET 11 PublicAPI entries as shipped",
@@ -154101,7 +154541,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-12T01:06:08.371Z",
+  "lastUpdated": "2026-12-12T23:39:29.408Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
