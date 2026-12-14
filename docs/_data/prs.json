@@ -1,6 +1,146 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41765",
+      "number": 41765,
+      "title": "[Testing] Wait for the resized row in Bugzilla38978 to avoid stale-element failures",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T23:51:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41761",
+      "number": 41761,
+      "title": "MAUI Autopilot: resume automatically when the linked fix PR merges",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T21:57:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41753",
+      "number": 41753,
+      "title": "[iOS] Let a window that closes with an alert open be collected",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-13T21:40:22Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41755",
+      "number": 41755,
+      "title": "Coordinate reentrant modal pushes with an opt-in lifecycle",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-13T21:39:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41757",
+      "number": 41757,
+      "title": "[autopilot] Fix the CS0104 build break on main",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-13T21:38:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41759",
+      "number": 41759,
+      "title": "[Testing] Re-query stale elements in TapElement to fix iOS Issue19219 failure",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T21:37:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41758",
+      "number": 41758,
+      "title": "[Testing] Fix CS0104 ItemViewType ambiguity in Android CollectionView device tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T21:36:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41739",
+      "number": 41739,
+      "title": "[allocations-audit] Reuse converted Paint for Shape Fill/Stroke and Shadow",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-13T15:37:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41756",
+      "number": 41756,
+      "title": "[Testing] Tap iOS SearchHandler results by fresh coordinates to fix stale-element failure",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T15:36:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41743",
+      "number": 41743,
+      "title": "[autopilot] [UITests] Handle long Mac Catalyst accessibility queries",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-13T15:35:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41749",
+      "number": 41749,
+      "title": "MAUI Autopilot: link and wait for independent build fixes",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-13T15:34:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41740",
+      "number": 41740,
+      "title": "[allocations-audit] Avoid allocations in reflection binding updates",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-13T15:33:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41737",
+      "number": 41737,
+      "title": "[autopilot] [Windows] Match right-side SwipeView action order",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-13T15:31:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41745",
+      "number": 41745,
+      "title": "[Android] Preserve native AdjustNothing during window initialization",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-13T15:29:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/41748",
       "number": 41748,
       "title": "MAUI Autopilot: give threat detection the verified PR destination",
@@ -154641,7 +154781,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-13T11:26:22.755Z",
+  "lastUpdated": "2026-12-14T06:02:01.650Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
