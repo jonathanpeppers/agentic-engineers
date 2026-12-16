@@ -1,6 +1,456 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14106",
+      "number": 14106,
+      "title": "[generator] Make Java Iterable and Kotlin Sequence implement IEnumerable",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T18:20:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2149",
+      "number": 2149,
+      "title": "Fix documentation claims in Android.Hardware methods (part 2 of 2)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T18:05:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27801",
+      "number": 27801,
+      "title": "[runtime] Fix the resource lookup trace format.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T16:43:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2155",
+      "number": 2155,
+      "title": "Fix documentation claims in Java (other namespaces) methods (part 4 of 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T16:35:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27859",
+      "number": 27859,
+      "title": "[tests] Remove the unused Microsoft.DotNet.Build.Tasks.Packaging reference",
+      "repo": "dotnet/macios",
+      "author": "akoeplinger",
+      "mergedAt": "2026-12-16T16:15:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2146",
+      "number": 2146,
+      "title": "Fix documentation claims in Android.Service methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T16:05:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41917",
+      "number": 41917,
+      "title": "[net11][Windows] Exercise CollectionView2 template reset before layout",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T16:01:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14241",
+      "number": 14241,
+      "title": "[Mono.Android] Reuse JNI buffers in stream invokers",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-16T15:32:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13992",
+      "number": 13992,
+      "title": "[build] Use dotnetup for shared SDK provisioning",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-16T15:27:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27814",
+      "number": 27814,
+      "title": "[main] Xcode 27.3 support",
+      "repo": "dotnet/macios",
+      "author": "dalexsoto",
+      "mergedAt": "2026-12-16T15:01:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27854",
+      "number": 27854,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16338072",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T14:28:17Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27853",
+      "number": 27853,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16337438",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T14:27:50Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14245",
+      "number": 14245,
+      "title": "[fix-finder] [Xamarin.Android.Build.Tasks] Fix relative package map cleanup",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-16T14:26:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14244",
+      "number": 14244,
+      "title": "[fix-finder] [Xamarin.Android.Build.Tasks] Use nullable-aware tool path guards",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-16T14:26:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14243",
+      "number": 14243,
+      "title": "[fix-finder] [AndroidSdk] Remove redundant JDK property null suppression",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-16T14:25:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14242",
+      "number": 14242,
+      "title": "[fix-finder] [docs] Document emulator launch error XA0143",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-16T14:25:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14246",
+      "number": 14246,
+      "title": "Bump external/android-api-docs from `b5c12ec` to `f7dd160`",
+      "repo": "dotnet/android",
+      "author": "dependabot",
+      "mergedAt": "2026-12-16T14:24:05Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14233",
+      "number": 14233,
+      "title": "[generator] Honor experimental IDs from binding references",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:23:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14232",
+      "number": 14232,
+      "title": "[Java.Interop] Use `ExceptionCheck` in handwritten JNI wrappers",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:22:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14209",
+      "number": 14209,
+      "title": "[release/11.0.1xx] [Xamarin.Android.Build.Tasks] Dispose the NativeAOT p/invoke scanner resolver",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:22:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14206",
+      "number": 14206,
+      "title": "[tests] Keep javac test sources ASCII-only",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:21:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14204",
+      "number": 14204,
+      "title": "[ci] Disable automatic retries for sliced tests",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:21:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14146",
+      "number": 14146,
+      "title": "[release/11.0.1xx] [CoreCLR] Use uncompressed assembly-store images in place",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:21:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14203",
+      "number": 14203,
+      "title": "[Mono.Android] Mark .NET 11 PublicAPI entries as shipped",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T14:20:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41913",
+      "number": 41913,
+      "title": "[candidate/11 sr3] Revert \"[iOS/Mac]Fix horizontal CollectionView EmptyView layout with headers and footers (#41123)\"",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T13:11:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41911",
+      "number": 41911,
+      "title": "[candidate/11 sr3] [iOS] CarouselView2: don't report loop-toggle re-centering as a Scrolled event (backport #41607)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T13:11:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41906",
+      "number": 41906,
+      "title": "[net11][iOS][UITests] Avoid a stale Shell flyout row during double-tap",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T12:35:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41890",
+      "number": 41890,
+      "title": "[net11][Testing] Register HorizontalStackLayout for CollectionView device tests (Android crash from #41287)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T12:33:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41841",
+      "number": 41841,
+      "title": "[autopilot] [Testing] Removed Fails on conditions and updated tests",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-16T12:13:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41891",
+      "number": 41891,
+      "title": "[net11] Dismiss persistent screenshot Tips alerts before Catalyst UI tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T12:04:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41902",
+      "number": 41902,
+      "title": "[MAUI Autopilot] Copilot PAT pool: skip tokens that contain whitespace",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T12:04:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41901",
+      "number": 41901,
+      "title": "[net11][Windows] Fix crash when closing a window with a modal open",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T11:50:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14237",
+      "number": 14237,
+      "title": "[skills] Add bind-android-api skill",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T10:19:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27039",
+      "number": 27039,
+      "title": "[AudioToolbox] Bind music device selectors. Fixes #12490",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T10:07:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41892",
+      "number": 41892,
+      "title": "[net11][Windows] TitleBar: keep an app-hidden title bar hidden when the window resizes",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T09:51:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27162",
+      "number": 27162,
+      "title": "[ImageIO] Add an explicit CGImageDestination.Save method. Fixes #9058",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T09:50:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27268",
+      "number": 27268,
+      "title": "[WebKit] Allow null JavaScript text input results. Fixes #15728",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T09:02:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27842",
+      "number": 27842,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16336835",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T08:18:33Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27838",
+      "number": 27838,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261216065119536 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-16T08:05:13Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27802",
+      "number": 27802,
+      "title": "[main] Update dependencies from dotnet/macios",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-16T08:01:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2145",
+      "number": 2145,
+      "title": "Fix documentation claims in Java (other namespaces) methods (part 1 of 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T07:34:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2150",
+      "number": 2150,
+      "title": "Fix documentation claims in Java.Util methods (part 2 of 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T07:27:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41889",
+      "number": 41889,
+      "title": "[net11][Windows] Restore the Fluent Slider template for MauiSlider (regression from #41422)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T07:04:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2141",
+      "number": 2141,
+      "title": "Repair Javadoc import leftovers (part 3 of 4: Java.Text to Java.Util namespace)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T05:28:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41884",
+      "number": 41884,
+      "title": "[net11] Align global.json tools.dotnet with the 11.0.102 SDK (fixes macOS NETSDK1147)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T04:00:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/41790",
       "number": 41790,
       "title": "[NET12] Show MenuItem.IsDestructive in iOS and Mac Catalyst menus",
@@ -156991,7 +157441,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-16T03:25:49.975Z",
+  "lastUpdated": "2026-12-16T18:38:06.002Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
