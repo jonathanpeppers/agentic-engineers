@@ -1,6 +1,336 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui-labs/pull/1026",
+      "number": 1026,
+      "title": "Use .NET 10 Extensions versions for net10 package assets",
+      "repo": "dotnet/maui-labs",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-17T20:08:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2161",
+      "number": 2161,
+      "title": "Fix documentation claims in Org methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T20:05:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41973",
+      "number": 41973,
+      "title": "[MAUI Autopilot] Readiness gate: start on PR events and also run the full maui-pr pipeline",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T20:00:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41955",
+      "number": 41955,
+      "title": "[MAUI Autopilot] Readiness gate: label every verdict and use Autopilot's comment layout",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T19:59:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27227",
+      "number": 27227,
+      "title": "[bgen/src] Stop falling back to iOS unavailability for Mac Catalyst and remove redundant MacCatalyst (<= 17.0) attributes",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T19:51:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27874",
+      "number": 27874,
+      "title": "[HealthKit] Correct workout dance deprecations. Fixes #27823",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T19:35:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27068",
+      "number": 27068,
+      "title": "[msbuild] Explain unsupported XCFramework architectures. Fixes #23022",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T19:34:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2152",
+      "number": 2152,
+      "title": "Fix documentation claims in Java (other namespaces) methods (part 3 of 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:34:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27192",
+      "number": 27192,
+      "title": "[bgen] Avoid temporary NSNumber wrappers when unboxing values. Fixes #12679",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T19:33:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14271",
+      "number": 14271,
+      "title": "[copilot] Use Claude Opus for rubber-duck reviews",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:32:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40943",
+      "number": 40943,
+      "title": "Add opt-in adaptive tab bars and sidebar navigation for TabbedPage and Shell (TabBarDisplayMode)",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-17T19:32:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2151",
+      "number": 2151,
+      "title": "Fix documentation claims in Android.Net methods (part 3 of 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:28:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27872",
+      "number": 27872,
+      "title": "[AudioUnit] Add the correct pitch effect subtype. Fixes #27826",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T19:24:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2157",
+      "number": 2157,
+      "title": "Fix documentation claims in Android.Bluetooth family methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:15:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2153",
+      "number": 2153,
+      "title": "Fix documentation claims in Java (other namespaces) methods (part 2 of 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:15:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2160",
+      "number": 2160,
+      "title": "Use Claude Opus for docs campaign rubber-duck reviews",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T19:14:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41718",
+      "number": 41718,
+      "title": "[RefreshView] Opt-in custom pull-to-refresh indicator (IndicatorTemplate, experimental)",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-17T19:04:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41785",
+      "number": 41785,
+      "title": "[NET12][Enhancement][Graphics] Add ICanvas.SetTransform and ResetTransform",
+      "repo": "dotnet/maui",
+      "author": "SyedAbdulAzeemSF4852",
+      "mergedAt": "2026-12-17T19:03:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14264",
+      "number": 14264,
+      "title": "[ci] Pack only MAUI packages in the integration job",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T18:46:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14188",
+      "number": 14188,
+      "title": "[build] Treat warnings as errors in all builds",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T18:43:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2159",
+      "number": 2159,
+      "title": "Repair Javadoc import leftovers (part 4 of 4: Java.Util.Concurrent.Atomic to Javax.Security.Cert)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T18:24:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14210",
+      "number": 14210,
+      "title": "[Xamarin.Android.Build.Tasks] Honor command-line RuntimeIdentifier",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T18:14:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27848",
+      "number": 27848,
+      "title": "[msbuild] Run ILLink locally on Windows",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T17:31:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/26967",
+      "number": 26967,
+      "title": "[CoreServices] Fix FSEvent.GetUuidForDevice UUID conversion and ownership. Fixes #13011.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T16:14:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27918",
+      "number": 27918,
+      "title": "[release/11.0.1xx] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-17T16:08:52Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14198",
+      "number": 14198,
+      "title": "[release/11.0.1xx] [Java.Interop] Keep peer alive during FinishCreateInstance",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:57:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14193",
+      "number": 14193,
+      "title": "[release/11.0.1xx] [Mono.Android] Keep peers alive during FinishCreateInstance",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:56:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14223",
+      "number": 14223,
+      "title": "[Xamarin.Android.Build.Tasks] Export resolved Gradle artifacts",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:54:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14250",
+      "number": 14250,
+      "title": "[Xamarin.Android.Build.Tasks] Pass satellites to NativeAOT",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:42:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14252",
+      "number": 14252,
+      "title": "[Xamarin.Android.Build.Tasks] Read emulator AVD name from getprop",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:22:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27912",
+      "number": 27912,
+      "title": "[release/11.0.1xx] [tests] Verify that -dead_strip_dylibs doesn't remove any NativeAOT native dependencies.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T15:17:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14253",
+      "number": 14253,
+      "title": "[Microsoft.Android.Build.Tasks] Merge startup hook sources",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T15:16:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27928",
+      "number": 27928,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16355414",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-17T15:07:34Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14227",
       "number": 14227,
       "title": "[Java.Interop] Use IsInstanceOfType in JniValueManager.GetPeer",
@@ -158291,7 +158621,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-17T14:50:52.942Z",
+  "lastUpdated": "2026-12-17T20:15:31.542Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
