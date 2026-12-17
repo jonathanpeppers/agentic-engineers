@@ -1,6 +1,526 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41935",
+      "number": 41935,
+      "title": "[net11] Wait for the dpkg lock during Android emulator setup",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T04:21:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41939",
+      "number": 41939,
+      "title": "[MAUI Autopilot] Readiness gate: continue when run-tests has nothing to run",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T03:59:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41937",
+      "number": 41937,
+      "title": "[net11][iOS][Testing] Use a native touch for the Issue32219 flyout item tap",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T03:54:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14251",
+      "number": 14251,
+      "title": "[Mono.Android] Scope PackageManager enum mapping",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T03:09:25Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41682",
+      "number": 41682,
+      "title": "[Android][CollectionView] Fix crash when changing CollectionView group item visibility",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-17T02:49:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14255",
+      "number": 14255,
+      "title": "[api-merge] Merge newer field attributes into API 38.0",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T02:18:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14240",
+      "number": 14240,
+      "title": "[Java.Interop] Stack-allocate JNI lookup names",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-17T02:18:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14235",
+      "number": 14235,
+      "title": "[release/11.0.1xx] [Mono.Android] Return registered peers after activation",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-17T02:17:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14190",
+      "number": 14190,
+      "title": "[generator] Generate async enumerable wrappers for Reactive Streams",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T02:16:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14254",
+      "number": 14254,
+      "title": "[Mono.Android] Fix the legacy Bluetooth GATT connector name",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T02:06:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41936",
+      "number": 41936,
+      "title": "[net11][iOS][Testing] Use native touches for Issue2951 change-status taps",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T02:03:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14256",
+      "number": 14256,
+      "title": "[Xamarin.Android.Build.Tasks] Support publish without build",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T01:17:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41934",
+      "number": 41934,
+      "title": "[MAUI Autopilot] Readiness gate: only stop test runs the gate started",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T23:51:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14249",
+      "number": 14249,
+      "title": "[docs] Clarify delegated PR and stack guidance",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T23:22:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14207",
+      "number": 14207,
+      "title": "[docs] Explain how AndroidJavaSource can use C# Java callable wrappers",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T23:18:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41908",
+      "number": 41908,
+      "title": "Restore Apple trim-analysis suppression to fix main integration builds",
+      "repo": "dotnet/maui",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-16T23:16:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41881",
+      "number": 41881,
+      "title": "[release/10.0.1xx-sr14] [ci] Bump 1ESPT Linux pool image to Ubuntu 24.04",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T22:53:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41882",
+      "number": 41882,
+      "title": "[net11.0] [ci] Bump 1ESPT Linux pool image to Ubuntu 24.04",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T22:52:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2154",
+      "number": 2154,
+      "title": "Preflight the docs campaign reviewer model",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T22:45:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41932",
+      "number": 41932,
+      "title": "[MAUI Autopilot] Cut token use per loop: round cap, scoped re-reviews, leaner routing, one fix model",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T22:18:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41880",
+      "number": 41880,
+      "title": "[net11] [ci] Bump 1ESPT Linux pool image to Ubuntu 24.04",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T22:11:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41919",
+      "number": 41919,
+      "title": "[net11][Mac][Testing] Keep Issue2951 clicks on the intended row",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-16T21:58:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27881",
+      "number": 27881,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261216191451507 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-16T20:57:23Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27903",
+      "number": 27903,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16344663",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T20:55:28Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27904",
+      "number": 27904,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16344659",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T20:54:57Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27905",
+      "number": 27905,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16344676",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-16T20:52:51Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/24738",
+      "number": 24738,
+      "title": "[CoreMidi] Add missing CoreMIDI bindings and MidiEventList support.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:22:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27073",
+      "number": 27073,
+      "title": "[registrar] Warn about incomplete NSCell subclasses. Fixes #3886",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:21:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27165",
+      "number": 27165,
+      "title": "[bgen] Warn about nullable BindAs bindings with non-nullable value types. Fixes #9219",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:21:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27245",
+      "number": 27245,
+      "title": "[AppKit, ImageCaptureCore] Bind missing enum values",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:21:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27742",
+      "number": 27742,
+      "title": "[CoreServices] Expose FSEvent document IDs. Fixes #27722.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:21:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27763",
+      "number": 27763,
+      "title": "[devops] Inline agent cleanup",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:20:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27776",
+      "number": 27776,
+      "title": "[dotnet] Don't add the host's RID to the output paths of universal builds.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:20:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27800",
+      "number": 27800,
+      "title": "[devops] Don't run CodeQL for compiled languages in the CI pipeline.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:20:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27804",
+      "number": 27804,
+      "title": "[msbuild] Remove remaining Mono-only SDK branches",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:19:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27817",
+      "number": 27817,
+      "title": "[tests] Cover underscores and non-ASCII letters in ReadyToRun bundle identifiers.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:19:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27839",
+      "number": 27839,
+      "title": "[release/11.0.1xx] [NativeAOT] Don't link frameworks only because a protocol from them is registered.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:19:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27840",
+      "number": 27840,
+      "title": "[skills] macios-backport: check the base before building, and ask for approval directly.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:19:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27843",
+      "number": 27843,
+      "title": "[release/11.0.1xx] [bgen] Ignore duplicate async completion callbacks. Fixes #27789",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:19:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27844",
+      "number": 27844,
+      "title": "[release/11.0.1xx] [msbuild] Fix app extension R2R post-processing",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:18:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27845",
+      "number": 27845,
+      "title": "[tests] Verify that -dead_strip_dylibs doesn't remove any NativeAOT native dependencies.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:18:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27846",
+      "number": 27846,
+      "title": "[docs] Document enums in PassKit and Photos.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:18:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27847",
+      "number": 27847,
+      "title": "[docs] Document enums in WebKit.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:18:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27849",
+      "number": 27849,
+      "title": "[docs] Document enums in AudioUnit.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:18:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27850",
+      "number": 27850,
+      "title": "[docs] Document enums in MetalPerformanceShaders.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:17:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27851",
+      "number": 27851,
+      "title": "[docs] Document enums in HealthKit.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:17:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27857",
+      "number": 27857,
+      "title": "[dotnet] Retry ReadyToRun compilation after any interrupted compiler run.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:17:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27863",
+      "number": 27863,
+      "title": "[tests] Clean bindings-test in PublishAotMonoTouchTest_NoIL2009.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T20:17:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14238",
+      "number": 14238,
+      "title": "[release/10.0.1xx] Isolate runtime-pack restore from the parent SDK",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-16T20:04:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27614",
+      "number": 27614,
+      "title": "[devops] Restrict APIScan to main CI builds",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T19:52:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27865",
+      "number": 27865,
+      "title": "[release/11.0.1xx] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-16T19:32:49Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27208",
+      "number": 27208,
+      "title": "[msbuild] Add and enforce SDK diagnostic codes. Fixes #13002",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-16T19:23:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14106",
       "number": 14106,
       "title": "[generator] Make Java Iterable and Kotlin Sequence implement IEnumerable",
@@ -157441,7 +157961,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-16T18:38:06.002Z",
+  "lastUpdated": "2026-12-17T04:29:27.389Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
