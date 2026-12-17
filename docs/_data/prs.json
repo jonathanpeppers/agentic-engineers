@@ -1,6 +1,336 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14227",
+      "number": 14227,
+      "title": "[Java.Interop] Use IsInstanceOfType in JniValueManager.GetPeer",
+      "repo": "dotnet/android",
+      "author": "lltwist",
+      "mergedAt": "2026-12-17T14:42:53Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27058",
+      "number": 27058,
+      "title": "[msbuild] Clarify signing errors for duplicate provisioning profile names. Fixes #13016",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:41:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27161",
+      "number": 27161,
+      "title": "[bgen] Reject contradictory platform availability attributes. Fixes #9221",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:39:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1615",
+      "number": 1615,
+      "title": "[build] Rebind legacy Play Services packages for net-android",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T14:39:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27253",
+      "number": 27253,
+      "title": "[WebKit] Account for WKWebView native memory pressure. Fixes #7674",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:38:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27628",
+      "number": 27628,
+      "title": "[msbuild] Reject dotnet pack for app projects. Fixes #27625",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:38:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27799",
+      "number": 27799,
+      "title": "[xharness] Recover from tvOS simulator shutdown hangs",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:37:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27864",
+      "number": 27864,
+      "title": "[tests] Make warning paths relative to SourceRoot in AssertWarnings.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:37:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27866",
+      "number": 27866,
+      "title": "[Photos] Fix asset media subtype names and availability. Fixes #27824",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:36:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27868",
+      "number": 27868,
+      "title": "[MetalPerformanceShaders] Remove Flags from MPSNNComparisonType. Fixes #27852",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:36:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27870",
+      "number": 27870,
+      "title": "[AudioUnit] Correct the remote music effect value. Fixes #27825",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:36:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27876",
+      "number": 27876,
+      "title": "[WebKit] Correct legacy bindings under XAMCORE_5_0. Fixes #27822",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:35:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14234",
+      "number": 14234,
+      "title": "[generator] Keep Kotlin replacements over deprecated aliases",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T14:35:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27914",
+      "number": 27914,
+      "title": "[msbuild] Fix the E0190 message: it's a NativeReference item, not a NativeResource.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T14:34:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14247",
+      "number": 14247,
+      "title": "[generator] Call Java directly from string CharSequence overloads",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-17T14:33:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14261",
+      "number": 14261,
+      "title": "[fix-finder] [generator] Enable nullable checking in CharSequenceSymbol",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-17T14:24:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14262",
+      "number": 14262,
+      "title": "[fix-finder] [Mono.Android] Document HSVToColor overloads",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-17T14:24:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14236",
+      "number": 14236,
+      "title": "[release/11.0.1xx] Backport test and toolchain download reliability fixes",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T14:23:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14258",
+      "number": 14258,
+      "title": "[Xamarin.Android.Build.Tasks] Keep per-RID properties local",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T14:20:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14260",
+      "number": 14260,
+      "title": "[fix-finder] [docs] Document warning XA4211",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-17T14:19:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41752",
+      "number": 41752,
+      "title": "[Android, iOS] Don't draw the BoxView background under its Color",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-17T14:00:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/39487",
+      "number": 39487,
+      "title": "[iOS/Mac] Fix ImageButton background rendering with oversized CornerRadius",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-17T13:59:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14259",
+      "number": 14259,
+      "title": "[Mono.Android] Speed up JavaList array copies",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T13:19:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41802",
+      "number": 41802,
+      "title": "[NET12] [Enhancement] Group secondary ToolbarItems with native separators",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-17T13:14:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41918",
+      "number": 41918,
+      "title": "[net11] Preserve WebView HttpOnly cookies on Android and Windows",
+      "repo": "dotnet/maui",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-17T12:46:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41793",
+      "number": 41793,
+      "title": "Throw and report binding exceptions the same way for compiled and reflection bindings",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-17T12:44:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41945",
+      "number": 41945,
+      "title": "[net11][Android] Fix grouped CollectionView device-test failures",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T10:52:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41943",
+      "number": 41943,
+      "title": "[MAUI Autopilot] Let the fixer run curl for Azure DevOps logs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T09:09:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41941",
+      "number": 41941,
+      "title": "[MAUI Autopilot] Let the fixer fetch Azure DevOps logs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T07:05:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27911",
+      "number": 27911,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261217065026153 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-17T06:59:12Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41940",
+      "number": 41940,
+      "title": "[net11][Android] Fix CollectionView crash from group-count cleanup on a disposed adapter",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T06:41:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2148",
+      "number": 2148,
+      "title": "Fix documentation claims in Java.Util methods (part 3 of 3)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T05:34:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2158",
+      "number": 2158,
+      "title": "Auto Publish – main to live - 2026-12-17 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-17T05:19:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/41935",
       "number": 41935,
       "title": "[net11] Wait for the dpkg lock during Android emulator setup",
@@ -157961,7 +158291,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-17T04:29:27.389Z",
+  "lastUpdated": "2026-12-17T14:50:52.942Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
