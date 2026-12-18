@@ -1,6 +1,336 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41982",
+      "number": 41982,
+      "title": "[MAUI Autopilot] Readiness gate: step aside on PRs MAUI Autopilot has run on",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T01:21:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41886",
+      "number": 41886,
+      "title": "Re-enable Android CarouselView UI tests",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-18T01:06:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41956",
+      "number": 41956,
+      "title": "[Android] Accept DisplayPromptAsync from the keyboard Done and Enter keys",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-18T01:05:08Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41979",
+      "number": 41979,
+      "title": "Compile MAUI sample template page-event bindings",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-18T01:04:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41964",
+      "number": 41964,
+      "title": "[iOS] Honor SwipeGestureRecognizer.Threshold",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-18T01:03:57Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41980",
+      "number": 41980,
+      "title": "[autopilot] [Resizetizer] Encode resized JPEG resources as JPEG",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-18T01:02:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41875",
+      "number": 41875,
+      "title": "[Android] Move Shell item inset refresh to ShellItemRendererBase.OnResume",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-18T01:01:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2170",
+      "number": 2170,
+      "title": "Fix documentation claims in Android.Icu methods (part 1 of 2)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T00:03:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2169",
+      "number": 2169,
+      "title": "Fix documentation claims in Android.Nfc, Animation, Print, Credentials, Gestures and Accounts methods (part 1 of 1)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T23:07:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41975",
+      "number": 41975,
+      "title": "[MAUI Autopilot] waiting-for-maintainer-review only when ready to merge",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T22:39:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2168",
+      "number": 2168,
+      "title": "Fix documentation claims in Android.Locations, Android.Security and Android.Speech methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T22:31:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2166",
+      "number": 2166,
+      "title": "Fix documentation claims in Android.Telecom family methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T22:17:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2167",
+      "number": 2167,
+      "title": "Fix documentation claims in Android.Health methods (part 2 of 2)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T22:13:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2165",
+      "number": 2165,
+      "title": "Fix documentation claims in Android.Webkit methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T22:07:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41950",
+      "number": 41950,
+      "title": "[Android] Fix TextToSpeech reuses the previous pitch when the requested pitch is 0",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-17T22:04:41Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41946",
+      "number": 41946,
+      "title": "[XSG] Elide AppThemeBindingExtension for compiled literals",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-17T22:02:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41871",
+      "number": 41871,
+      "title": "Fix source info for new XAML hot reload elements",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-17T21:55:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41899",
+      "number": 41899,
+      "title": "Warn on missing direct properties in sealed x:Reference binding sources",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-17T21:54:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1595",
+      "number": 1595,
+      "title": "Update stable Android dependencies for 20261207",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:53:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1618",
+      "number": 1618,
+      "title": "Restore .NET 10 Android API baselines",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:52:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1617",
+      "number": 1617,
+      "title": "Update androidx.wear:wear-ongoing to 1.1.1",
+      "repo": "dotnet/android-libraries",
+      "author": "lltwist",
+      "mergedAt": "2026-12-17T21:52:20Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41974",
+      "number": 41974,
+      "title": "[net11] Let maui-pr build readiness-gate run-mauipr/* dispatch branches",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-17T21:51:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40437",
+      "number": 40437,
+      "title": "[CollectionView] Add ItemTapped event and ItemTappedCommand",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-17T21:50:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2164",
+      "number": 2164,
+      "title": "Fix documentation claims in Javax methods (part 1 of 1)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:35:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2163",
+      "number": 2163,
+      "title": "Fix documentation claims in Android.Text family methods",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:27:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2162",
+      "number": 2162,
+      "title": "Fix documentation claims in Android.Health methods (part 1 of 2)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:27:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14273",
+      "number": 14273,
+      "title": "[docs] Add AGENTS.md entry point for non-Copilot AI agents",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T21:25:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27937",
+      "number": 27937,
+      "title": "[release/10.0.1xx] [xharness] Recover from tvOS simulator shutdown hangs",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T21:13:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27930",
+      "number": 27930,
+      "title": "[AudioToolbox] Complete XML documentation for public enums",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-17T21:12:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2156",
+      "number": 2156,
+      "title": "Fix documentation claims in Java (other namespaces) methods (part 4 of 4)",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T20:42:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14272",
+      "number": 14272,
+      "title": "[release/11.0.1xx] [ci] Pack only MAUI packages in the integration job",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-17T20:41:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14269",
+      "number": 14269,
+      "title": "[Java.Interop, Mono.Android] Remove keepalive-only finally blocks",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T20:27:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14266",
+      "number": 14266,
+      "title": "[ci] Cache Gradle for macOS device tests",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-17T20:24:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui-labs/pull/1026",
       "number": 1026,
       "title": "Use .NET 10 Extensions versions for net10 package assets",
@@ -158621,7 +158951,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-17T20:15:31.542Z",
+  "lastUpdated": "2026-12-18T03:46:12.405Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
