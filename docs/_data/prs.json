@@ -1,6 +1,446 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14292",
+      "number": 14292,
+      "title": "[generator] Qualify interface extension receivers",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T19:42:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14294",
+      "number": 14294,
+      "title": "[ci] Add diagnostics to dotnetup install step",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T19:41:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41947",
+      "number": 41947,
+      "title": "[Android] Fix With tap and pointer recognizers attached, StartInteraction never fired for GraphicsView.",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-18T19:19:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41907",
+      "number": 41907,
+      "title": "[Android] [Animation] Fix running animations when Remove animations is enabled",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-18T19:18:08Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41897",
+      "number": 41897,
+      "title": "[Android] Scale ConcatenateTransform translation by display density",
+      "repo": "dotnet/maui",
+      "author": "SyedAbdulAzeemSF4852",
+      "mergedAt": "2026-12-18T19:17:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41861",
+      "number": 41861,
+      "title": "Fix duplicate MAUI font and asset output diagnostics",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-18T19:16:30Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41970",
+      "number": 41970,
+      "title": "[WIP][Windows] [Label] Fix for Labels disappear on Windows when switching theme",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-18T19:09:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42000",
+      "number": 42000,
+      "title": "[XSG] Report x:Static resolution errors at their XAML location",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-18T19:07:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42010",
+      "number": 42010,
+      "title": "[Android][BlazorWebView] Preserve predictive back behavior during WebView activation",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-18T18:58:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42041",
+      "number": 42041,
+      "title": "[UITests] Use wheel input for Catalyst CarouselView scroll tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:55:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42032",
+      "number": 42032,
+      "title": "[MAUI Autopilot] Retry github-script API calls on transient GitHub errors",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:55:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42031",
+      "number": 42031,
+      "title": "[net11] Recover Catalyst snapshots obstructed by screenshot Tips",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:53:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42030",
+      "number": 42030,
+      "title": "[iOS/Catalyst] Fix MenuFlyout fallback destructive-style device test reading wrapped ContentConfiguration",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:53:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42029",
+      "number": 42029,
+      "title": "[UITests] Use wheel input for Catalyst carousel snap coverage",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:49:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42028",
+      "number": 42028,
+      "title": "[Testing] Update iOS 26 Issue33037 before-scroll baseline to the expanded large title",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:47:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42027",
+      "number": 42027,
+      "title": "Fix cross-platform CollectionView device-test regressions on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:47:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42026",
+      "number": 42026,
+      "title": "Fix adaptive Shell overflow selection and device-test setup on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:46:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42025",
+      "number": 42025,
+      "title": "Fix Android and Windows primary-action button menu regressions",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:46:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42024",
+      "number": 42024,
+      "title": "[iOS/Mac Catalyst] Fix ImageButton corner radius test notification assumption",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:46:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42023",
+      "number": 42023,
+      "title": "Fix Windows and Android device test failures on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:45:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42022",
+      "number": 42022,
+      "title": "Correct Apple RefreshView tint and inset device tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:45:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42021",
+      "number": 42021,
+      "title": "Use typed storage for RefreshView.IndicatorTemplate and ToolbarItem.Group",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:44:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42016",
+      "number": 42016,
+      "title": "[net11] Diagnose Windows BlazorWebView initialization timeouts",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:43:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41978",
+      "number": 41978,
+      "title": "[net11][Android] Guard Shell scrim updates after drawer disposal",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T18:43:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14284",
+      "number": 14284,
+      "title": "[Mono.Android] Enumerate JavaDictionary through entrySet",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-18T18:23:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14288",
+      "number": 14288,
+      "title": "[Mono.Android] Reuse converted keys in dictionary indexer reads",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-18T18:23:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14178",
+      "number": 14178,
+      "title": "[Java.Interop] Store JniEnvironmentInfo in a thread static",
+      "repo": "dotnet/android",
+      "author": "lltwist",
+      "mergedAt": "2026-12-18T18:21:58Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14283",
+      "number": 14283,
+      "title": "[Xamarin.Android.Build.Tasks] Parse only leading signing password prefixes",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-18T18:20:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14225",
+      "number": 14225,
+      "title": "[Xamarin.Android.Build.Tasks] Consume Gradle dependencies",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T18:15:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14205",
+      "number": 14205,
+      "title": "[generator] Preserve Android platform support on imported methods",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T17:54:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27929",
+      "number": 27929,
+      "title": "[UIKit] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-18T17:09:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27931",
+      "number": 27931,
+      "title": "[Metal] Complete XML documentation for enums",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-18T17:09:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27934",
+      "number": 27934,
+      "title": "[docs] Document AVFoundation enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-18T17:08:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1621",
+      "number": 1621,
+      "title": "[actions] Run only binderate in Copilot setup steps",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T17:06:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14229",
+      "number": 14229,
+      "title": "[release/10.0.1xx] [Mono.Android] Fix JNI local reference disposal with ownership flags",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-18T16:52:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14287",
+      "number": 14287,
+      "title": "[tests] Benchmark one call per invocation",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-18T16:49:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2172",
+      "number": 2172,
+      "title": "Add documentation claim-review rules and a changed-claims check",
+      "repo": "dotnet/android-api-docs",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T16:33:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1620",
+      "number": 1620,
+      "title": "Remove redundant OpenDocumentTree override metadata",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T16:19:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1619",
+      "number": 1619,
+      "title": "Use JniPeerMembers for GoogleSignIn DescribeContents",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T16:12:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14270",
+      "number": 14270,
+      "title": "[ci] Key Gradle cache by test slicing inputs",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T15:21:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14291",
+      "number": 14291,
+      "title": "[docs] Handle review-body feedback",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T15:20:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14268",
+      "number": 14268,
+      "title": "[ci] Improve CI failure analysis reliability",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-18T14:55:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14281",
+      "number": 14281,
+      "title": "[fix-finder] [Java.Interop.Tools.Generator] Correct method-map nullability",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-18T14:52:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14286",
+      "number": 14286,
+      "title": "[Mono.Android] Copy AndroidMessageHandler response headers without managed peers",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-18T14:52:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14289",
       "number": 14289,
       "title": "[Mono.Android] Release the cached JNI buffer after HTTP uploads",
@@ -159711,7 +160151,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-18T14:39:37.397Z",
+  "lastUpdated": "2026-12-18T20:18:07.440Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
