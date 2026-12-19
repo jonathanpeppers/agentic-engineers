@@ -1,6 +1,76 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42053",
+      "number": 42053,
+      "title": "Fix iPhone adaptive Shell device-test failures on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T00:28:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42052",
+      "number": 42052,
+      "title": "[MAUI Autopilot] Pin expert-review workers to gpt-6.2-sol in the hosted agent",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T21:49:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42050",
+      "number": 42050,
+      "title": "[net11] Dismiss Catalyst screenshot Tips from a separate session before each HostApp session",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T20:53:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41995",
+      "number": 41995,
+      "title": "Prevent collection synchronization callbacks from retaining their context",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-18T20:52:10Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42049",
+      "number": 42049,
+      "title": "Use the CollectionView handler in Android and iOS device tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T20:51:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42048",
+      "number": 42048,
+      "title": "[net11] Revert #42031: Catalyst Tips mismatch check leaves window full screen",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T20:50:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42047",
+      "number": 42047,
+      "title": "Fix iOS Shell nil-controller abort and adaptive overflow device tests on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-18T20:49:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14292",
       "number": 14292,
       "title": "[generator] Qualify interface extension receivers",
@@ -160151,7 +160221,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-18T20:18:07.440Z",
+  "lastUpdated": "2026-12-19T03:41:56.613Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
