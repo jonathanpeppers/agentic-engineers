@@ -1,6 +1,436 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42074",
+      "number": 42074,
+      "title": "Readiness gate: use the copilot-pat-pool push token and clear stale verdict labels",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T12:09:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42072",
+      "number": 42072,
+      "title": "[Windows] Work around the WinAppSDK ItemsView bring-into-view hang; revert unproven #42068 fixes",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T12:00:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42073",
+      "number": 42073,
+      "title": "[MAUI Autopilot] Bring fork PRs maintainers can't push to up to date via a follow-up PR",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T11:58:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42071",
+      "number": 42071,
+      "title": "[net11] Remove the validation-only Tips banner injection merged with #42067",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T11:42:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42043",
+      "number": 42043,
+      "title": "[Skia] Apply concatenated affine transforms without throwing",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T11:41:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41828",
+      "number": 41828,
+      "title": "[iOS] Fix blank shared-element photo during page transitions",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T11:37:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41853",
+      "number": 41853,
+      "title": "[WIP] Fix initial ContentPage scaling on Android, iOS, and Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "Shalini-Ashokan",
+      "mergedAt": "2026-12-19T11:36:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41854",
+      "number": 41854,
+      "title": "[Windows] Fix HybridWebView throwing exceptions in Windows even with simplest configuration (causing crashes)",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-19T11:33:04Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41858",
+      "number": 41858,
+      "title": "FlexLayout: Fix desired size for centered children when the cross-axis is unconstrained",
+      "repo": "dotnet/maui",
+      "author": "SyedAbdulAzeemSF4852",
+      "mergedAt": "2026-12-19T11:32:15Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41893",
+      "number": 41893,
+      "title": "[WIP] [iOS] Allow CollectionView to opt in to automatic content insets",
+      "repo": "dotnet/maui",
+      "author": "SuthiYuvaraj",
+      "mergedAt": "2026-12-19T11:31:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41904",
+      "number": 41904,
+      "title": "[Android] Fix TextToSpeech completes before all chunks finish speaking",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-19T11:30:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41909",
+      "number": 41909,
+      "title": "[Android, iOS] Fix ContentPage SafeAreaEdges default behavior",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-19T11:30:08Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41924",
+      "number": 41924,
+      "title": "[iOS] DeviceDisplay: retain orientation when the device lies flat",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T11:29:48Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41927",
+      "number": 41927,
+      "title": "[iOS] RefreshView: paint the container background instead of the spinner",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T11:28:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41952",
+      "number": 41952,
+      "title": "[Windows] [Shell] Fix Apply ForegroundColor to custom flyout icons",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-19T11:22:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41965",
+      "number": 41965,
+      "title": "[Windows] Fix Event order between entry and collection different in Windows",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-19T11:22:27Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42070",
+      "number": 42070,
+      "title": "[MAUI Autopilot] Readiness gate: bring PRs up to date with the target branch before testing",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T11:19:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41991",
+      "number": 41991,
+      "title": "Fix Android: Prevent horizontal CollectionView scrollbars from repeatedly waking during layout",
+      "repo": "dotnet/maui",
+      "author": "SuthiYuvaraj",
+      "mergedAt": "2026-12-19T11:19:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41993",
+      "number": 41993,
+      "title": "Fix TextToSpeech accepts float.NaN for rate, pitch, and volume",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-19T11:18:37Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42001",
+      "number": 42001,
+      "title": "Stop Hot Reload update requests from retaining subscribers",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-19T11:09:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42002",
+      "number": 42002,
+      "title": "Don't root instance callbacks of BindingBase.EnableCollectionSynchronization",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-19T11:04:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42005",
+      "number": 42005,
+      "title": "[iOS][Button] Fix inconsistent font icon sizes when minimum dimensions are set",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-19T11:04:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42011",
+      "number": 42011,
+      "title": "[EventTrigger] Prevent static-event subscription leaks",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-19T11:03:46Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42015",
+      "number": 42015,
+      "title": "[iOS] MediaPicker: keep the original photo when the resize pass cannot read or write it",
+      "repo": "dotnet/maui",
+      "author": "tomcurran",
+      "mergedAt": "2026-12-19T11:03:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42067",
+      "number": 42067,
+      "title": "[net11] Remove Catalyst Notification Center banners before snapshots without Appium",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T11:02:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42068",
+      "number": 42068,
+      "title": "Fix CollectionView device-test hangs on Windows and in the legacy iOS handler",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T11:02:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42020",
+      "number": 42020,
+      "title": "[Essentials] Add more HapticFeedbackType values and fix IsSupported on iOS/Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T10:55:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42034",
+      "number": 42034,
+      "title": "[Android] Inherit activity screen protection in native dialogs",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:54:56Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42035",
+      "number": 42035,
+      "title": "[Graphics] Reject disjoint collinear line segments",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:54:36Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42037",
+      "number": 42037,
+      "title": "[Graphics] Preserve subpath state after editing path segments",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:53:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42039",
+      "number": 42039,
+      "title": "[Graphics] Reject malformed functional color syntax",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:52:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42040",
+      "number": 42040,
+      "title": "[Skia] Keep resized images alive after export context disposal",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:45:25Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42042",
+      "number": 42042,
+      "title": "[Skia] Report invalid image streams without null dereferences",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:45:06Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42044",
+      "number": 42044,
+      "title": "[Graphics] Escape attributed text XML attribute values",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:44:52Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42045",
+      "number": 42045,
+      "title": "[Skia] Honor canvas antialiasing for filled shapes",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:44:35Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42046",
+      "number": 42046,
+      "title": "[Controls] Avoid duplicate SearchBar theme color notifications",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-19T10:44:20Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42055",
+      "number": 42055,
+      "title": "Fail hung device tests fast with main-thread diagnostics",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:42:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42056",
+      "number": 42056,
+      "title": "[net11] Revert #42050: Catalyst Tips cleanup session kills the HostApp WDA session",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:41:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42060",
+      "number": 42060,
+      "title": "Let Shell appearance observers be removed while appearance changes are dispatched",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:41:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42062",
+      "number": 42062,
+      "title": "[Windows] Wait for decoded Slider thumb image in ThumbImageSourceUpdatesCorrectly",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:39:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42058",
+      "number": 42058,
+      "title": "[Windows] Fix Controls device-test crashes from literal XAML attached properties",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:39:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42063",
+      "number": 42063,
+      "title": "[Windows] Make ImageCell ReentrantDispose device test start its load re-entrantly",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T10:39:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android-api-docs/pull/2173",
+      "number": 2173,
+      "title": "Auto Publish – main to live - 2026-12-19 05:00 UTC",
+      "repo": "dotnet/android-api-docs",
+      "author": "learn-build-service-prod",
+      "mergedAt": "2026-12-19T05:20:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42053",
       "number": 42053,
       "title": "Fix iPhone adaptive Shell device-test failures on main",
@@ -160221,7 +160651,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-19T03:41:56.613Z",
+  "lastUpdated": "2026-12-19T13:48:49.723Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
