@@ -1,0 +1,173 @@
+{
+  "repository": "dotnet/aspnetcore",
+  "base": "main",
+  "start": "2026-11-01T00:00:00Z",
+  "endExclusive": "2026-12-07T18:10:28Z",
+  "collectedAt": "2026-12-07T18:15:30.343Z",
+  "searchWindows": [
+    {
+      "start": "2026-11-01T00:00:00Z",
+      "endExclusive": "2026-11-08T00:00:00Z",
+      "merged": 69
+    },
+    {
+      "start": "2026-11-08T00:00:00Z",
+      "endExclusive": "2026-11-15T00:00:00Z",
+      "merged": 76
+    },
+    {
+      "start": "2026-11-15T00:00:00Z",
+      "endExclusive": "2026-11-22T00:00:00Z",
+      "merged": 66
+    },
+    {
+      "start": "2026-11-22T00:00:00Z",
+      "endExclusive": "2026-11-29T00:00:00Z",
+      "merged": 51
+    },
+    {
+      "start": "2026-11-29T00:00:00Z",
+      "endExclusive": "2026-12-06T00:00:00Z",
+      "merged": 20
+    },
+    {
+      "start": "2026-12-06T00:00:00Z",
+      "endExclusive": "2026-12-07T18:10:28Z",
+      "merged": 1
+    }
+  ],
+  "merged": 283,
+  "unverifiedActionsReviews": 0,
+  "sources": [
+    {
+      "source": "ccr",
+      "submissions": 329,
+      "reviewsWithoutInline": 235,
+      "findings": 143,
+      "sizes": [
+        {
+          "label": "0–50",
+          "rounds": [
+            45,
+            73,
+            6,
+            1,
+            1
+          ]
+        },
+        {
+          "label": "51–200",
+          "rounds": [
+            0,
+            63,
+            4,
+            2,
+            3
+          ]
+        },
+        {
+          "label": "201–500",
+          "rounds": [
+            1,
+            33,
+            2,
+            0,
+            1
+          ]
+        },
+        {
+          "label": "501+",
+          "rounds": [
+            19,
+            15,
+            5,
+            1,
+            8
+          ]
+        },
+        {
+          "label": "Unknown",
+          "rounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "outcomes": {
+        "changed": 45,
+        "replied": 11,
+        "reacted": 0,
+        "unanswered": 13,
+        "unknown": 74
+      }
+    },
+    {
+      "source": "hosted",
+      "submissions": 35,
+      "reviewsWithoutInline": 0,
+      "findings": 43,
+      "sizes": [
+        {
+          "label": "0–50",
+          "rounds": [
+            118,
+            8,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "51–200",
+          "rounds": [
+            59,
+            11,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "201–500",
+          "rounds": [
+            34,
+            2,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "501+",
+          "rounds": [
+            41,
+            6,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "label": "Unknown",
+          "rounds": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "outcomes": {
+        "changed": 9,
+        "replied": 10,
+        "reacted": 0,
+        "unanswered": 7,
+        "unknown": 17
+      }
+    }
+  ]
+}
