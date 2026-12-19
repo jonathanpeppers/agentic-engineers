@@ -1,6 +1,166 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14263",
+      "number": 14263,
+      "title": "[androidtest] Honor MSTest and test UID filters",
+      "repo": "dotnet/android",
+      "author": "tadatrolai",
+      "mergedAt": "2026-12-19T17:49:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14293",
+      "number": 14293,
+      "title": "[Mono.Android] Bind API-38.0 Beta 2",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-19T17:47:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42080",
+      "number": 42080,
+      "title": "[Windows] CollectionView2 test: react to the header scroll, not a layout shift, before the newer item ScrollTo",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T16:28:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1035",
+      "number": 1035,
+      "title": "Linux GTK4: render CarouselView item templates",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T16:07:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1033",
+      "number": 1033,
+      "title": "Linux GTK4: render gradient fills and strokes on shapes",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T15:39:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1031",
+      "number": 1031,
+      "title": "Linux GTK4: load bundled WebView files from the app package",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T15:14:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14302",
+      "number": 14302,
+      "title": "[fix-finder] [Mono.Android] Document RGBToHSV component ranges",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-19T15:12:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14301",
+      "number": 14301,
+      "title": "[fix-finder] [generator] Enable nullable checking in RegisterAttr",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-19T15:11:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/13774",
+      "number": 13774,
+      "title": "[build] Make local no-op SDK builds incremental",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-19T15:09:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14299",
+      "number": 14299,
+      "title": "[fix-finder] [docs] Document activity-alias warning XA4228",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-19T15:08:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41865",
+      "number": 41865,
+      "title": "[Windows][CollectionView]Fix for CV1 horizontal grid sizing and anchoring",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-19T15:02:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42078",
+      "number": 42078,
+      "title": "[Windows] CollectionView2: defer a bring-into-view requested while ViewChanged is raised",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T15:01:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1024",
+      "number": 1024,
+      "title": "DevFlow: correlate Blazor CDP replies by request id",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T14:29:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1023",
+      "number": 1023,
+      "title": "Fix GTK4 BlazorWebView external link navigation",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-19T14:27:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42077",
+      "number": 42077,
+      "title": "Fix TestUtils.UnitTests build broken by the device-test hang watchdog",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T14:21:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42075",
+      "number": 42075,
+      "title": "[Windows] CollectionView2: realign horizontal item scrolls and keep pending native selection across grouped rebuilds",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T13:53:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42074",
       "number": 42074,
       "title": "Readiness gate: use the copilot-pat-pool push token and clear stale verdict labels",
@@ -160651,7 +160811,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-19T13:48:49.723Z",
+  "lastUpdated": "2026-12-19T19:30:04.679Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
