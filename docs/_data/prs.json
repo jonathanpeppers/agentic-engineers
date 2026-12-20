@@ -1,6 +1,206 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42100",
+      "number": 42100,
+      "title": "[UITests] Clear Catalyst Tips banners before snapshots and refresh dark-theme baseline",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T02:49:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42099",
+      "number": 42099,
+      "title": "[iOS] Legacy CollectionView: fix hang measuring content size with a stale zero-width constraint",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T02:17:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14303",
+      "number": 14303,
+      "title": "[tests] Fix Kotlin Flow binding signature assertion",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-20T01:53:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42087",
+      "number": 42087,
+      "title": "[CI] Forward-port Catalyst Notification Center and Tips fixes from net11",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T00:42:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41645",
+      "number": 41645,
+      "title": "[NET 12] [Enhancement] Add StepSize Support to Slider",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-20T00:11:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41954",
+      "number": 41954,
+      "title": "[iOS] Don't scroll CollectionView to the first item when an item is remeasured",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-20T00:10:18Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42085",
+      "number": 42085,
+      "title": "[iOS] Redraw PlatformGraphicsView when its Frame changes",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-20T00:09:40Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42093",
+      "number": 42093,
+      "title": "Fix adaptive Shell More navigation and visibility on iOS and Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T23:23:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42088",
+      "number": 42088,
+      "title": "[UITests] Exclude RefreshView pull-to-refresh scroll test on Mac Catalyst again",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T22:06:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42097",
+      "number": 42097,
+      "title": "[MAUI Autopilot] Accept disclosed (moderate) Behavioral Change Disclosure findings",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T22:04:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42095",
+      "number": 42095,
+      "title": "[MAUI Autopilot] Show tests rounds whether each failure also fails on the base branch",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T21:36:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42094",
+      "number": 42094,
+      "title": "[MAUI Autopilot] Remove the unused maui-expert-autopilot-opus workflow",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T21:34:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42090",
+      "number": 42090,
+      "title": "[MAUI Autopilot] Route behavior changes to maintainer decisions instead of new switches",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T21:33:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42089",
+      "number": 42089,
+      "title": "[MAUI Autopilot] Cap every fix round, triage tests after the cap, stop runaway loops, and don't treat unassessed reviews as clean",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T21:22:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42091",
+      "number": 42091,
+      "title": "[MAUI Autopilot] Keep scoped re-reviews after a partly incomplete expert review",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T21:18:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42086",
+      "number": 42086,
+      "title": "[MAUI Autopilot] Add /review autopilot fix-tests mode for readiness-failed PRs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T20:53:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42054",
+      "number": 42054,
+      "title": "[Android, iOS, Mac Catalyst] BlazorWebView: Disconnect when its window is destroyed",
+      "repo": "dotnet/maui",
+      "author": "Kebechet",
+      "mergedAt": "2026-12-19T20:14:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41862",
+      "number": 41862,
+      "title": "[Windows][CV1]CollectionView GroupFooterTemplate cannot be clicked",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-19T20:13:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42083",
+      "number": 42083,
+      "title": "[Windows] CarouselView: fix intermittent override and settle failures in device tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T20:02:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42084",
+      "number": 42084,
+      "title": "[UITests] Restore wheel scrolling for Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-19T19:53:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14263",
       "number": 14263,
       "title": "[androidtest] Honor MSTest and test UID filters",
@@ -160811,7 +161011,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-19T19:30:04.679Z",
+  "lastUpdated": "2026-12-20T03:27:22.145Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
