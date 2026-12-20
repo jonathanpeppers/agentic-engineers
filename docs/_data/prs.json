@@ -1,6 +1,196 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/41944",
+      "number": 41944,
+      "title": "[Graphics] Detect the image format in IImageLoadingService.FromBytes",
+      "repo": "dotnet/maui",
+      "author": "plalwani5",
+      "mergedAt": "2026-12-20T18:52:40Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42116",
+      "number": 42116,
+      "title": "[Mac Catalyst] Apply TextColor to DatePicker and TimePicker",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-20T18:51:47Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42129",
+      "number": 42129,
+      "title": "[MAUI Autopilot] One /review autopilot handles readiness-failed PRs via a replacement PR",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T17:57:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42128",
+      "number": 42128,
+      "title": "[Windows][CV1] Fix CollectionView not updating when ItemsLayout orientation or type changes at runtime",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T17:30:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42119",
+      "number": 42119,
+      "title": "[net11] Backport #41501: Fix measurement of hidden container content",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-20T17:16:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42127",
+      "number": 42127,
+      "title": "[Testing] Wait for the laid-out header before measuring CollectionView Scrolled deltas behind it",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T17:16:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41969",
+      "number": 41969,
+      "title": "Fix wrapping FlexLayout measured too tall when items have an explicit size and a margin",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-20T16:58:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42125",
+      "number": 42125,
+      "title": "[iOS] CollectionView: let a reentrant scroll during layout supersede a queued ScrollToGroup correction",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T16:48:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42123",
+      "number": 42123,
+      "title": "[Testing] Let UIKit self-sizing settle in DirectNativeScrollSupersedesPendingGroupHeaderCorrection",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T16:48:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42124",
+      "number": 42124,
+      "title": "[allocations-audit] Defer gesture allocation for formatted text spans",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-20T16:15:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42126",
+      "number": 42126,
+      "title": "[allocations-audit] Remove BindingExpressionPart finalizer and reuse its weak proxy",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-20T16:14:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41998",
+      "number": 41998,
+      "title": "Upgrade sample content to CommunityToolkit.Maui 18.0.0",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-20T16:13:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41885",
+      "number": 41885,
+      "title": "[allocations-audit] Avoid boxing AttachedCollection enumerators",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-20T16:12:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42121",
+      "number": 42121,
+      "title": "[Testing] Update iOS 18.5 DrawString baselines after #41810",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T16:02:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42019",
+      "number": 42019,
+      "title": "[Windows] Fix MenuItemCommand Memory Leak When Toolbar Items Are Rebuilt",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-20T15:56:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42122",
+      "number": 42122,
+      "title": "[net11][Testing] Always close the second window in Issue30536 so a failure doesn't cascade into Windows snapshot tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T15:52:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41923",
+      "number": 41923,
+      "title": "FlexLayout: Preserve intrinsic extent when the main axis is unbounded",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-20T15:52:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42120",
+      "number": 42120,
+      "title": "[Testing] Make the ScrollToGroupLoadsSibling device test recycle-safe",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T14:59:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14308",
+      "number": 14308,
+      "title": "[fix-finder] [Mono.Android] Document View.Post Action overload",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-20T14:34:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14304",
       "number": 14304,
       "title": "[fix-finder] [docs] Document layout include ID error XA1012",
@@ -161201,7 +161391,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-20T14:02:08.674Z",
+  "lastUpdated": "2026-12-20T19:46:18.762Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
