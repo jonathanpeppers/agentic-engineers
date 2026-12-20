@@ -1,6 +1,196 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14304",
+      "number": 14304,
+      "title": "[fix-finder] [docs] Document layout include ID error XA1012",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-20T13:56:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14306",
+      "number": 14306,
+      "title": "[fix-finder] [AndroidSdk] Filter PATH JDKs without null suppression",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-20T13:55:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42115",
+      "number": 42115,
+      "title": "[net11] [Windows] CarouselView: fix intermittent override and settle failures in device tests (backport #42083)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T13:41:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42114",
+      "number": 42114,
+      "title": "[net11] Revert #42012: iOS Shell flyout item taps stop navigating",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T13:41:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42117",
+      "number": 42117,
+      "title": "[MAUI Autopilot] Keep a failed test run instead of rebasing; say when an update cleared failures",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T12:40:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42113",
+      "number": 42113,
+      "title": "Accept UIKit returning the More root to its section in the Mac Catalyst adaptive Shell test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T12:31:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42112",
+      "number": 42112,
+      "title": "[iOS/Mac] CollectionView2: ScrollTo no longer disposes an NSIndexPath the app holds",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T12:26:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42111",
+      "number": 42111,
+      "title": "[iOS/Mac] Legacy CollectionView: never pass a nil invalidation context to the flow layout",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T11:43:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42110",
+      "number": 42110,
+      "title": "[Windows] Keep Shell numeric badges visible after runtime updates",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T11:43:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41810",
+      "number": 41810,
+      "title": "[iOS, Windows] Fix DrawString vertical alignment",
+      "repo": "dotnet/maui",
+      "author": "Dreamescaper",
+      "mergedAt": "2026-12-20T10:11:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41873",
+      "number": 41873,
+      "title": "Remove obsolete Apple binding workarounds and test guards",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-20T10:10:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42012",
+      "number": 42012,
+      "title": "[iOS] Fix top and bottom label alignment in ScrollView when SafeArea is set to SoftInput",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-20T10:09:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42109",
+      "number": 42109,
+      "title": "[iOS] CollectionView ItemTapped: Button trait for default cells, keep app multiple selection on opt-out",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T09:55:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42108",
+      "number": 42108,
+      "title": "[Windows] Drain badge notifications before asserting TabbedPage template state",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T08:56:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42105",
+      "number": 42105,
+      "title": "[iOS] Legacy grouped CollectionView: keep section counts consistent when a reload races a group insert",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T07:57:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42107",
+      "number": 42107,
+      "title": "Wait for the dpkg lock during Android emulator setup (main port of #41935)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T06:53:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42106",
+      "number": 42106,
+      "title": "[Testing] Correct two impossible ItemTapped device-test expectations",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T04:50:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42096",
+      "number": 42096,
+      "title": "[Windows] Keep adaptive TabbedPage foreground resources independent",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T04:50:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42104",
+      "number": 42104,
+      "title": "[Android] Fix CarouselView crash when removing the last item shows the EmptyView",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T04:18:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42100",
       "number": 42100,
       "title": "[UITests] Clear Catalyst Tips banners before snapshots and refresh dark-theme baseline",
@@ -161011,7 +161201,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-20T03:27:22.145Z",
+  "lastUpdated": "2026-12-20T14:02:08.674Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
