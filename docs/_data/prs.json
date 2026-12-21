@@ -1,6 +1,106 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42139",
+      "number": 42139,
+      "title": "Drop unused GitHub MCP toolsets from Autopilot and readiness triage",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T00:33:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42140",
+      "number": 42140,
+      "title": "[iOS] CollectionView: keep a ScrollToGroup header aligned through late layout invalidations on Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T23:10:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41948",
+      "number": 41948,
+      "title": "Support binding to attached properties",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-20T22:31:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42138",
+      "number": 42138,
+      "title": "Expert review: leave /review run-tests result comments out of prior feedback",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T22:30:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42137",
+      "number": 42137,
+      "title": "Add a daily AI-credit and token usage report for agentic workflows",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T22:30:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42135",
+      "number": 42135,
+      "title": "[MAUI Autopilot] Tick 'Let AI finish this PR' by default in the PR template (main)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T21:51:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41860",
+      "number": 41860,
+      "title": "[Windows] Fix MenuFlyoutItem commands not executing in ContentView",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-20T21:25:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42136",
+      "number": 42136,
+      "title": "[MAUI Autopilot] Tick 'Let AI finish this PR' by default in the PR template (net11)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-20T21:25:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41914",
+      "number": 41914,
+      "title": "[Windows][CV1] Fix CollectionView binding with KeyValuePair list",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-20T21:25:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41990",
+      "number": 41990,
+      "title": "[Enhancement] Implement PointerWheelChanged to PointerGestureRecognizer",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-20T21:24:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/41944",
       "number": 41944,
       "title": "[Graphics] Detect the image format in IImageLoadingService.FromBytes",
@@ -161391,7 +161491,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-20T19:46:18.762Z",
+  "lastUpdated": "2026-12-21T03:46:45.501Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
