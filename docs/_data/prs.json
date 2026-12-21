@@ -1,6 +1,246 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42168",
+      "number": 42168,
+      "title": "[Testing] Dismiss the Bugzilla40092 instruction alert on every platform",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T16:18:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42163",
+      "number": 42163,
+      "title": "Fix Mac Catalyst startup dialog UI tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T15:49:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42149",
+      "number": 42149,
+      "title": "[iOS] Fix Label does not move edge‑to‑edge in landscape",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-21T15:07:37Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42152",
+      "number": 42152,
+      "title": "Fix dead brush subscriptions accumulating in Toolbar.BarBackground",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-21T15:03:50Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42171",
+      "number": 42171,
+      "title": "[Windows] Fix GraphicsView memory leak when removed during loading",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-21T15:01:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42164",
+      "number": 42164,
+      "title": "[Android] Defer CollectionView moves made during layout",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T13:07:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42165",
+      "number": 42165,
+      "title": "[Testing] Wait for the Label in Issue29411 before reading its text",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T10:51:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42151",
+      "number": 42151,
+      "title": "[Windows] [Stepper] Remove the invisible tab stop before the minus button",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-21T10:25:40Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42162",
+      "number": 42162,
+      "title": "[MAUI Autopilot] Reviewer: keep material behavior changes blocking, merge duplicates, skip contrived setups",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T10:24:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42161",
+      "number": 42161,
+      "title": "[MAUI Autopilot] Guard diff growth, compile before pushing, fix own build breaks, use UI test helpers",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T10:24:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41966",
+      "number": 41966,
+      "title": "Fix alerts not displaying in constructors or OnAppearing when MainPage is set directly",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-21T10:12:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42159",
+      "number": 42159,
+      "title": "[Android] BlazorWebView: Don't call into a disposed WebViewClient from ShouldInterceptRequest",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T10:07:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42157",
+      "number": 42157,
+      "title": "[gh-aw] Require a structured verdict in Daily Repo Status threat detection",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T10:07:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42155",
+      "number": 42155,
+      "title": "[MAUI Autopilot] Run the watchdog's merge path on pull_request",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T09:35:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42131",
+      "number": 42131,
+      "title": "Read the binding-exception switch once per binding part, not on every update",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T09:29:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42144",
+      "number": 42144,
+      "title": "[autopilot] [Windows] Keep template property ownership when WinUI recycles managed wrappers",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T09:26:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42154",
+      "number": 42154,
+      "title": "[MAUI Autopilot] Close the superseded PR when its replacement merges",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T09:26:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41959",
+      "number": 41959,
+      "title": "[WIP]Fix handler cleanup when replacing content and control templates",
+      "repo": "dotnet/maui",
+      "author": "Shalini-Ashokan",
+      "mergedAt": "2026-12-21T09:16:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42018",
+      "number": 42018,
+      "title": "[iOs]Fix ActivityIndicator disappearing after CollectionView cell reuse",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-21T09:15:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42133",
+      "number": 42133,
+      "title": "Keep compiled-binding listeners in the 64-byte size class",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T09:12:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42132",
+      "number": 42132,
+      "title": "Cache the dispatch delegate so string-path binding updates don't allocate",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T09:12:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42130",
+      "number": 42130,
+      "title": "Remember failed binding path lookups per source type",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T09:11:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41953",
+      "number": 41953,
+      "title": "[Net12] [Enhancement] Add content support to CheckBox",
+      "repo": "dotnet/maui",
+      "author": "Vignesh-SF3580",
+      "mergedAt": "2026-12-21T09:08:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42145",
+      "number": 42145,
+      "title": "[MAUI Autopilot] Keep replacement/superseded labels through phase changes",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T04:41:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42139",
       "number": 42139,
       "title": "Drop unused GitHub MCP toolsets from Autopilot and readiness triage",
@@ -161491,7 +161731,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-21T03:46:45.501Z",
+  "lastUpdated": "2026-12-21T17:31:43.449Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
