@@ -1,6 +1,206 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42204",
+      "number": 42204,
+      "title": "[Android] Reduce allocations when drawing built-in shapes",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:53:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42201",
+      "number": 42201,
+      "title": "[Perf] Avoid boxing the Frame Rect on arrange for built-in Controls handlers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:50:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42202",
+      "number": 42202,
+      "title": "Skip unobserved CollectionView scroll event allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:49:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42203",
+      "number": 42203,
+      "title": "Avoid Android CheckBox checked-change event allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:48:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42199",
+      "number": 42199,
+      "title": "Avoid boxing Grid and FlexLayout child enumerators",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:47:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42205",
+      "number": 42205,
+      "title": "[WIP] Fix Uniform Path sizing with HeightRequest",
+      "repo": "dotnet/maui",
+      "author": "Shalini-Ashokan",
+      "mergedAt": "2026-12-22T13:45:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42228",
+      "number": 42228,
+      "title": "[Android] Avoid copying editable text when clamping selection",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:44:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42226",
+      "number": 42226,
+      "title": "Skip Uri parsing for plain image file names in string-to-ImageSource conversion",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:43:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42198",
+      "number": 42198,
+      "title": "Reuse BoxView fill paint",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:43:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42237",
+      "number": 42237,
+      "title": "[candidate/11 sr3] Fix build errors introduced by merging net11 into candidate/11.0.1xx-sr3",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-22T13:42:21Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42229",
+      "number": 42229,
+      "title": "[Android] Avoid IndicatorView shape and accessibility allocation churn",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:41:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42218",
+      "number": 42218,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 1095: Build ID 3168860",
+      "repo": "dotnet/maui",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-22T13:39:46Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42225",
+      "number": 42225,
+      "title": "[Android] Reduce formatted Label span allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:39:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42224",
+      "number": 42224,
+      "title": "[Android] Avoid managed drawable array in Button content layout",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:38:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42223",
+      "number": 42223,
+      "title": "Avoid brush attachment resource refresh allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:37:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42222",
+      "number": 42222,
+      "title": "Reuse SwipeView parent-scroll close request",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:37:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42221",
+      "number": 42221,
+      "title": "Coalesce image source changes during binding context propagation",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T13:36:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42216",
+      "number": 42216,
+      "title": "[net11] Backport #41269: keep MauiScrollView RTL device-test layout alive across GC",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T11:19:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42178",
+      "number": 42178,
+      "title": "[autopilot] Warn about missing StaticResource keys in XAML source generation",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T09:52:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41863",
+      "number": 41863,
+      "title": "[Windows][CV1] Fix EmptyView Overlapping Header and Footer When ItemsSource Is Null in CollectionView",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-22T09:41:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42189",
       "number": 42189,
       "title": "[Testing] Update iOS 18.5 AppTheme SearchBar baselines",
@@ -161951,7 +162151,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-22T05:21:31.753Z",
+  "lastUpdated": "2026-12-22T15:31:45.645Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
