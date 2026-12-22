@@ -1,6 +1,266 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42227",
+      "number": 42227,
+      "title": "[Android] Reuse uniform EditText color state lists on recolor",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T20:03:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42207",
+      "number": 42207,
+      "title": "[Android] Don't write a CheckBox's own checked-change echo back",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T20:02:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42230",
+      "number": 42230,
+      "title": "[iOS] Fix NavigationViewHandler: RemovePage not applied to native stack",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-22T20:02:03Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42235",
+      "number": 42235,
+      "title": "[Android] Fix Clipboard.HasText triggers a paste notification without pasting",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-22T19:59:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42242",
+      "number": 42242,
+      "title": "[autopilot] [Testing] Refactoring Feature Matrix UITest Cases for SafeArea",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T19:58:29Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42255",
+      "number": 42255,
+      "title": "[MAUI Autopilot] Resolve merge conflicts on every author's PRs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T18:49:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42254",
+      "number": 42254,
+      "title": "[MAUI Autopilot] Resolve merge conflicts on draft PRs automatically",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T18:36:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42214",
+      "number": 42214,
+      "title": "[Slim data bindings] Make BindableProperty<T> public",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:35:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42213",
+      "number": 42213,
+      "title": "[Slim data bindings] Create slim bindings for bindings with a converter",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:35:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42212",
+      "number": 42212,
+      "title": "[Slim data bindings] Declare the value types of the Controls bindable properties",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:32:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42211",
+      "number": 42211,
+      "title": "[Slim data bindings] Create slim bindings from compiled XAML bindings",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:28:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42210",
+      "number": 42210,
+      "title": "[Slim data bindings] Create slim bindings from C# SetBinding calls",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:28:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42200",
+      "number": 42200,
+      "title": "Reuse Android CheckBox foreground tints",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:26:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42209",
+      "number": 42209,
+      "title": "[Slim data bindings] Add slim compiled bindings for typed bindable properties",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-22T18:24:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42196",
+      "number": 42196,
+      "title": "Fix Grid measurement to preserve proportional star sizing",
+      "repo": "dotnet/maui",
+      "author": "SuthiYuvaraj",
+      "mergedAt": "2026-12-22T18:14:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42206",
+      "number": 42206,
+      "title": "[iOS] Fix Maui Hybrid build fails when adding json file to ./Resources/Raw",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-22T18:13:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42220",
+      "number": 42220,
+      "title": "[iOS/MacCatalyst] [Label] Fix LineHeight misaligns text",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-22T18:10:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42236",
+      "number": 42236,
+      "title": "[XSG] Silence MAUIG2065 when the compilation has no App.xaml",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-22T18:08:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42239",
+      "number": 42239,
+      "title": "[WIP][Windows]Fix crash when closing a window with a custom title bar and an open modal",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-22T18:03:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42240",
+      "number": 42240,
+      "title": "[WIP][Windows][CollectionView] Fix for ContentView inside CollectionView reports invalid bounds (-1) during gesture events",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-22T18:00:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42245",
+      "number": 42245,
+      "title": "[Windows] Fix Label LineHeight not updating after FontSize changes",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-22T17:59:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42247",
+      "number": 42247,
+      "title": "[Windows] Restore parent pan gestures over CollectionView rows",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-22T17:58:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14324",
+      "number": 14324,
+      "title": "[fix-finder] [generator] Enable nullable analysis for StringSymbol",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T16:14:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14325",
+      "number": 14325,
+      "title": "Bump external/android-api-docs from `5db803f` to `64425ec`",
+      "repo": "dotnet/android",
+      "author": "dependabot",
+      "mergedAt": "2026-12-22T16:13:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14323",
+      "number": 14323,
+      "title": "[fix-finder] [AndroidSdk] Filter preferred JDKs without null suppression",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T16:13:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14322",
+      "number": 14322,
+      "title": "[fix-finder] [docs] Document layout binding warning XA4222",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T16:12:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42204",
       "number": 42204,
       "title": "[Android] Reduce allocations when drawing built-in shapes",
@@ -162151,7 +162411,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-22T15:31:45.645Z",
+  "lastUpdated": "2026-12-22T21:14:37.114Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
