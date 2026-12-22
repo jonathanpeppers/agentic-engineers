@@ -1,6 +1,226 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42189",
+      "number": 42189,
+      "title": "[Testing] Update iOS 18.5 AppTheme SearchBar baselines",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T23:22:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42179",
+      "number": 42179,
+      "title": "[autopilot] [iOS] CollectionView: count only cells in the viewport as visible items for Scrolled",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T23:07:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42172",
+      "number": 42172,
+      "title": "[iOS] Preserve ActivityIndicator visibility overrides after CollectionView cell reuse",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-21T22:52:14Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42187",
+      "number": 42187,
+      "title": "[Windows] Preserve SearchBar delete-button binding during reentrant suppression",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T20:58:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42186",
+      "number": 42186,
+      "title": "[Autopilot] Resolve merge conflicts on open PRs automatically (/review resolve-conflicts)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T20:22:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42185",
+      "number": 42185,
+      "title": "[iOS] CollectionView: forward-port #41954 and let ScrollToEnd ignore an earlier animation's end",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T20:15:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40617",
+      "number": 40617,
+      "title": "[NET12] [Enhancement]Add ClearButtonVisibility property to SearchBar to control cancel button visibility",
+      "repo": "dotnet/maui",
+      "author": "devanathan-vaithiyanathan",
+      "mergedAt": "2026-12-21T19:17:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42184",
+      "number": 42184,
+      "title": "[Testing] Wait for an element exposed on Windows in Bugzilla40092",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T19:10:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42167",
+      "number": 42167,
+      "title": "[iOS] Fix When SafeArea is set to SoftInput, Labels do not move edge-to-edge",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-21T19:09:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14276",
+      "number": 14276,
+      "title": "[Xamarin.Android.Build.Tasks] Discover Java project references",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-21T19:07:09Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14318",
+      "number": 14318,
+      "title": "[release/11.0.1xx] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/android",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-21T19:05:55Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14285",
+      "number": 14285,
+      "title": "[Mono.Android] Cache array element classes in JNIEnv array helpers",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T19:05:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14314",
+      "number": 14314,
+      "title": "[fix-finder] [Mono.Android] Document RGB color constructor",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-21T19:04:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42183",
+      "number": 42183,
+      "title": "[MAUI Autopilot] Open replacement and follow-up PRs as github-actions[bot]",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T19:04:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14307",
+      "number": 14307,
+      "title": "[fix-finder] [Xamarin.Android.Build.Tasks] Migrate MergeRemapXml to -mt",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-21T19:03:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14313",
+      "number": 14313,
+      "title": "[fix-finder] [generator] Enable nullable analysis for EnumSymbol",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-21T19:03:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14312",
+      "number": 14312,
+      "title": "[fix-finder] [AndroidSdk] Filter JDK locator results without null suppression",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-21T19:02:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14311",
+      "number": 14311,
+      "title": "[fix-finder] [docs] Document binding transform XML error XA4230",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-21T19:02:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14315",
+      "number": 14315,
+      "title": "Bump external/android-api-docs from `67eb959` to `5db803f`",
+      "repo": "dotnet/android",
+      "author": "dependabot",
+      "mergedAt": "2026-12-21T19:02:15Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14320",
+      "number": 14320,
+      "title": "[docs] Root-cause guidance and device ownership for agents",
+      "repo": "dotnet/android",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-21T19:01:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42166",
+      "number": 42166,
+      "title": "[Android] Guard Material 3 Shell flyout theme updates after disposal",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-21T17:38:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42169",
+      "number": 42169,
+      "title": "[Android][Slider]Fix for Android Slider value changing on mouse-wheel scrolling",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-21T17:37:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42168",
       "number": 42168,
       "title": "[Testing] Dismiss the Bugzilla40092 instruction alert on every platform",
@@ -161731,7 +161951,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-21T17:31:43.449Z",
+  "lastUpdated": "2026-12-22T05:21:31.753Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
