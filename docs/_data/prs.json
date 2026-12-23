@@ -1,6 +1,176 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42316",
+      "number": 42316,
+      "title": "[autopilot] [Core] Include margins outside maximum content dimensions",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T19:37:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42280",
+      "number": 42280,
+      "title": "[Graphics] Sample gradients using the nearest surrounding stops",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:37:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42282",
+      "number": 42282,
+      "title": "[Graphics] Separate standalone arc figures without throwing",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:37:06Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42285",
+      "number": 42285,
+      "title": "[Graphics] Preserve attributed text results when reusing XML readers",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:36:49Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42287",
+      "number": 42287,
+      "title": "[Graphics] Preserve gradient geometry when copying paints",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:36:31Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42291",
+      "number": 42291,
+      "title": "[Graphics] Reject unrelated objects in path equality comparisons",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:35:54Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42293",
+      "number": 42293,
+      "title": "[Graphics] Parse serialized numeric text attributes with invariant culture",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:32:51Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42295",
+      "number": 42295,
+      "title": "[Graphics] Preserve carriage returns in attributed text XML",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T19:32:43Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42313",
+      "number": 42313,
+      "title": "[candidate/11 sr3] [Android] Fix keyboard inset test failure  ",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-23T19:32:32Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42317",
+      "number": 42317,
+      "title": "[autopilot] Use regional culture for two-way binding text",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T19:32:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42319",
+      "number": 42319,
+      "title": "[iOS] Fix stale RequestedTheme on the iPhone Duo inner screen",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-23T19:32:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14333",
+      "number": 14333,
+      "title": "[ci] Hash scoped Gradle cache inputs into one key segment",
+      "repo": "dotnet/android",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-23T18:35:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1629",
+      "number": 1629,
+      "title": "[automated] Merge branch 'main' => 'release/net12.0'",
+      "repo": "dotnet/android-libraries",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T17:20:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1628",
+      "number": 1628,
+      "title": "Fix Layout.Builder.Build() returning null in protolayout",
+      "repo": "dotnet/android-libraries",
+      "author": "lltwist",
+      "mergedAt": "2026-12-23T15:46:48Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1053",
+      "number": 1053,
+      "title": "Harden DevFlow GTK tap-gesture and macOS missing-root layout integration tests",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T15:40:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14328",
+      "number": 14328,
+      "title": "[fix-finder] [Mono.Android] Document generic SparseArray constructors",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T15:38:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14326",
+      "number": 14326,
+      "title": "[fix-finder] [docs] Document layout ID parsing error XA1013",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T15:38:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui-labs/pull/1055",
       "number": 1055,
       "title": "Bump MAUI Labs and Essentials.AI preview versions",
@@ -162771,7 +162941,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-23T15:29:08.446Z",
+  "lastUpdated": "2026-12-23T21:02:02.911Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
