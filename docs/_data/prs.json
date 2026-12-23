@@ -1,6 +1,236 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui-labs/pull/1055",
+      "number": 1055,
+      "title": "Bump MAUI Labs and Essentials.AI preview versions",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T15:18:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1040",
+      "number": 1040,
+      "title": "Linux GTK4: honor CollectionView grid Span and orientation",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T15:14:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1037",
+      "number": 1037,
+      "title": "Linux GTK4: show Shell FlyoutContent and follow FlyoutBehavior",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T15:11:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1041",
+      "number": 1041,
+      "title": "AppKit: collapsible Shell sidebar with a toggle-sidebar button",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T14:56:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1039",
+      "number": 1039,
+      "title": "Linux GTK4: lay out horizontal CollectionView items side by side",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T14:39:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1036",
+      "number": 1036,
+      "title": "Linux GTK4: measure and arrange SwipeView content",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T14:37:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1048",
+      "number": 1048,
+      "title": "Linux.Gtk4: find BlazorWebView's static files with AppContext.BaseDirectory so Native AOT apps start",
+      "repo": "dotnet/maui-labs",
+      "author": "yasmoradi",
+      "mergedAt": "2026-12-23T14:35:58Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42303",
+      "number": 42303,
+      "title": "Reduce property mapper snapshot allocations at startup",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T14:16:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42302",
+      "number": 42302,
+      "title": "[perf] Build RoundRectangleGeometry's legacy child graph lazily (−74 kB at startup)",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T14:11:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42301",
+      "number": 42301,
+      "title": "Reduce Android IndicatorView allocations during scrolling",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T14:10:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42300",
+      "number": 42300,
+      "title": "[perf] Avoid boxed enumerators in the RadioButtonGroup logical-tree walk",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T14:09:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1052",
+      "number": 1052,
+      "title": "Restore DevFlow JavaScript CI installs and dependency audit",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T14:02:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/991",
+      "number": 991,
+      "title": "[WPF] WinUI parity: control sizes, Label/SearchBar, CollectionView Span, Shell tabs, dialogs, Share, TitleBar (#961 rows 9, 10, 12, 14, 15, 17, 18)",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T12:23:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1046",
+      "number": 1046,
+      "title": "Complete GTK dialog results after dismissal",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-23T12:22:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42299",
+      "number": 42299,
+      "title": "[MAUI Autopilot] Watchdog: sweep superseded PRs on every run",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-23T10:49:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42241",
+      "number": 42241,
+      "title": "[autopilot] Add opt-in MirrorContentForRtl to GraphicsView",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T10:32:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42250",
+      "number": 42250,
+      "title": "[autopilot] [Android] Do not draw a recycled bitmap after MauiCustomTarget is cle…",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T10:31:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42251",
+      "number": 42251,
+      "title": "[autopilot] [Windows] Fix System.Runtime.InteropServices.COMException when setting Shadow to true on a WebView",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T10:30:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42263",
+      "number": 42263,
+      "title": "Apply FlexLayout.Position when it is set before the FlexLayout has a parent",
+      "repo": "dotnet/maui",
+      "author": "TheCodeTraveler",
+      "mergedAt": "2026-12-23T10:29:20Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42274",
+      "number": 42274,
+      "title": "[WIP][Android] [Entry] Fix for TapGestureRecognizer blocking focus and text input",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-23T10:28:43Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1049",
+      "number": 1049,
+      "title": "Bump the devflow-js group in /src/DevFlow/js with 2 updates",
+      "repo": "dotnet/maui-labs",
+      "author": "dependabot",
+      "mergedAt": "2026-12-23T10:18:48Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1050",
+      "number": 1050,
+      "title": "Bump es-toolkit from 1.52.0 to 1.54.0 in /src/Comet",
+      "repo": "dotnet/maui-labs",
+      "author": "dependabot",
+      "mergedAt": "2026-12-23T10:18:33Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1051",
+      "number": 1051,
+      "title": "Bump hono from 4.13.16 to 4.13.27 in /src/Comet",
+      "repo": "dotnet/maui-labs",
+      "author": "dependabot",
+      "mergedAt": "2026-12-23T10:17:01Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android-libraries/pull/1623",
       "number": 1623,
       "title": "20261218 alignment bumps",
@@ -162541,7 +162771,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-23T04:37:52.907Z",
+  "lastUpdated": "2026-12-23T15:29:08.446Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
