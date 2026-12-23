@@ -1,6 +1,136 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android-libraries/pull/1623",
+      "number": 1623,
+      "title": "20261218 alignment bumps",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-23T04:27:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1622",
+      "number": 1622,
+      "title": "Use servicing Play Services packages for Gass and Analytics.Impl",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-23T04:27:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42266",
+      "number": 42266,
+      "title": "Fix main: Windows CS8970 in ItemFactory and a stale slim-binding test assertion",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-23T03:47:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42244",
+      "number": 42244,
+      "title": "[autopilot] [Android, iOS] Fix SelectedItem doesn't change or is null when GestureRecognizers is applied on CollectionView Item",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-23T01:49:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42248",
+      "number": 42248,
+      "title": "[Android] Material 3: keep CheckBox and RadioButton tints in sync with AppTheme changes",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-23T01:48:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42146",
+      "number": 42146,
+      "title": "Fix AppThemeBinding as StaticResource fails  ",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-22T23:48:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42260",
+      "number": 42260,
+      "title": "[Testing] Fix race in RequestSyncQueuedBehindStaleFailureReconcilesReplacementPlatform",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T23:47:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42257",
+      "number": 42257,
+      "title": "[Testing] Add the iOS 18.5 baselines #42220 missed for LineHeight tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T23:46:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42258",
+      "number": 42258,
+      "title": "[Testing] Add the iOS 18.5 baseline #42196 missed for VerifyBindableLayoutWithGridItemTemplate",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-22T23:46:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42243",
+      "number": 42243,
+      "title": "[autopilot] [iOS] [Modal] Notify page delegates when a sheet is swipe-dismissed",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T23:45:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42249",
+      "number": 42249,
+      "title": "[XSG] Compile attached bindings after object paths",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-22T23:45:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42252",
+      "number": 42252,
+      "title": "[autopilot] [Layout] Measure a Grid child that became visible after the measure pass",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-22T23:42:31Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42253",
+      "number": 42253,
+      "title": "[Android] Don't start a null intent from IntermediateActivity",
+      "repo": "dotnet/maui",
+      "author": "PhilCoultard",
+      "mergedAt": "2026-12-22T23:40:59Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42227",
       "number": 42227,
       "title": "[Android] Reuse uniform EditText color state lists on recolor",
@@ -162411,7 +162541,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-22T21:14:37.114Z",
+  "lastUpdated": "2026-12-23T04:37:52.907Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
