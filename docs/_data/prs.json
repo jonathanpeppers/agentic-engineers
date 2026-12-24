@@ -1,6 +1,26 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42373",
+      "number": 42373,
+      "title": "[Testing] Forward-port Bugzilla38978 Mac Catalyst stabilisation to main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-24T12:08:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1089",
+      "number": 1089,
+      "title": "Linux GTK4 and AppKit: land the 22 approved round-5 backend PRs",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-24T10:40:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android-libraries/pull/1632",
       "number": 1632,
       "title": "Record only public namespaces in published-namespaces.txt",
@@ -163151,7 +163171,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-24T04:43:32.962Z",
+  "lastUpdated": "2026-12-24T15:22:38.681Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
