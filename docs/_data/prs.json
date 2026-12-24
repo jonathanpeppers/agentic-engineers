@@ -1,6 +1,156 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42398",
+      "number": 42398,
+      "title": "[MAUI Autopilot] Wait out Copilot token rejections (HTTP 401) instead of stopping",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-24T16:52:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42360",
+      "number": 42360,
+      "title": "[Android] Don't enable scrollbars on every CollectionView item view",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:55:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42356",
+      "number": 42356,
+      "title": "[Android] Avoid redundant JNI calls on view attach and in MeasureSpec.GetMode",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:53:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42355",
+      "number": 42355,
+      "title": "Add iOS and Mac Catalyst BenchmarkDotNet microbenchmarks for control rebinds",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:51:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42354",
+      "number": 42354,
+      "title": "Avoid allocating while cloning visual state groups for each styled element",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:49:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42353",
+      "number": 42353,
+      "title": "[Android] Create a button's first solid-colour ripple background in one Java call",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:48:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42352",
+      "number": 42352,
+      "title": "[Android] Don't rebuild toolbar action views when a menu item's placement is unchanged",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:48:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42351",
+      "number": 42351,
+      "title": "[Android] Create the DatePicker dialog when it is first opened",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:46:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42348",
+      "number": 42348,
+      "title": "[iOS] Apply view transforms through UIView instead of surfacing a CALayer wrapper on every arrange",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:45:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42346",
+      "number": 42346,
+      "title": "[iOS] Read UITextField/UITextView text directly in UpdateText instead of creating text range wrappers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:45:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42345",
+      "number": 42345,
+      "title": "[iOS] Don't override the MauiView.Hidden getter (fixes Mac Catalyst rebind regression from #40894)",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:44:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42344",
+      "number": 42344,
+      "title": "[Android] Reuse the SearchBar selection callback delegate",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:44:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42340",
+      "number": 42340,
+      "title": "Skip the weak event manager for single-image sources and cache Android drawable ids",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:42:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42308",
+      "number": 42308,
+      "title": "Reuse cached brush Paint for view backgrounds and border strokes",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:40:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42366",
+      "number": 42366,
+      "title": "Avoid Delegate.Method on startup and event paths (NativeAOT ldftn table)",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-24T15:34:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42373",
       "number": 42373,
       "title": "[Testing] Forward-port Bugzilla38978 Mac Catalyst stabilisation to main",
@@ -163171,7 +163321,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-24T15:22:38.681Z",
+  "lastUpdated": "2026-12-24T21:00:23.606Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
