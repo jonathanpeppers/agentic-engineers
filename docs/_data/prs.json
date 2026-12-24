@@ -1,6 +1,216 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android-libraries/pull/1632",
+      "number": 1632,
+      "title": "Record only public namespaces in published-namespaces.txt",
+      "repo": "dotnet/android-libraries",
+      "author": "jonathanpeppers",
+      "mergedAt": "2026-12-24T04:01:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42347",
+      "number": 42347,
+      "title": "[MAUI Autopilot] Retry conflict resolution when the base moves; label only conflicting PRs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-24T01:08:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42341",
+      "number": 42341,
+      "title": "Capture WindowServer evidence when a Mac Catalyst device test run hangs",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-24T00:47:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42304",
+      "number": 42304,
+      "title": "[Android] Avoid native object read-backs while rebinding",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T22:04:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42306",
+      "number": 42306,
+      "title": "Reduce reflection allocations in handler resolution",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T22:03:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42289",
+      "number": 42289,
+      "title": "[Graphics] Preserve style offsets when splitting CRLF paragraphs",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-23T21:57:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42339",
+      "number": 42339,
+      "title": "[perf] Avoid copying DeviceDisplay subscriptions when views detach",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:56:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42305",
+      "number": 42305,
+      "title": "[perf] Share implicit-style registrations by type (−42 kB at startup, −0.4 kB per CollectionView rebind)",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:53:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42307",
+      "number": 42307,
+      "title": "Reuse Grid layout buffers across child visibility changes",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:52:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42309",
+      "number": 42309,
+      "title": "Reduce image source allocations per CollectionView rebind",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:51:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42310",
+      "number": 42310,
+      "title": "Controls: Reuse brush change subscriptions across rebinds",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:51:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42311",
+      "number": 42311,
+      "title": "Reuse shape paths across measure and draw",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:50:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42327",
+      "number": 42327,
+      "title": "[Android] Reduce FontImageSource, Button and ImageButton image rebind allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:47:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42322",
+      "number": 42322,
+      "title": "[Android] Remove GraphicsView and shape draw allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:46:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42324",
+      "number": 42324,
+      "title": "Reduce Android container rebind allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:45:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42325",
+      "number": 42325,
+      "title": "[Android] Reduce rebind allocations in Button and simple controls",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:43:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42323",
+      "number": 42323,
+      "title": "[Android] Remove managed allocations from FormattedString Label rebinds",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:42:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42321",
+      "number": 42321,
+      "title": "Add Android BenchmarkDotNet microbenchmarks for control rebinds",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:41:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42312",
+      "number": 42312,
+      "title": "[Android] Avoid text read-backs and TextWatcher marshaling in Entry/Editor/SearchBar",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-23T21:40:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42330",
+      "number": 42330,
+      "title": "[SourceGen] Report located XAML errors instead of generic exceptions",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-23T21:27:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42331",
+      "number": 42331,
+      "title": "Explain why Shapes and Switch don't use a mapper remap",
+      "repo": "dotnet/maui",
+      "author": "rmarinho",
+      "mergedAt": "2026-12-23T21:27:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42316",
       "number": 42316,
       "title": "[autopilot] [Core] Include margins outside maximum content dimensions",
@@ -162941,7 +163151,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-23T21:02:02.911Z",
+  "lastUpdated": "2026-12-24T04:43:32.962Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
