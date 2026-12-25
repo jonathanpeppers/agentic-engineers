@@ -1,6 +1,226 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42377",
+      "number": 42377,
+      "title": "[Testing] Android UI test harness ignores the selected device (DeviceUdid)",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-25T20:28:29Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42326",
+      "number": 42326,
+      "title": "Fix TwoWay binding writes the previous source's queued value into a new BindingContext/binding replaced during the update",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-25T20:21:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42367",
+      "number": 42367,
+      "title": "Fix nested FlexLayout measurement to ensure correct content updates",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-25T20:18:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42391",
+      "number": 42391,
+      "title": "[net10.0] Use the Helix job monitor for Helix tests and update Arcade",
+      "repo": "dotnet/maui",
+      "author": "mmitche",
+      "mergedAt": "2026-12-25T20:16:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42394",
+      "number": 42394,
+      "title": "[release/10.0.1xx-sr14] Use the Helix job monitor for Helix test submissions and update Arcade",
+      "repo": "dotnet/maui",
+      "author": "mmitche",
+      "mergedAt": "2026-12-25T20:16:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42453",
+      "number": 42453,
+      "title": "[MAUI Autopilot] Open a base-branch fix PR for screenshot tests the base already fails",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T20:15:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42418",
+      "number": 42418,
+      "title": "[Android] Keep the latest Shell flyout background image",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:14:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42425",
+      "number": 42425,
+      "title": "[net11][Windows] Capture WebView2 content inside the MAUI wrapper",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-25T20:11:41Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42415",
+      "number": 42415,
+      "title": "[Graphics] Draw zero-radius SVG arcs as straight lines",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:08:05Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42413",
+      "number": 42413,
+      "title": "[Graphics] Parse signed and scientific notation in SVG path coordinates",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:07:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42411",
+      "number": 42411,
+      "title": "[Skia] Apply path transforms to elliptical arcs",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:06:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42409",
+      "number": 42409,
+      "title": "[Graphics] Apply stroke dash offsets to Skia drawing",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:05:13Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42407",
+      "number": 42407,
+      "title": "[Graphics] Preserve style boundaries when overlapping text runs are combined",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:03:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42405",
+      "number": 42405,
+      "title": "[Graphics] Read pictures from the current stream position",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:03:01Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42402",
+      "number": 42402,
+      "title": "[Graphics] Preserve unordered list membership when setting a marker",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T20:02:11Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42395",
+      "number": 42395,
+      "title": "Write back coerced TwoWay binding values when the target is unchanged",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-25T20:01:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42390",
+      "number": 42390,
+      "title": "Cache reflection lookups in runtime XAML inflation",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-25T19:59:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42386",
+      "number": 42386,
+      "title": "Fix write-back for terminal casts in typed bindings",
+      "repo": "dotnet/maui",
+      "author": "StephaneDelcroix",
+      "mergedAt": "2026-12-25T19:58:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42385",
+      "number": 42385,
+      "title": "[Windows] [CollectionView] Prevent parent scrolling during item updates",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-25T19:57:32Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42400",
+      "number": 42400,
+      "title": "[Graphics] Render visible pattern backgrounds behind the motif",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T19:52:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42452",
+      "number": 42452,
+      "title": "[Testing] Update iOS and Mac Catalyst baselines #42220 and #42196 missed",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T19:48:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42451",
+      "number": 42451,
+      "title": "[MAUI Autopilot] Test PRs merged into the current target branch, not GitHub's stale test-merge",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T19:02:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42435",
       "number": 42435,
       "title": "Fix the Windows CS0122 build break for WebUtils in BlazorWebView",
@@ -163471,7 +163691,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-25T15:27:07.641Z",
+  "lastUpdated": "2026-12-25T21:05:23.030Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
