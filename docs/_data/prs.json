@@ -1,6 +1,156 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42435",
+      "number": 42435,
+      "title": "Fix the Windows CS0122 build break for WebUtils in BlazorWebView",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T14:40:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42363",
+      "number": 42363,
+      "title": "[WIP] Fix Slider and Stepper overwrite the bound value when Maximum is applied after Value and the view model raises PropertyChanged",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-25T14:17:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42431",
+      "number": 42431,
+      "title": "[autopilot] Picker: keep the selection when the BindingContext changes",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-25T14:15:30Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1086",
+      "number": 1086,
+      "title": "AppKit Window.TitleBar: accepted design record",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T13:28:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42432",
+      "number": 42432,
+      "title": "[autopilot] Fix the CS0122 and CS0121 build break on main",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-25T13:06:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1082",
+      "number": 1082,
+      "title": "[MacOS] .NET MAUI Maps: map elements, clicks and pin callouts",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:50:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1081",
+      "number": 1081,
+      "title": "[MacOS] .NET MAUI Maps: Map and Pin handlers on MKMapView",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:50:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1088",
+      "number": 1088,
+      "title": "[Linux.Gtk4] Register GTK Essentials with UseMauiAppLinuxGtk4",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:46:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1079",
+      "number": 1079,
+      "title": "[Linux.Gtk4] Make WebKit web content follow the MAUI app theme on GTK 4.20+",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:45:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1084",
+      "number": 1084,
+      "title": "[Linux.Gtk4] Show MenuFlyoutItem icons in ContextFlyout menus",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:43:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1087",
+      "number": 1087,
+      "title": "[MacOS] Register AppKit Essentials with UseMauiAppMacOS",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:42:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1085",
+      "number": 1085,
+      "title": "[Linux.Gtk4] Keep CollectionView scroll position and selection on collection changes",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:42:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1074",
+      "number": 1074,
+      "title": "[Linux.Gtk4] Ship BlazorWebView static assets with the app output",
+      "repo": "dotnet/maui-labs",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-25T12:42:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42371",
+      "number": 42371,
+      "title": "[net11] Fix debugger stepping into generated XAML code",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-25T10:30:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42380",
+      "number": 42380,
+      "title": "Fix for binding source generation failures with constant indexer keys",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-25T10:29:50Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42398",
       "number": 42398,
       "title": "[MAUI Autopilot] Wait out Copilot token rejections (HTTP 401) instead of stopping",
@@ -163321,7 +163471,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-25T04:25:56.457Z",
+  "lastUpdated": "2026-12-25T15:27:07.641Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
