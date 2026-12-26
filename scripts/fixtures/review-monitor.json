@@ -1,0 +1,74 @@
+{
+  "reports": [
+    {
+      "repository": "dotnet/aspnetcore",
+      "base": "main",
+      "start": "2025-01-06",
+      "endExclusive": "2025-01-20",
+      "merged": 6,
+      "unmerged": 0,
+      "unverifiedActionsReviews": 1,
+      "links": { "pulls": [[1], [2], [3], [4], [5], [6]], "unverifiedReviews": [[1, 10]] },
+      "sources": [
+        {
+          "source": "ccr",
+          "submissions": 6,
+          "reviewsWithoutInline": 1,
+          "findings": 5,
+          "sizes": [
+            { "label": "0–50", "rounds": [1, 1, 0, 0, 0] },
+            { "label": "51–200", "rounds": [0, 1, 1, 0, 0] },
+            { "label": "201–500", "rounds": [0, 0, 1, 0, 0] },
+            { "label": "501+", "rounds": [1, 0, 0, 0, 0] },
+            { "label": "Unknown", "rounds": [0, 0, 0, 0, 0] }
+          ],
+          "outcomes": { "changed": 1, "replied": 1, "reacted": 1, "unanswered": 1, "unknown": 1 },
+          "links": {
+            "reviews": [[2, 11], [3, 12], [4, 13], [4, 14], [5, 15], [5, 16]],
+            "withoutInline": [[5, 16]],
+            "rounds": [
+              [[[1]], [[2]], [], [], []],
+              [[], [[3]], [[4]], [], []],
+              [[], [], [[5]], [], []],
+              [[[6]], [], [], [], []],
+              [[], [], [], [], []]
+            ],
+            "outcomes": {
+              "changed": [[2, 21]], "replied": [[3, 22]], "reacted": [[4, 23]],
+              "unanswered": [[4, 24]], "unknown": [[5, 25]]
+            }
+          }
+        },
+        {
+          "source": "hosted",
+          "submissions": 3,
+          "reviewsWithoutInline": 1,
+          "findings": 3,
+          "sizes": [
+            { "label": "0–50", "rounds": [2, 0, 0, 0, 0] },
+            { "label": "51–200", "rounds": [1, 1, 0, 0, 0] },
+            { "label": "201–500", "rounds": [0, 0, 1, 0, 0] },
+            { "label": "501+", "rounds": [1, 0, 0, 0, 0] },
+            { "label": "Unknown", "rounds": [0, 0, 0, 0, 0] }
+          ],
+          "outcomes": { "changed": 1, "replied": 0, "reacted": 0, "unanswered": 1, "unknown": 1 },
+          "links": {
+            "reviews": [[4, 17], [5, 18], [5, 19]],
+            "withoutInline": [[4, 17]],
+            "rounds": [
+              [[[1], [2]], [], [], [], []],
+              [[[3]], [[4]], [], [], []],
+              [[], [], [[5]], [], []],
+              [[[6]], [], [], [], []],
+              [[], [], [], [], []]
+            ],
+            "outcomes": {
+              "changed": [[5, 26]], "replied": [], "reacted": [],
+              "unanswered": [[5, 27]], "unknown": [[5, 28]]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
