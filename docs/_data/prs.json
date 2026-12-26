@@ -1,6 +1,96 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42297",
+      "number": 42297,
+      "title": "[Graphics] Clip attributed runs to paragraph ranges",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-25T23:50:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42335",
+      "number": 42335,
+      "title": "Per-corner CornerRadius on Button, ImageButton, RadioButton and ContentButton",
+      "repo": "dotnet/maui",
+      "author": "aritchie",
+      "mergedAt": "2026-12-25T23:49:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42379",
+      "number": 42379,
+      "title": "[candidate/11 sr3] [iOS/MacCatalyst] Fix Label LineHeight test failure",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-25T23:41:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42383",
+      "number": 42383,
+      "title": "[WIP] [Candidate/11.0.1xx-sr3] Fix WindowTitleForegroundUpdatesWhenUserAppThemeChanges test failure",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-25T23:41:24Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42369",
+      "number": 42369,
+      "title": "[WIP][FlexLayout] Fix for crash when re-adding a layout with a nested FlexLayout",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-25T23:40:04Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42461",
+      "number": 42461,
+      "title": "[net11][Testing] Update iOS 18.5 ChildFlexLayoutContentShouldAppear baseline after #42367",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T23:39:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42455",
+      "number": 42455,
+      "title": "[Android] Stop polling DeviceDisplay on tilt changes",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-25T23:38:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42457",
+      "number": 42457,
+      "title": "[autopilot] Fix the CS7036 build break on net11",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-25T22:06:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42454",
+      "number": 42454,
+      "title": "[MAUI Autopilot] Resume fork PRs once an unblock PR merges, and rerun their tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-25T21:04:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42377",
       "number": 42377,
       "title": "[Testing] Android UI test harness ignores the selected device (DeviceUdid)",
@@ -163691,7 +163781,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-25T21:05:23.030Z",
+  "lastUpdated": "2026-12-26T04:24:08.270Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
