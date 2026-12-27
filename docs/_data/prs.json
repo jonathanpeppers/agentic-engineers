@@ -1,6 +1,316 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42567",
+      "number": 42567,
+      "title": "Fix the maui-pr build and unit-test breaks on main",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-27T01:42:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42417",
+      "number": 42417,
+      "title": "[Graphics] Preserve subpaths and arc geometry when reversing paths",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-27T00:46:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42559",
+      "number": 42559,
+      "title": "[net11] Fix ambiguous DataTemplate in Windows Shell device test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-27T00:46:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42558",
+      "number": 42558,
+      "title": "[net11][Testing] Update SourceGen TwoWay read-only binding diagnostics test after #42326",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-27T00:45:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42387",
+      "number": 42387,
+      "title": "[net11.0] Use the Helix job monitor for device tests and update Arcade",
+      "repo": "dotnet/maui",
+      "author": "mmitche",
+      "mergedAt": "2026-12-27T00:45:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42436",
+      "number": 42436,
+      "title": "[iOS] Include Label padding in Span tap regions",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-27T00:44:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42480",
+      "number": 42480,
+      "title": "[Android] Respect custom 24-hour formats in both time picker dialogs",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-27T00:43:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/41989",
+      "number": 41989,
+      "title": "[Windows] Migrate UI tests to WinCore driver and re-enable WebView coverage",
+      "repo": "dotnet/maui",
+      "author": "Ahamed-Ali",
+      "mergedAt": "2026-12-27T00:41:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42540",
+      "number": 42540,
+      "title": "[Android] Fix AppShell/Window/Activity leak when a page is shared across windows",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-26T22:07:31Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42538",
+      "number": 42538,
+      "title": "Fix timeout helper cancellation and timer retention",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:06:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42537",
+      "number": 42537,
+      "title": "Fix AsyncStream cancellation and late disposal races",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:06:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42536",
+      "number": 42536,
+      "title": "[HybridWebView] Cache reflection metadata in legacy invoker",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:05:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42535",
+      "number": 42535,
+      "title": "[iOS] Keep location permission requests isolated",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:05:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42534",
+      "number": 42534,
+      "title": "Make fire-and-forget task failures observable",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:04:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42533",
+      "number": 42533,
+      "title": "[Android] Read display dimensions without a managed DisplayMetrics peer",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:04:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42532",
+      "number": 42532,
+      "title": "[Android] Skip allocating an identity canvas base matrix",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:03:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42527",
+      "number": 42527,
+      "title": "[Android] Reuse the toolbar diagnostics registration runnable",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:03:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42518",
+      "number": 42518,
+      "title": "[Android] Avoid Rect peer allocations on horizontal ScrollView draws",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T22:01:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42502",
+      "number": 42502,
+      "title": "Use default HybridWebView asset paths when HybridRoot or DefaultFile is null",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-26T22:00:42Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42490",
+      "number": 42490,
+      "title": "[Android] Support odd-length stroke dash patterns",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-26T21:59:56Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42483",
+      "number": 42483,
+      "title": "[Graphics] Honor the requested flatness when calculating path bounds",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-26T21:58:42Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42542",
+      "number": 42542,
+      "title": "[Android] Reuse SharedPreferences peers and avoid boxing reads",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:58:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42543",
+      "number": 42543,
+      "title": "Make SelectionList finalizable only when it subscribes to a collection",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:57:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42544",
+      "number": 42544,
+      "title": "[Windows] Skip rewriting preferences.dat for no-op Preferences calls",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:57:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42545",
+      "number": 42545,
+      "title": "[Apple] Avoid NSUserDefaults peer churn in Preferences",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:56:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42546",
+      "number": 42546,
+      "title": "[Android] Cache SecureStorage encrypted preferences",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:56:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42547",
+      "number": 42547,
+      "title": "[iOS] Cache CollectionView cell reuse ids and their NSStrings",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:31:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42548",
+      "number": 42548,
+      "title": "[iOS] ListView: remove dead logical-tree walk from GetCell and cache recycle reuse identifiers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:29:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42549",
+      "number": 42549,
+      "title": "[Android] Cache successful Essentials manifest declaration checks per permission type",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:27:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42550",
+      "number": 42550,
+      "title": "[Android] Avoid JNI Equals and list scans when tracking selectable CollectionView holders",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:27:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42551",
+      "number": 42551,
+      "title": "[Android] Reuse the ListView row separator when rebinding a recycled row",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-26T21:19:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42526",
       "number": 42526,
       "title": "[Android] Avoid Java peers when mapping label layout and control colors",
@@ -164071,7 +164381,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-26T19:54:58.233Z",
+  "lastUpdated": "2026-12-27T04:01:57.698Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
