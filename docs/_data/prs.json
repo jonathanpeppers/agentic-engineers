@@ -1,6 +1,316 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42337",
+      "number": 42337,
+      "title": "Stroke, StrokeThickness and CornerRadius on Entry, Editor and pickers",
+      "repo": "dotnet/maui",
+      "author": "aritchie",
+      "mergedAt": "2026-12-27T18:22:58Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42539",
+      "number": 42539,
+      "title": "[Windows] Cache unpackaged AppInfo metadata",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T18:19:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42571",
+      "number": 42571,
+      "title": "Avoid retaining a Cell through its ContextActions subscription",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-27T17:45:33Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42541",
+      "number": 42541,
+      "title": "Avoid per-sample Essentials sensor event allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:42:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42563",
+      "number": 42563,
+      "title": "[Android/iOS] ListView: avoid per-row ContextActions and platform-configuration allocations",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:37:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42578",
+      "number": 42578,
+      "title": "[Android] Read and rebuild safe-area insets without managed Insets or builder peers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:36:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42575",
+      "number": 42575,
+      "title": "[Android] Reuse the CollectionView adapter during handler connection",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:36:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42591",
+      "number": 42591,
+      "title": "[HybridWebView] Deliver raw messages on the view dispatcher",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-27T17:25:39Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42592",
+      "number": 42592,
+      "title": "[Controls] Keep AppThemeBinding targets collectible",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-27T17:25:30Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42577",
+      "number": 42577,
+      "title": "[Android] Create a CollectionView item holder's pool release listener when it is first pooled",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:12:14Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42576",
+      "number": 42576,
+      "title": "[Android] Share Material theme wrappers between views",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:11:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42574",
+      "number": 42574,
+      "title": "[Android] Read the real screen size of a context in Java",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:11:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42573",
+      "number": 42573,
+      "title": "[allocations-audit] Create PathF arc lists on first AddArc",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:10:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42572",
+      "number": 42572,
+      "title": "[allocations-audit] Iterate Element effects by index to avoid boxed enumerators",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:09:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42564",
+      "number": 42564,
+      "title": "[iOS] CarouselView: stop allocating on every scroll frame in visual-state updates",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:08:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42562",
+      "number": 42562,
+      "title": "[Android] Reuse CollectionView selection drawable state specs",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:07:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42561",
+      "number": 42561,
+      "title": "[iOS] Don't count every group per section when checking for an empty grouped CollectionView",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:06:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42560",
+      "number": 42560,
+      "title": "Avoid quadratic allocations when detaching ListView and TableView cells",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:04:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42557",
+      "number": 42557,
+      "title": "[iOS] Skip Items v1 CollectionView visible-item lookups while nothing observes Scrolled",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:04:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42556",
+      "number": 42556,
+      "title": "Avoid closure allocations per CollectionChanged on the synchronous dispatch path",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:01:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42555",
+      "number": 42555,
+      "title": "[iOS] Legacy Items: don't resubscribe or rescan realized cells on every cell bind",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:01:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42554",
+      "number": 42554,
+      "title": "[Android] Don't inflate the next row in grouped ListView GetView",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:01:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42553",
+      "number": 42553,
+      "title": "Reduce BindableLayoutController allocations and drop its finalizer",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T17:00:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42579",
+      "number": 42579,
+      "title": "[Android] Skip layout and child removal for views whose Java peer was collected",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:57:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42580",
+      "number": 42580,
+      "title": "[Android] Read the window frame without an android.graphics.Rect peer",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:57:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42581",
+      "number": 42581,
+      "title": "[Android] Report CheckBox, ScrollView and CollectionView focus without a per-view listener",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:57:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42582",
+      "number": 42582,
+      "title": "[Windows] Cache ItemContentControl content event delegates",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:57:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42583",
+      "number": 42583,
+      "title": "[Windows] Skip ListView ScrolledEventArgs allocation when Scrolled has no subscribers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:56:23Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42584",
+      "number": 42584,
+      "title": "[iOS] Don't marshal a new NSString or NSIndexPath per CollectionView group header/footer",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:56:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42585",
+      "number": 42585,
+      "title": "[iOS] Bound legacy horizontal grid layout queries to the viewport",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:55:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42586",
+      "number": 42586,
+      "title": "[iOS] Avoid closure allocations per CollectionChanged on the synchronous path",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T16:55:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42569",
       "number": 42569,
       "title": "[Android] Dispose the toolbar registration runnable after its last run",
@@ -164391,7 +164701,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-27T15:01:32.072Z",
+  "lastUpdated": "2026-12-27T20:20:14.787Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
