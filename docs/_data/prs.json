@@ -1,6 +1,336 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42635",
+      "number": 42635,
+      "title": "[Windows][ToolbarItem] Fix numeric badge clipping with FontImageSource icons",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-28T17:34:25Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42628",
+      "number": 42628,
+      "title": "[WIP][Android/Windows][Shadow/Border] Prevent null color crashes",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-28T17:32:17Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42632",
+      "number": 42632,
+      "title": "[Windows] Avoid iterator allocations in visible-item walks",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T17:27:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42633",
+      "number": 42633,
+      "title": "Avoid synchronous CollectionChanged closures in Windows template collections",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T17:27:18Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42634",
+      "number": 42634,
+      "title": "[Windows] Avoid iterator allocations during ListView cleanup",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T17:26:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42627",
+      "number": 42627,
+      "title": "[WIP][iOS] [Editor] Fix for duplicate completion when tapping Done",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-28T17:24:22Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42638",
+      "number": 42638,
+      "title": "[MAUI Autopilot] Don't stop on a missing screenshot baseline",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T14:24:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42639",
+      "number": 42639,
+      "title": "[Android] Don't raise CollectionView Scrolled when a deferred first layout completes",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T13:59:10Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42636",
+      "number": 42636,
+      "title": "[Windows] Fix Core.DeviceTests build break: qualify Windows.UI.Color with global::",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T12:54:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42631",
+      "number": 42631,
+      "title": "Require before/after visual comparison in PR descriptions",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T11:46:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/40993",
+      "number": 40993,
+      "title": "[WebView] Add Headers to UrlWebViewSource for custom request headers",
+      "repo": "dotnet/maui",
+      "author": "fmazzant",
+      "mergedAt": "2026-12-28T11:22:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42382",
+      "number": 42382,
+      "title": "[Android] Fix CollectionView KeepScrollOffset jumps to first item when Footer is dynamically updated",
+      "repo": "dotnet/maui",
+      "author": "Dhivya-SF4094",
+      "mergedAt": "2026-12-28T11:17:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42589",
+      "number": 42589,
+      "title": "[Controls] Avoid retaining a page through its menu bar collection",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:16:55Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42590",
+      "number": 42590,
+      "title": "[Controls] Restore TitleBar state updates after reattachment",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:16:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42594",
+      "number": 42594,
+      "title": "[DatePicker] Restore native text colors when TextColor is cleared",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:16:10Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42595",
+      "number": 42595,
+      "title": "[Controls] Keep a selected RadioButton with a null value checked",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:15:54Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42596",
+      "number": 42596,
+      "title": "[Controls] Ignore unrelated radio buttons when adding group members",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:13:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42625",
+      "number": 42625,
+      "title": "Preserve a bound Picker selection when the handler attaches before items load",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-28T11:11:57Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42588",
+      "number": 42588,
+      "title": "[Controls] Release menu items when only keyboard accelerators remain",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:10:13Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42587",
+      "number": 42587,
+      "title": "[Android] Render single-stop gradients as a uniform color",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T11:09:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42357",
+      "number": 42357,
+      "title": "[Android] Lay out only the visible part of a CollectionView in a ScrollView for the first frame",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:49:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42603",
+      "number": 42603,
+      "title": "Reserve only 4 MB of the interaction no-GC region budget for the LOH",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:48:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42604",
+      "number": 42604,
+      "title": "[Windows] Cache CollectionView2 drag/drop event delegates per container prepare/clear",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:48:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42605",
+      "number": 42605,
+      "title": "[Windows] Keep ListView cell right-tap subscriptions idempotent",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:34:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42612",
+      "number": 42612,
+      "title": "[allocations-audit] Defer platform configuration registries until first use",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:33:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42613",
+      "number": 42613,
+      "title": "[allocations-audit] Share style class properties across elements",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:33:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42606",
+      "number": 42606,
+      "title": "[Windows] Reuse IndicatorView brushes and update only changed indicators on position change",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:20:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42607",
+      "number": 42607,
+      "title": "[Windows] Skip CollectionView visible-item lookups while nothing observes Scrolled",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:20:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42608",
+      "number": 42608,
+      "title": "[Windows] Skip unchanged automation writes when CollectionView rebinds item containers",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-28T10:19:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28002",
+      "number": 28002,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261220063504177 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-28T09:31:02Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28003",
+      "number": 28003,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261220183508373 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-28T09:30:49Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27996",
+      "number": 27996,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16370563",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-28T09:29:40Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28004",
+      "number": 28004,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261221063609426 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-28T09:29:21Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42623",
       "number": 42623,
       "title": "MAUI Autopilot: don't leave a review dimension unfinished over truncated history",
@@ -164771,7 +165101,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-28T04:32:14.876Z",
+  "lastUpdated": "2026-12-28T18:28:51.031Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
