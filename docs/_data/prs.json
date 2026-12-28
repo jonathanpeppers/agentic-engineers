@@ -1,6 +1,76 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42623",
+      "number": 42623,
+      "title": "MAUI Autopilot: don't leave a review dimension unfinished over truncated history",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T04:11:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42621",
+      "number": 42621,
+      "title": "[UITests] Fix Android Issue4981 prompt snapshot flake caused by the blinking caret",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T02:02:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42611",
+      "number": 42611,
+      "title": "[autopilot] Run maui-pr in every test round",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T01:11:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42610",
+      "number": 42610,
+      "title": "[Testing] Fix racy Issue3390 UI test on Mac Catalyst",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T00:29:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42601",
+      "number": 42601,
+      "title": "[iOS] Fix MEM0002 build break in ContextActionsCell",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-27T22:05:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42598",
+      "number": 42598,
+      "title": "Defer garbage collections during scrolling, panning and animations on Android and iOS",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-27T20:33:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42600",
+      "number": 42600,
+      "title": "[iOS] Fix CS8604 build break in InputBorderExtensions",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-27T20:33:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42337",
       "number": 42337,
       "title": "Stroke, StrokeThickness and CornerRadius on Entry, Editor and pickers",
@@ -164701,7 +164771,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-27T20:20:14.787Z",
+  "lastUpdated": "2026-12-28T04:32:14.876Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
