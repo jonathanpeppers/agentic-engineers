@@ -1,6 +1,406 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/macios/pull/28031",
+      "number": 28031,
+      "title": "[HomeKit] Query only the requested service types. Fixes #27954",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T05:19:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28028",
+      "number": 28028,
+      "title": "[docs] Explain why we recommend E174.1 in the privacy manifest guide.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T05:19:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27987",
+      "number": 27987,
+      "title": "[Foundation] Add the correct print documents event ID. Fixes #27894",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T05:18:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27878",
+      "number": 27878,
+      "title": "[msbuild] Make GetPropertyListValue's output independent of the machine's region.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T05:18:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42670",
+      "number": 42670,
+      "title": "[Testing] Check toolbar menu item count directly on iOS 26 for Issue29499",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T01:40:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42669",
+      "number": 42669,
+      "title": "Compare readiness failures with the PR's base branch",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T23:26:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42655",
+      "number": 42655,
+      "title": "[iOS] Handle missing secondary toolbar item titles",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-28T23:25:32Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42642",
+      "number": 42642,
+      "title": "[Shell] Let a page's TabBarIsVisible win over the Shell, TabBar, Tab or ShellContent",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-28T23:22:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27153",
+      "number": 27153,
+      "title": "[UIKit] Avoid generic registrar entry points for gesture callbacks. Fixes #18597",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T23:11:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28017",
+      "number": 28017,
+      "title": "[CoreText] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:53:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42662",
+      "number": 42662,
+      "title": "[Testing] Check toolbar menu text color directly on iOS 26",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T22:39:06Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28026",
+      "number": 28026,
+      "title": "[Darwin] Report the correct KEvent argument in range exceptions. Fixes #28010",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:21:55Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42664",
+      "number": 42664,
+      "title": "[Testing] Wait for initial navigation in ShellModalTests sheet dismissal test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T22:16:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27567",
+      "number": 27567,
+      "title": "[dotnet] Add .NET 12 platform NuGet packages",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:14:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28022",
+      "number": 28022,
+      "title": "[AudioToolbox] Fix the simple channel layout name in XAMCORE_5_0. Fixes #27908",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:13:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1124",
+      "number": 1124,
+      "title": "[Linux.Gtk4] Let an app cancel closing its window",
+      "repo": "dotnet/maui-labs",
+      "author": "SPWizard01",
+      "mergedAt": "2026-12-28T22:09:58Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28014",
+      "number": 28014,
+      "title": "[Security] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:09:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42663",
+      "number": 42663,
+      "title": "[MAUI Autopilot] Keep waiting /review commands from being replaced by later comments",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T22:09:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28013",
+      "number": 28013,
+      "title": "[CoreFoundation, SpriteKit, Accelerate, ImageIO, ScriptingBridge, MediaAccessibility, IOSurface] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:09:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28012",
+      "number": 28012,
+      "title": "[Foundation] Complete XML documentation for enums with placeholder docs.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:09:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28011",
+      "number": 28011,
+      "title": "[docs] Complete enum documentation for PrintCore, Darwin, GLKit, and OpenGL.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:08:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27988",
+      "number": 27988,
+      "title": "[AudioToolbox] Fix CAF end marker values. Fixes #27897",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:07:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27037",
+      "number": 27037,
+      "title": "[msbuild] Reject invalid hardened-runtime signing. Fixes #26609",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:06:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28030",
+      "number": 28030,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16432093",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-28T22:06:14Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27985",
+      "number": 27985,
+      "title": "[AudioToolbox] Fix audio file marker indexing. Fixes #27907",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:06:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27977",
+      "number": 27977,
+      "title": "[skills] Make code-review treat pre-existing problems as non-blocking.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:05:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27976",
+      "number": 27976,
+      "title": "[runtime] Remove unused MonoDomain plumbing",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:05:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27128",
+      "number": 27128,
+      "title": "[registrar] Restore direct allocation for constructor trampolines. Fixes #26836",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:04:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27196",
+      "number": 27196,
+      "title": "[Foundation] Restore ordered collection difference bindings. Fixes #15577",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:03:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27972",
+      "number": 27972,
+      "title": "[skills] Document recent LangVersion review expectations",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:03:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27966",
+      "number": 27966,
+      "title": "[xharness] Capture kernel stacks on CI simulator GPU hangs",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:02:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27264",
+      "number": 27264,
+      "title": "[msbuild] Include dynamic framework dependencies from Xcode projects. Fixes #23298",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T22:02:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42641",
+      "number": 42641,
+      "title": "[Android] Skip the accessibility delegate lookup when a view connects without semantics",
+      "repo": "dotnet/maui",
+      "author": "lltwist",
+      "mergedAt": "2026-12-28T21:03:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42660",
+      "number": 42660,
+      "title": "[MAUI Autopilot] Readiness: keep passed results when a suite can't be queued",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T20:57:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27841",
+      "number": 27841,
+      "title": "[devops] Run on Golden Gate instead of Tahoe.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T20:25:18Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27858",
+      "number": 27858,
+      "title": "[release/11.0.1xx] [dotnet] Don't reuse stale ReadyToRun images after a cancelled build",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T20:09:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27958",
+      "number": 27958,
+      "title": "[xharness] Enable verbose logging once per simulator",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-28T19:52:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42647",
+      "number": 42647,
+      "title": "Autopilot: don't request the same review or tests twice",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T18:50:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42648",
+      "number": 42648,
+      "title": "[Templates] Show the selected flyout item without relying on color",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T18:48:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42646",
+      "number": 42646,
+      "title": "Wait for initial navigation in InputBorder navigation tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-28T18:36:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42635",
       "number": 42635,
       "title": "[Windows][ToolbarItem] Fix numeric badge clipping with FontImageSource icons",
@@ -165101,7 +165501,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-28T18:28:51.031Z",
+  "lastUpdated": "2026-12-29T05:45:28.269Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
