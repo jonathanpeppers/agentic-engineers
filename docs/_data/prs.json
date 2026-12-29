@@ -1,6 +1,386 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/macios/pull/28070",
+      "number": 28070,
+      "title": "[release/11.0.1xx] [xharness] Backport CI simulator GPU hang mitigations.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T15:57:32Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28073",
+      "number": 28073,
+      "title": "[xharness] Check for a GPU hang before reusing simulator setup.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T15:57:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28074",
+      "number": 28074,
+      "title": "[release/10.0.1xx] [xharness] Backport the CI simulator GPU hang mitigations.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T15:55:52Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28077",
+      "number": 28077,
+      "title": "[release/11.0.1xx] [UIKit] Avoid generic registrar entry points for gesture callbacks. Fixes #18597",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T15:50:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27978",
+      "number": 27978,
+      "title": "[dotnet] Find Microsoft.Tools.Mlaunch where NuGet restored it. Fixes #27969.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T15:27:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27146",
+      "number": 27146,
+      "title": "[msbuild] Support native library manifests in NuGet packages. Fixes #17665",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T14:51:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27960",
+      "number": 27960,
+      "title": "[tools] Remove the internal MonoVM runtime choice",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T14:50:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42682",
+      "number": 42682,
+      "title": "[iOS] [DatePicker] Fix for day and month names not being localized in slash-separated date formats",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-29T14:49:03Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42689",
+      "number": 42689,
+      "title": "[candidate/11 sr3] Resaved the image for ReduceInvalidateMeasuresUpdatingLabel test",
+      "repo": "dotnet/maui",
+      "author": "HarishKumarSF4517",
+      "mergedAt": "2026-12-29T14:48:04Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28024",
+      "number": 28024,
+      "title": "[msbuild] Reidentify a copy with the library's own name in InstallNameTool. Fixes #27999.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T14:40:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1120",
+      "number": 1120,
+      "title": "Bump typescript from 7.0.2 to 7.1.2 in /src/DevFlow/js in the devflow-js group",
+      "repo": "dotnet/maui-labs",
+      "author": "dependabot",
+      "mergedAt": "2026-12-29T14:23:08Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui-labs/pull/1123",
+      "number": 1123,
+      "title": "[Linux.Gtk4] Show the running app's window when it is started again",
+      "repo": "dotnet/maui-labs",
+      "author": "SPWizard01",
+      "mergedAt": "2026-12-29T14:21:44Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27965",
+      "number": 27965,
+      "title": "[bgen] Restore availability attributes on protocol _Extensions classes.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:56:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28071",
+      "number": 28071,
+      "title": "[cecil-tests] Remove checks for legacy bgen availability attributes.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:55:45Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28066",
+      "number": 28066,
+      "title": "[dotnet] Fix mobile launches from outside the project directory. Fixes #27998",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:55:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28072",
+      "number": 28072,
+      "title": "[release/11.0.1xx] [msbuild] Strip frameworks and create their dSYMs in universal apps. Fixes #27727",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:41:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28068",
+      "number": 28068,
+      "title": "[release/11.0.1xx] [devops] Run on Golden Gate instead of Tahoe.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:39:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27936",
+      "number": 27936,
+      "title": "[release/11.0.1xx] [dotnet] Retry ReadyToRun compilation after any interrupted compiler run.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:25:00Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28018",
+      "number": 28018,
+      "title": "[Foundation] Fix enum availability and bind bundle architectures. Fixes #27910",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T13:15:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42685",
+      "number": 42685,
+      "title": "[ci] Recover ignored UI tests that share a name across parameterized fixtures",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T12:57:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42656",
+      "number": 42656,
+      "title": "[Windows] Apply DatePicker limits before its initial date",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T11:56:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42654",
+      "number": 42654,
+      "title": "[Windows] Handle the earliest DatePicker date in positive UTC offsets",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T11:03:08Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42650",
+      "number": 42650,
+      "title": "[Android] Keep Material slider bounds valid during range changes",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T11:02:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42643",
+      "number": 42643,
+      "title": "[Slider, Stepper] Keep a OneWay Value binding working after a range change or user input",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-29T11:02:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42683",
+      "number": 42683,
+      "title": "[net11] Align global.json tools.dotnet with the 11.0.103 SDK (fixes macOS NETSDK1147)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T10:45:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42644",
+      "number": 42644,
+      "title": "Keep TwoWay ancestor bindings working after BindingContext changes",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-29T10:28:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42645",
+      "number": 42645,
+      "title": "Fix ShellSection memory retention when Items is cached (#42619)",
+      "repo": "dotnet/maui",
+      "author": "miticky-bit",
+      "mergedAt": "2026-12-29T10:27:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42649",
+      "number": 42649,
+      "title": "[TabbedPage] Create a ContentPage for items without a template",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T10:26:43Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42657",
+      "number": 42657,
+      "title": "[iOS] Clear the previous WebView document when HTML becomes null",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T10:25:51Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42658",
+      "number": 42658,
+      "title": "[Windows] Preserve the calendar day of UTC DatePicker values",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-29T10:25:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42659",
+      "number": 42659,
+      "title": "Validate iOS Blazor WebView message origin",
+      "repo": "dotnet/maui",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T10:24:44Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42668",
+      "number": 42668,
+      "title": "[autopilot] [Slider] Restore native colors after clearing slider tints",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-29T10:24:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42679",
+      "number": 42679,
+      "title": "[Android] CollectionView: Skip first/center index lookups for threshold-only scrolls",
+      "repo": "dotnet/maui",
+      "author": "simonrozsival",
+      "mergedAt": "2026-12-29T10:23:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42666",
+      "number": 42666,
+      "title": "[autopilot] [Controls] Update SearchHandler colors when the app theme changes",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-29T10:23:01Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42667",
+      "number": 42667,
+      "title": "[autopilot] [Windows] Use the current culture for standard time picker formats",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-29T10:22:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42672",
+      "number": 42672,
+      "title": "[net11] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/maui",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-29T10:20:16Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28056",
+      "number": 28056,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16436491",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-29T08:05:54Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42673",
+      "number": 42673,
+      "title": "[Testing] Retry rejected orientation requests in the iOS landscape navigation bar device test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T07:55:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/macios/pull/28031",
       "number": 28031,
       "title": "[HomeKit] Query only the requested service types. Fixes #27954",
@@ -165501,7 +165881,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-29T05:45:28.269Z",
+  "lastUpdated": "2026-12-29T16:11:40.645Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
