@@ -1,6 +1,296 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42722",
+      "number": 42722,
+      "title": "[net11][iOS] Fix CA1307 build break in WebViewHandler cookie sync",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T15:37:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28127",
+      "number": 28127,
+      "title": "[release/11.0.1xx] Update dependencies from dotnet/macios",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-30T14:56:27Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28126",
+      "number": 28126,
+      "title": "[release/10.0.1xx] [dotnet] Fix mobile launches from outside the project directory. Fixes #27998",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T14:20:54Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27957",
+      "number": 27957,
+      "title": "[runtime] Remove no-op Mono thread hooks",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T14:06:05Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42721",
+      "number": 42721,
+      "title": "[net11][iOS] Fix CA1865 build break in WebViewHandler cookie sync",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T14:05:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28124",
+      "number": 28124,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16445670",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-30T13:49:45Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42705",
+      "number": 42705,
+      "title": "[iOS] Keep app-set WebView cookies when following a link or after page load",
+      "repo": "dotnet/maui",
+      "author": "marcelomoresco",
+      "mergedAt": "2026-12-30T12:36:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42718",
+      "number": 42718,
+      "title": "[Autopilot] Start Autopilot automatically after the readiness verdict",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T12:20:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42703",
+      "number": 42703,
+      "title": "[Android/iOS] Do not let a stale InteractionGCRegion timeout end a newer interaction",
+      "repo": "dotnet/maui",
+      "author": "lltwist",
+      "mergedAt": "2026-12-30T12:02:57Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28049",
+      "number": 28049,
+      "title": "[AppKit, ARKit, AuthenticationServices, AVFoundation, AVKit] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T11:33:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42711",
+      "number": 42711,
+      "title": "[candidate/11 sr3] Resaved the image for UI test failure on iOS platform",
+      "repo": "dotnet/maui",
+      "author": "HarishKumarSF4517",
+      "mergedAt": "2026-12-30T11:06:16Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42389",
+      "number": 42389,
+      "title": "[release/11.0.1xx] Use the Helix job monitor for device tests and update Arcade",
+      "repo": "dotnet/maui",
+      "author": "mmitche",
+      "mergedAt": "2026-12-30T11:05:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42704",
+      "number": 42704,
+      "title": "[net11][Windows][Testing] Hide the scrollbar in the Issue18751 screenshot test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T11:05:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28122",
+      "number": 28122,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16445515",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-30T10:57:32Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28116",
+      "number": 28116,
+      "title": "[Vision] Clarify what an unspecified request revision means",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T10:45:13Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28114",
+      "number": 28114,
+      "title": "[release/11.0.1xx] [bgen] Restore availability attributes on protocol _Extensions classes.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T10:30:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28063",
+      "number": 28063,
+      "title": "[FileProvider] Correct enum bindings. Fixes #28045",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T10:11:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27132",
+      "number": 27132,
+      "title": "[msbuild] Warn when referencing executable projects. Fixes #22991",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T10:02:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28104",
+      "number": 28104,
+      "title": "[release/11.0.1xx] Update dependencies from dotnet/macios",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-30T09:59:14Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/26999",
+      "number": 26999,
+      "title": "[dotnet-linker] Remove the crossgen2 TypeRef workaround for trimmable type maps. Fixes #26343",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T09:56:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28069",
+      "number": 28069,
+      "title": "[release/10.0.1xx] [devops] Run on Golden Gate instead of Tahoe.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T09:50:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28118",
+      "number": 28118,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16445188",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-30T09:40:08Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28089",
+      "number": 28089,
+      "title": "[bgen] Keep shared BindAs smart enum constants alive. Fixes #28053",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T08:55:01Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27274",
+      "number": 27274,
+      "title": "[msbuild] Fix remote XcodeProject builds for iOS binding libraries. Fixes #23408",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T08:40:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28115",
+      "number": 28115,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16444883",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-30T08:30:38Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27837",
+      "number": 27837,
+      "title": "[main] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-30T07:54:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28105",
+      "number": 28105,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261229183620313 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-30T07:53:17Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28111",
+      "number": 28111,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16440908",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-30T07:41:03Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28112",
+      "number": 28112,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261230063524488 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-30T07:40:23Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/android/pull/14346",
       "number": 14346,
       "title": "[fix-finder] [docs] Document layout binding error XA4223",
@@ -166201,7 +166491,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-30T04:46:22.794Z",
+  "lastUpdated": "2026-12-30T15:45:07.040Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
