@@ -1,6 +1,326 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/android/pull/14346",
+      "number": 14346,
+      "title": "[fix-finder] [docs] Document layout binding error XA4223",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-29T21:33:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/android/pull/14352",
+      "number": 14352,
+      "title": "[fix-finder] [Xamarin.Android.Build.Tasks] Enable MT feature manifests",
+      "repo": "dotnet/android",
+      "author": "github-actions",
+      "mergedAt": "2026-12-29T21:33:07Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42700",
+      "number": 42700,
+      "title": "[net11][Testing] Await initial navigation in PushLifeCycle unit test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T21:29:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42680",
+      "number": 42680,
+      "title": "[Mac] Fix DatePicker and TimePicker with UpdateMode = WhenFinished never write the picked value to Date or Time  ",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-29T21:00:47Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27005",
+      "number": 27005,
+      "title": "[ci] Detect Apple VM hosts instead of hardcoding ACES. Fixes #25580",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T20:56:11Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42688",
+      "number": 42688,
+      "title": "[WIP][Windows][TimePicker] Fix IsOpen synchronization and programmatic dismissal",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-29T20:53:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42697",
+      "number": 42697,
+      "title": "[net11] Wait for rotation in the remaining SafeArea landscape UI tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T20:52:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/36762",
+      "number": 36762,
+      "title": "[Net12]Add BlazorWebView.AppType to render the host page from an App.razor component",
+      "repo": "dotnet/maui",
+      "author": "mattleibow",
+      "mergedAt": "2026-12-29T19:43:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42694",
+      "number": 42694,
+      "title": "[net11][Testing] Fix Android Issue26049 VerifyNewlyAddedShellContentTitle baseline",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T19:41:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42695",
+      "number": 42695,
+      "title": "[net11][Testing] Wait for Issue21708 offset label to settle after clearing items",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T19:41:02Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42690",
+      "number": 42690,
+      "title": "[Windows] Preserve grouped CollectionView items after Shell navigation",
+      "repo": "dotnet/maui",
+      "author": "jfversluis",
+      "mergedAt": "2026-12-29T19:40:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28046",
+      "number": 28046,
+      "title": "[docs] Complete enum XML documentation from GameplayKit through NetworkExtension.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T19:38:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28047",
+      "number": 28047,
+      "title": "[MetalPerformanceShaders..Vision] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T19:22:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28083",
+      "number": 28083,
+      "title": "[devops] Extract each nested zip into its own directory when signing.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T18:54:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28067",
+      "number": 28067,
+      "title": "[docs] Replace placeholder XML documentation on enums in several frameworks.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T18:51:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27204",
+      "number": 27204,
+      "title": "[AppKit/UIKit] Modernize and share font bindings. Fixes #16926",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T18:31:40Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28025",
+      "number": 28025,
+      "title": "[runtime] Initialize AppKit and UIKit only once at startup. Fixes #27882",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T18:08:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42684",
+      "number": 42684,
+      "title": "[iOS, Mac Catalyst] Fix missing RadioButton labels for numeric and enum content",
+      "repo": "dotnet/maui",
+      "author": "HarishwaranVijayakumar",
+      "mergedAt": "2026-12-29T18:06:00Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28019",
+      "number": 28019,
+      "title": "[Copilot] Don't add or request tests of test projects",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T18:05:49Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42678",
+      "number": 42678,
+      "title": "[RadioButton] Fix for FontAutoScalingEnabled in template content",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-29T18:05:26Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42687",
+      "number": 42687,
+      "title": "Fix DatePicker: a bound MinimumDate or MaximumDate changes Date when a form switches items, and writes it to the view model  ",
+      "repo": "dotnet/maui",
+      "author": "KarthikRajaKalaimani",
+      "mergedAt": "2026-12-29T18:02:51Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28095",
+      "number": 28095,
+      "title": "Localized file check-in by OneLocBuild Task: Build definition ID 14411: Build ID 16439257",
+      "repo": "dotnet/macios",
+      "author": "dotnet-oneloc-localization",
+      "mergedAt": "2026-12-29T17:39:27Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42691",
+      "number": 42691,
+      "title": "[net11] Wait for rotation to settle in SafeArea landscape UI tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-29T17:39:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28020",
+      "number": 28020,
+      "title": "[Darwin] Correct kernel queue enum bindings. Fixes #28007",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T17:25:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27218",
+      "number": 27218,
+      "title": "[UIKit] Expose the UIView created by a content configuration. Fixes #21738",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T17:21:33Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28048",
+      "number": 28048,
+      "title": "[CallKit..Foundation] Complete XML documentation for enums.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T16:56:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28059",
+      "number": 28059,
+      "title": "[Darwin] Map SystemLog options to native ASL flags. Fixes #28009",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T16:43:37Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28061",
+      "number": 28061,
+      "title": "[dotnet-linker] Make the inlined Dlfcn helper names unique.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T16:40:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28060",
+      "number": 28060,
+      "title": "[Messages] Match the native presentation context enum type. Fixes #28042",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T16:34:46Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28065",
+      "number": 28065,
+      "title": "[CI] Refresh Homebrew before installing missing tools. Fixes #28052",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-29T16:28:22Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42676",
+      "number": 42676,
+      "title": "[Windows][TabbedPage] Fix blank content when switching ItemsSource-generated tabs",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-29T16:12:49Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42677",
+      "number": 42677,
+      "title": "[Windows] Avoid duplicate text on toolbar items with badges and no icon",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-29T16:12:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/macios/pull/28070",
       "number": 28070,
       "title": "[release/11.0.1xx] [xharness] Backport CI simulator GPU hang mitigations.",
@@ -165881,7 +166201,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-29T16:11:40.645Z",
+  "lastUpdated": "2026-12-30T04:46:22.794Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
