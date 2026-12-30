@@ -1,6 +1,186 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42719",
+      "number": 42719,
+      "title": "[Windows] Fix InputTransparent layout background not rendering when set at creation",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-30T21:07:48Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/android-libraries/pull/1634",
+      "number": 1634,
+      "title": "[automated] Merge branch 'main' => 'release/net12.0'",
+      "repo": "dotnet/android-libraries",
+      "author": "github-actions",
+      "mergedAt": "2026-12-30T20:53:21Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42763",
+      "number": 42763,
+      "title": "[net11][iOS][Shell] Disconnect the Shell handler when its window is destroyed",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T20:22:35Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42762",
+      "number": 42762,
+      "title": "[net11][Shell] Clear CurrentItem when the last visible tab or content is removed",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T20:22:15Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42717",
+      "number": 42717,
+      "title": "[WIP][Android] Fix animated modal pop hanging after activity recreation",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-30T20:21:59Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42712",
+      "number": 42712,
+      "title": "Avoid retaining senders through MessagingCenter source filters",
+      "repo": "dotnet/maui",
+      "author": "wbv-profile",
+      "mergedAt": "2026-12-30T20:07:28Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42760",
+      "number": 42760,
+      "title": "[net11][Android][Testing] Fix Label and CollectionView device tests failing on net11",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T19:57:39Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42761",
+      "number": 42761,
+      "title": "[net11][iOS][Testing] Make the WebView cookie test server tolerate idle and reset connections",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T19:57:24Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28142",
+      "number": 28142,
+      "title": "[bgen] Preserve protocol obsoletion on extension classes.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T19:36:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28146",
+      "number": 28146,
+      "title": "LEGO: Pull request from lego/hb_5df43909-4a19-4f55-bc3f-9ea8fccf3c82_20261230183537822 to main",
+      "repo": "dotnet/macios",
+      "author": "csigs",
+      "mergedAt": "2026-12-30T19:20:28Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28139",
+      "number": 28139,
+      "title": "[release/11.0.1xx] [bgen] Keep shared BindAs smart enum constants alive. Fixes #28053",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T19:04:43Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42715",
+      "number": 42715,
+      "title": "Fix for detached views retained by pending templated-parent lookups",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-30T18:08:29Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27979",
+      "number": 27979,
+      "title": "[dotnet] Version the Apple workload manifest per build. Fixes #27970",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T17:06:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28130",
+      "number": 28130,
+      "title": "[release/11.0.1xx] [dotnet] Fix mobile launches from outside the project directory.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T16:56:12Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28136",
+      "number": 28136,
+      "title": "[bgen] Remove private mode",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T16:34:28Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28129",
+      "number": 28129,
+      "title": "[release/11.0.1xx] [UIKit] Expose the UIView created by a content configuration. Fixes #21738",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T16:17:20Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/27729",
+      "number": 27729,
+      "title": "[release/10.0.1xx] Update dependencies from dotnet/dotnet",
+      "repo": "dotnet/macios",
+      "author": "dotnet-maestro",
+      "mergedAt": "2026-12-30T16:15:09Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/macios/pull/28101",
+      "number": 28101,
+      "title": "[release/10.0.1xx] [xharness] Check for a GPU hang before reusing simulator setup.",
+      "repo": "dotnet/macios",
+      "author": "rolfbjarne",
+      "mergedAt": "2026-12-30T16:00:50Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42722",
       "number": 42722,
       "title": "[net11][iOS] Fix CA1307 build break in WebViewHandler cookie sync",
@@ -166491,7 +166671,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-30T15:45:07.040Z",
+  "lastUpdated": "2026-12-30T21:47:15.295Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
