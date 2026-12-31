@@ -1,6 +1,76 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42775",
+      "number": 42775,
+      "title": "[ci] Run selected Windows Controls device tests in one host per category",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T04:12:09Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42776",
+      "number": 42776,
+      "title": "[net11] [ci] Run selected Windows Controls device tests in one host per category",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T04:12:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42771",
+      "number": 42771,
+      "title": "[net11][iOS][Shell] Revert \"Disconnect the Shell when its window is destroyed (re-land)\"",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T00:39:16Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42769",
+      "number": 42769,
+      "title": "[net11][iOS][Shell] Disconnect the Shell when its window is destroyed (re-land)",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T23:50:53Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42714",
+      "number": 42714,
+      "title": "[Android][Shell] Prevent inset dispatch to fully offscreen cached tabs",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-30T23:48:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42765",
+      "number": 42765,
+      "title": "[net11][Android][Shell] Fall back to default tab colors when native colors were not captured",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T22:07:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42764",
+      "number": 42764,
+      "title": "[net11][iOS][Shell] Revert \"Disconnect the Shell handler when its window is destroyed\"",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-30T22:07:27Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42719",
       "number": 42719,
       "title": "[Windows] Fix InputTransparent layout background not rendering when set at creation",
@@ -166671,7 +166741,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-30T21:47:15.295Z",
+  "lastUpdated": "2026-12-31T04:51:50.848Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
