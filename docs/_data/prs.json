@@ -1,6 +1,176 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42832",
+      "number": 42832,
+      "title": "[Testing] Tolerate a stray allocation in the iOS activity indicator tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T21:40:30Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42820",
+      "number": 42820,
+      "title": "[Graphics] Keep unrelated SVG subpaths open",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T19:56:20Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42821",
+      "number": 42821,
+      "title": "[Graphics] Isolate content between reads of attributed XML",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T19:53:15Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42819",
+      "number": 42819,
+      "title": "[Graphics] Propagate null picture results across writer extensions",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T19:52:01Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42815",
+      "number": 42815,
+      "title": "[Graphics] Accept scientific notation in geometry parsers",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T19:51:26Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42830",
+      "number": 42830,
+      "title": "[Testing] Wait for the result label in the image resize UI tests",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T19:50:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42831",
+      "number": 42831,
+      "title": "[Windows] Fix crash when the Shell tab bar overflows after its template is replaced",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T19:50:41Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42810",
+      "number": 42810,
+      "title": "[Shell] Fix for culture-sensitive integer route constraints",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-31T17:53:56Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42808",
+      "number": 42808,
+      "title": "[autopilot] [Graphics] Start a new SVG subpath after a close command",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-31T17:53:29Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42817",
+      "number": 42817,
+      "title": "[Graphics] Clip attributed text runs to their actual intersection",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T16:02:01Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42825",
+      "number": 42825,
+      "title": "[net11][Windows] Give each Shell tab bar its own item containers",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T16:00:34Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42809",
+      "number": 42809,
+      "title": "[Essentials] Preserve original timestamp when copying a Location",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-31T16:00:15Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42805",
+      "number": 42805,
+      "title": "Fix for stack overflow when comparing boxed EquatableArray<T> values",
+      "repo": "dotnet/maui",
+      "author": "BagavathiPerumal",
+      "mergedAt": "2026-12-31T16:00:00Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42804",
+      "number": 42804,
+      "title": "[Shell] Fix route template defaults containing a colon being parsed as constraints",
+      "repo": "dotnet/maui",
+      "author": "praveenkumarkarunanithi",
+      "mergedAt": "2026-12-31T15:59:40Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42801",
+      "number": 42801,
+      "title": "Fix query and fragment loss in Shell route trimming",
+      "repo": "dotnet/maui",
+      "author": "SubhikshaSf4851",
+      "mergedAt": "2026-12-31T15:59:18Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42785",
+      "number": 42785,
+      "title": "[Windows] Initialize WebView2 before syncing first-request cookies",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T15:59:04Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42784",
+      "number": 42784,
+      "title": "[Graphics] Respect canvas opacity when drawing Skia text",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T15:58:48Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42823",
       "number": 42823,
       "title": "Test iOS BlazorWebView collection with live scheme callbacks",
@@ -167171,7 +167341,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-31T15:57:20.041Z",
+  "lastUpdated": "2026-12-31T21:43:40.216Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
