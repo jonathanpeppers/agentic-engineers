@@ -1,0 +1,17 @@
+{% assign record_count = include.total | default: include.records.size %}
+{% if record_count > 0 %}
+{% assign record_groups = include.groups %}
+{% unless record_groups %}{% assign record_groups = '' | split: ',' | push: include.records %}{% endunless %}
+<details class="review-count">
+    <summary>{{ record_count }}{{ include.suffix | escape }}</summary>
+    <ul>
+        {% for group in record_groups %}{% for record in group %}
+        {% assign pr_number = record[0] %}
+        {% assign record_id = record[1] %}
+        <li><a data-proofer-ignore href="https://github.com/{{ include.repository | escape }}/pull/{{ pr_number }}{% if include.kind == 'comment' %}#discussion_r{{ record_id }}{% elsif include.kind == 'review' %}#pullrequestreview-{{ record_id }}{% endif %}">PR #{{ pr_number }}{% if record_id %} &middot; {{ include.kind }} {{ record_id }}{% endif %}</a></li>
+        {% endfor %}{% endfor %}
+    </ul>
+</details>
+{% else %}
+0{{ include.suffix | escape }}
+{% endif %}

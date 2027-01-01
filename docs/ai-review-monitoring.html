@@ -1,0 +1,110 @@
+---
+layout: default
+title: AI Review Monitoring
+permalink: /ai-review-monitoring/
+---
+{% assign reports = site.data.ai_review_monitor.reports %}
+<style>
+    .review-monitor { max-width: 1060px; margin: auto; padding: 32px 24px; }
+    .review-monitor h2 { margin-top: 24px; }
+    .review-monitor h3, .review-monitor p { margin: 10px 0; }
+    .review-monitor p { line-height: 1.55; }
+    .review-monitor .table-scroll { overflow-x: auto; }
+    .review-monitor table { width: 100%; border-collapse: collapse; background: white; }
+    .review-monitor th, .review-monitor td { padding: 10px; border-bottom: 1px solid #e2e8f0; text-align: left; }
+    .review-monitor thead { background: #e0e7ff; }
+    .review-monitor th small { display: block; margin-top: 4px; font-weight: normal; }
+    .review-monitor .review-count { display: inline-block; vertical-align: top; }
+    .review-monitor .review-count summary { color: #3730a3; text-decoration: underline; cursor: pointer; }
+    .review-monitor .review-count ul { margin: 6px 0 0; padding-left: 20px; max-height: 16rem; overflow: auto; }
+</style>
+
+<main class="review-monitor">
+    <h1>AI review monitoring</h1>
+    {% if reports and reports.size > 0 and reports.first.links %}
+    <label for="review-repository">Repository</label>
+    <select id="review-repository">
+        {% for report in reports %}
+        <option value="{{ forloop.index }}">{{ report.repository | escape }}</option>
+        {% endfor %}
+    </select>
+    {% for report in reports %}
+    {% assign report_id = forloop.index %}
+    <div data-review-report="{{ report_id }}"{% unless forloop.first %} hidden{% endunless %}>
+    <div>{% include review-count.html records=report.links.pulls repository=report.repository suffix=" PRs" %} targeting <code>{{ report.repository | escape }}:{{ report.base | escape }}</code> from {{ report.start }} up to (not including) {{ report.endExclusive }} UTC.</div>
+    <p>Includes PRs merged during the window{% if report.unmerged > 0 %}, plus open or closed-without-merge PRs with a published hosted review during the window{% endif %}. The report excludes incomplete UTC days.</p>
+    <p>Open a nonzero count to see the public GitHub records it represents.</p>
+    {% for source in report.sources %}
+    {% assign source_id = source.source | append: '-' | append: report_id %}
+    <section>
+        <h2>{% if source.source == 'ccr' %}Native Copilot code review (CCR){% else %}Hosted review (GitHub Actions){% endif %}</h2>
+        <div>{% include review-count.html records=source.links.reviews repository=report.repository kind="review" %} published review submissions through merge or the report cutoff. {% include review-count.html records=source.links.withoutInline repository=report.repository kind="review" %} had no visible inline comments.</div>
+        {% if source.source == 'hosted' %}
+        <div>Zero means no attributable published submission was observed, not that no workflow ran. Unattributed GitHub Actions submissions excluded: {% include review-count.html records=report.links.unverifiedReviews repository=report.repository kind="review" %}.</div>
+        {% endif %}
+        <h3 id="{{ source_id }}-rounds">Review submissions per PR by size</h3>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source_id }}-rounds">
+            <table aria-labelledby="{{ source_id }}-rounds">
+                <thead><tr>
+                    <th scope="col">Lines changed in PR</th><th scope="col">0 observed</th><th scope="col">1</th>
+                    <th scope="col">2</th><th scope="col">3</th><th scope="col">4+</th>
+                </tr></thead>
+                <tbody>
+                    {% for size in source.sizes %}
+                    {% assign buckets = source.links.rounds[forloop.index0] %}
+                    <tr><th scope="row">{{ size.label }}</th>{% for bucket in buckets %}<td>{% include review-count.html records=bucket repository=report.repository %}</td>{% endfor %}</tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <h3 id="{{ source_id }}-outcomes">Inline comment outcomes</h3>
+        {% assign outcome_keys = 'changed,replied,reacted,unanswered,unknown' | split: ',' %}
+        {% assign comment_groups = '' | split: ',' %}
+        {% for outcome in outcome_keys %}
+            {% assign comment_groups = comment_groups | push: source.links.outcomes[outcome] %}
+        {% endfor %}
+        <div>{% include review-count.html groups=comment_groups total=source.findings repository=report.repository kind="comment" suffix=" inline comments" %}</div>
+        <div class="table-scroll" tabindex="0" role="region" aria-labelledby="{{ source_id }}-outcomes">
+            <table aria-labelledby="{{ source_id }}-outcomes">
+                <thead><tr>
+                    <th scope="col">
+                        Line edit in retained history
+                        <small>The committer timestamp only approximates when the edit reached the PR. An edit is not proof of a fix.</small>
+                    </th>
+                    <th scope="col">Replied, no line edit observed</th>
+                    <th scope="col">Reaction only</th><th scope="col">No observed response</th><th scope="col">Could not classify</th>
+                </tr></thead>
+                <tbody><tr>
+                    {% for outcome in outcome_keys %}
+                    {% assign records = source.links.outcomes[outcome] %}
+                    <td>{% include review-count.html records=records repository=report.repository kind="comment" %}</td>
+                    {% endfor %}
+                </tr></tbody>
+            </table>
+        </div>
+    </section>
+    {% endfor %}
+    {% assign hosted = report.sources | where: 'source', 'hosted' | first %}
+    {% unless hosted %}
+    <p>Hosted reviews are not collected for this repository.</p>
+    {% endunless %}
+    </div>
+    {% endfor %}
+    <h2>What the counts mean</h2>
+    <p>PR size is additions plus deletions reported by GitHub at collection time. Each submission counts separately, even on the same commit. Both review sources use the same selected PRs. For merged PRs, reviews count from opening through merge. For added unmerged PRs, only reviews in the report window count.</p>
+    <p>A reply shows engagement, not disagreement. Only replies and reactions still visible at collection time count. The line check follows retained first-parent history, including merges. It may be unknown after a force-push or when the commit path or cutoff snapshot cannot be verified. Unknown is not counted as no response. These counts describe observed activity; they do not measure reviewer effectiveness.</p>
+    <script>
+        const repositorySelect = document.getElementById('review-repository');
+        const repositoryPanels = document.querySelectorAll('[data-review-report]');
+        function showSelectedRepository() {
+            for (const panel of repositoryPanels) {
+                panel.hidden = panel.dataset.reviewReport !== repositorySelect.value;
+            }
+        }
+        repositorySelect.addEventListener('change', showSelectedRepository);
+        showSelectedRepository();
+    </script>
+    {% else %}
+    <p>No review report has been generated for this build.</p>
+    {% endif %}
+</main>

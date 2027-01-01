@@ -94,6 +94,8 @@
 
             .banner-nav {
                 gap: 2px;
+                flex-wrap: wrap;
+                justify-content: center;
             }
 
             .banner-nav a {
@@ -113,6 +115,7 @@
             <div class="banner-nav">
                 <a href="{{ site.baseurl }}/" {% if page.url == '/' %}class="active"{% endif %}>Home</a>
                 <a href="{{ site.baseurl }}/dashboard/" {% if page.url == '/dashboard/' %}class="active"{% endif %}>Dashboard</a>
+                <a href="{{ '/ai-review-monitoring/' | relative_url }}"{% if page.url == '/ai-review-monitoring/' %} class="active" aria-current="page"{% endif %}>AI Review Monitoring</a>
                 <a href="{{ site.baseurl }}/blogs/" {% if page.url == '/blogs/' %}class="active"{% endif %}>Blogs</a>
                 <a href="https://github.com/jonathanpeppers/agentic-engineers" title="View on GitHub">GitHub</a>
             </div>
