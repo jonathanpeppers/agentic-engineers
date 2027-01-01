@@ -1,6 +1,146 @@
 {
   "prs": [
     {
+      "url": "https://github.com/dotnet/maui/pull/42844",
+      "number": 42844,
+      "title": "[net11][Windows][Testing] Pick an unselected day in the DatePicker unfocus test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T04:19:36Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42845",
+      "number": 42845,
+      "title": "[Windows][Testing] Pick an unselected day in the DatePicker unfocus test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T03:47:42Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42842",
+      "number": 42842,
+      "title": "[net11][iOS][Testing] Tap Shell flyout rows by position in the shared UI test helper",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T02:58:19Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42839",
+      "number": 42839,
+      "title": "[net11][Testing] Set the gradient before each fill in PictureResetRestoresCallerGradient",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T01:43:38Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42838",
+      "number": 42838,
+      "title": "[net11][iOS][UITests] Avoid a stale Shell flyout row in Issue5831",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T00:11:17Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42835",
+      "number": 42835,
+      "title": "[gh-aw] Stop Action Pin Refresh failing on the patched duplicate-detector compile",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2027-01-01T00:11:03Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42829",
+      "number": 42829,
+      "title": "[Android] Scope WebView JavaScript evaluation so let/const can be declared again",
+      "repo": "dotnet/maui",
+      "author": "fmazzant",
+      "mergedAt": "2026-12-31T23:30:15Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42833",
+      "number": 42833,
+      "title": "[net11][Testing] Fix the iOS PictureResetRestoresCallerGradient device test",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T23:29:47Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42834",
+      "number": 42834,
+      "title": "[Windows] Fix crash when the selected Shell tab with sub tabs is removed",
+      "repo": "dotnet/maui",
+      "author": "kubaflo",
+      "mergedAt": "2026-12-31T23:29:29Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": false
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42828",
+      "number": 42828,
+      "title": "Wait for native Shell tab items before switching content on Windows",
+      "repo": "dotnet/maui",
+      "author": "miticky-bit",
+      "mergedAt": "2026-12-31T23:28:53Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42816",
+      "number": 42816,
+      "title": "[Graphics] Replay ResetState in recorded pictures",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T22:20:57Z",
+      "copilotAuthored": true,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42818",
+      "number": 42818,
+      "title": "[Graphics] Preserve a single gradient stop in fallback rendering",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T22:17:34Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42814",
+      "number": 42814,
+      "title": "[Graphics] Initialize default gradient geometry for stops-only constructors",
+      "repo": "dotnet/maui",
+      "author": "RutulPatel8",
+      "mergedAt": "2026-12-31T22:17:16Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
+      "url": "https://github.com/dotnet/maui/pull/42827",
+      "number": 42827,
+      "title": "[autopilot] [Graphics] Snapshot dash intervals when recording a picture",
+      "repo": "dotnet/maui",
+      "author": "github-actions",
+      "mergedAt": "2026-12-31T22:16:52Z",
+      "copilotAuthored": false,
+      "mauiReviewerUsed": true
+    },
+    {
       "url": "https://github.com/dotnet/maui/pull/42832",
       "number": 42832,
       "title": "[Testing] Tolerate a stray allocation in the iOS activity indicator tests",
@@ -167341,7 +167481,7 @@
       "mauiReviewerUsed": false
     }
   ],
-  "lastUpdated": "2026-12-31T21:43:40.216Z",
+  "lastUpdated": "2027-01-01T05:08:34.214Z",
   "repos": [
     "dotnet/android-api-docs",
     "dotnet/android-libzipsharp",
